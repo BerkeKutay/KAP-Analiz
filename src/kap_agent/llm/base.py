@@ -24,10 +24,15 @@ class ToolSpec:
 
 @dataclass(frozen=True)
 class ToolCall:
-    """A request from the model to run a tool."""
+    """A request from the model to run a tool.
+
+    `extra` carries opaque provider data (e.g. Gemini thought signatures) that must be
+    echoed back in the next request. The agent passes it along without reading it.
+    """
 
     name: str
     args: dict[str, Any]
+    extra: dict[str, Any] = field(default_factory=dict)
 
 
 @dataclass(frozen=True)

@@ -52,3 +52,10 @@ def test_a_minimal_fake_client_satisfies_the_interface():
 
     spec = ToolSpec("t", "a tool", {"type": "object", "properties": {}})
     assert Fake().generate([Message(role="user", text="hi")], tools=[spec]).text == "ok"
+
+
+def test_tool_call_extra_survives_json_roundtrip():
+    msg = Message(
+        role="assistant", tool_calls=(ToolCall("t", {}, extra={"thought_signature": "YWI="}),)
+    )
+    assert Message.from_dict(json.loads(json.dumps(msg.to_dict()))) == msg
