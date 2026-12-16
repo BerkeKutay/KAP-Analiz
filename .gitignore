@@ -1,0 +1,22 @@
+# Secrets
+.env
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+
+# Local caches and tracking
+.cache/
+mlruns/
+
+# Data (only data/sample is committed)
+data/raw/
+data/processed/
+
+# Personal learning notes
+docs/learning-notes.md
+
+.DS_Store
