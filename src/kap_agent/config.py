@@ -17,7 +17,7 @@ def _as_bool(value: str) -> bool:
 @dataclass(frozen=True)
 class Settings:
     gemini_api_key: str = ""
-    gemini_model: str = "gemini-flash-latest"
+    gemini_model: str = "gemini-3.5-flash-lite"
     gemini_rpm: int = 10
     gemini_max_retries: int = 5
     llm_cache_dir: Path = Path(".cache/llm")
