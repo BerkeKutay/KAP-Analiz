@@ -79,7 +79,17 @@ Findings:
 - **VSNMD** describes fund use in prose per investment; the model returned one item and the
   sum check correctly flagged it. Still unverified.
 - `category` is sometimes the whole sentence (MOPAS); normalise categories later.
-- Not yet compared automatically against tesseract values; that comparison is the next step.
+- Automatic comparison is now in `ingestion/compare.py` (+ `scripts/compare_fund_use.py`,
+  review CSV in `data/processed/review/fund_use.csv`). Result: **10 of 28 items verified**
+  (tesseract and vision agree AND sum check ok); 1 real conflict (MOPAS agricultural 15 vs 5);
+  17 silent (tesseract garbled or lost the figure, so no independent confirmation).
+- Comparator lessons: matching on generic words (finansman, yatirim, proje) linked rows to the
+  wrong item, so a line must share >=2 category words incl. one that sets the item apart;
+  neighbouring bullets must not lend numbers; half-readable ranges count as silent, not
+  conflict; tesseract sometimes reads tables column by column (checked in order).
+  A wrongly "verified" item is worse than a wrongly "unverified" one, so rules lean strict.
+- Known limit: AKFIS (3/3 correct by hand) stays unverified because the garbled table line
+  matches only half the range and the prose line shares one category word.
 
 ## Planned, not done yet
 
