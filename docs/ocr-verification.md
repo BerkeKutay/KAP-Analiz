@@ -49,10 +49,43 @@ output is never trusted on its own.
    scanned document.
 5. **Unparsed or unverified means NULL** plus a log line. Values are never guessed.
 
+## First vision run: fund-use pages (2026-12-17)
+
+9 requests, 29 page images, model `gemini-3.5-flash-lite`; results in
+`data/processed/vision/fund_use/` (local). Sum check = 100 lies inside [sum of mins,
+sum of maxes].
+
+| Source | Items | Sum check | Remark |
+|---|---|---|---|
+| AKFIS | 3 (35-45, 55-65, 0-10) | ok | fixes the tesseract table digits (p.44) |
+| BALSU | 3 (40, 30, 30) | ok | matches tesseract p.42 |
+| CITAS part1/part2 | 4 | ok | same table in both parts |
+| DSTKF | 1 (100% factoring) | ok | prose states "tamamini" |
+| EGEGY | 4 (45, 40, 10, 5) | ok | same table on p.36 and p.207 |
+| GLRMK | 3 (ranges) | ok | |
+| MOPAS | 5 | ok | see below |
+| VSNMD | 1 | **mismatch** | only one item found; needs manual review |
+
+Findings:
+- **Tesseract and Gemini disagreed on Mopas "tarimsal yatirim"**: tesseract p.276 read `%5`,
+  p.32 read `elS`, Gemini read 15. With 5 the minimum/maximum sums are 85-95 (cannot reach
+  100); with 15 they are 95-105. The sum check therefore sides with Gemini. This is a real
+  example of a single OCR digit error caught by cross-checking.
+- **The model's `page` field is unreliable** (CITAS part1: reported 34, pages sent 35-36;
+  probably the printed page number). Never store it as `source_page`; derive the PDF page
+  by matching the extracted text against the OCR pages instead.
+- **Sum check with ranges is weak** (wide ranges pass easily), so it cannot prove
+  correctness alone; agreement with tesseract is still needed.
+- **VSNMD** describes fund use in prose per investment; the model returned one item and the
+  sum check correctly flagged it. Still unverified.
+- `category` is sometimes the whole sentence (MOPAS); normalise categories later.
+- Not yet compared automatically against tesseract values; that comparison is the next step.
+
 ## Planned, not done yet
 
 - ~~Add `pct_min`/`pct_max`, `read_method`, `verified` to the schema.~~ Done.
 - Tesseract word-confidence (`tsv`) for the pages we actually use, as a cheap quality signal.
 - Re-OCR only unresolved critical pages with `tessdata_best` and 300 dpi.
+- **Revisit accuracy after the first fund-use vision run (user request).**
 - Small hand-checked gold set (about 20 critical pages) to report a real error rate.
 - Manual-review CSV for every disagreement or failed check.

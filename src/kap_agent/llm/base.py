@@ -48,7 +48,8 @@ class ToolResult:
 class Message:
     """One turn of the conversation.
 
-    - user:      `text`
+    - user:      `text`, optionally `images` (base64-encoded PNG, kept as text so the
+                 message stays JSON-serializable and hashable for the cache)
     - assistant: `text` and/or `tool_calls`
     - tool:      `tool_results` (one per call from the previous assistant turn)
     """
@@ -57,6 +58,7 @@ class Message:
     text: str = ""
     tool_calls: tuple[ToolCall, ...] = ()
     tool_results: tuple[ToolResult, ...] = ()
+    images: tuple[str, ...] = ()
 
     def to_dict(self) -> dict[str, Any]:
         return asdict(self)
@@ -68,6 +70,7 @@ class Message:
             text=data.get("text", ""),
             tool_calls=tuple(ToolCall(**c) for c in data.get("tool_calls", ())),
             tool_results=tuple(ToolResult(**r) for r in data.get("tool_results", ())),
+            images=tuple(data.get("images", ())),
         )
 
 

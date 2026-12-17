@@ -55,6 +55,8 @@ def _to_contents(messages: list[Message]) -> list[types.Content]:
 
         if msg.text:
             parts.append(types.Part(text=msg.text))
+        for image in msg.images:
+            parts.append(types.Part.from_bytes(data=base64.b64decode(image), mime_type="image/png"))
         for call in msg.tool_calls:
             # The thought signature must be echoed back exactly as Gemini sent it.
             signature = call.extra.get("thought_signature")

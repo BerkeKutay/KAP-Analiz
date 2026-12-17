@@ -202,3 +202,18 @@ def test_missing_api_key_fails_only_when_calling(tmp_path):
     client = GeminiClient(Settings(llm_cache_dir=tmp_path / "c"))  # construction is fine
     with pytest.raises(RuntimeError, match="GEMINI_API_KEY"):
         client.generate(USER)
+
+
+def test_images_are_sent_as_png_parts(tmp_path):
+    import base64
+
+    raw = b"\x89PNG fake bytes"
+    client, sdk, _ = make_client(tmp_path, [text_response()])
+    client.generate(
+        [Message(role="user", text="read this", images=(base64.b64encode(raw).decode(),))]
+    )
+
+    parts = sdk.models.calls[0]["contents"][0].parts
+    assert parts[0].text == "read this"
+    assert parts[1].inline_data.data == raw
+    assert parts[1].inline_data.mime_type == "image/png"

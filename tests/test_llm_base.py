@@ -59,3 +59,9 @@ def test_tool_call_extra_survives_json_roundtrip():
         role="assistant", tool_calls=(ToolCall("t", {}, extra={"thought_signature": "YWI="}),)
     )
     assert Message.from_dict(json.loads(json.dumps(msg.to_dict()))) == msg
+
+
+def test_message_images_survive_json_roundtrip():
+    msg = Message(role="user", text="see", images=("aGVsbG8=",))
+    assert Message.from_dict(json.loads(json.dumps(msg.to_dict()))) == msg
+    assert Message.from_dict({"role": "user"}).images == ()  # older stored messages
