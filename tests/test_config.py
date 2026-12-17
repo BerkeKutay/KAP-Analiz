@@ -38,3 +38,8 @@ def test_blank_values_fall_back_to_defaults():
 def test_settings_are_immutable():
     with pytest.raises(AttributeError):
         Settings().gemini_rpm = 99  # type: ignore[misc]
+
+
+def test_db_path_can_be_overridden():
+    assert load_settings({"KAP_DB_PATH": "/tmp/x.db"}).db_path == Path("/tmp/x.db")
+    assert load_settings({}).db_path == Path("data/processed/kap.db")
