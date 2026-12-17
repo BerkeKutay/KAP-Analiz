@@ -4,21 +4,47 @@ A framework-free, bilingual (TR/EN) LLM agent that answers questions about Turki
 
 [Türkçe README](README.tr.md)
 
-> **Status: work in progress (Stage 0 of 7).** Only the LLM layer exists so far. The agent, data pipeline, UI, evaluation and deployment are planned in [PROJECT_PLAN.md](PROJECT_PLAN.md).
+> **Status: work in progress (Stage 1 of 7 done).** The agent answers SQL-answerable questions over nine Turkish IPOs. Semantic search over the prospectus text, a UI, evaluation and deployment are planned in [PROJECT_PLAN.md](PROJECT_PLAN.md).
 >
 > This is a portfolio project, not investment advice.
 
-## What exists today
+## What it does today
 
-A provider-agnostic LLM layer (`src/kap_agent/llm/`) built to live inside the Gemini free tier:
+```bash
+uv run python -m kap_agent.cli --trace "Balsu ve Mopaş'ın halka arz büyüklükleri arasındaki fark kaç TL?"
+```
 
-| Module | Purpose |
+The model decides which tools to call; plain Python runs them and feeds the results back (`src/kap_agent/agent/loop.py`, about 60 lines, max 8 steps, every tool call is traced):
+
+| Tool | Purpose |
 |---|---|
-| `base.py` | Provider-independent types (`Message`, `ToolSpec`, `ToolCall`, `ToolResult`, `LLMResponse`) and the `LLMClient` interface |
-| `gemini.py` | Gemini implementation with function calling, retry with exponential backoff, and thought-signature round-tripping |
-| `rate_limiter.py` | Client-side sliding-window requests-per-minute limiter |
-| `cache.py` | On-disk response cache keyed by model, system prompt, messages and tool schemas |
-| `usage.py` | Per-day request and token counter |
+| `run_sql` | Read-only SQL over the IPO database. The schema is read from the database and put into the tool description. Writes are rejected in four layers (read-only connection, SQLite authorizer, single SELECT/WITH statement, row and time caps). |
+| `get_company_info` | One call for a company: IPO terms, use of proceeds, source documents. Matches tickers and names ignoring case and Turkish letters. |
+| `calculate` | Exact arithmetic through a whitelisted AST, never `eval`. |
+
+Layers underneath: a provider-agnostic LLM layer with Gemini function calling, rate limiting, retry and a disk cache (`src/kap_agent/llm/`), and an ingestion pipeline (`src/kap_agent/ingestion/`).
+
+## Data pipeline
+
+The prospectuses are not in this repository. Put the PDFs in `data/raw/prospectuses/` and one-page broker summaries in `data/raw/disclosures/` (both git-ignored), then:
+
+```bash
+uv run python scripts/ocr.py                 # per-page text; OCR for scanned pages (needs tesseract + tur.traineddata)
+uv run python scripts/find_pages.py          # rank candidate fund-use pages
+uv run python scripts/extract_fund_use.py    # SENDS those page images to the Gemini API as a second reader
+uv run python scripts/compare_fund_use.py    # compare with tesseract, write a review CSV
+uv run python scripts/ingest.py              # build data/processed/kap.db
+```
+
+Most SPK prospectuses are scanned images, and tesseract misreads digits inside table cells (for example `%55-%65` came out as `455-9965`). So a number is never trusted on one reading:
+
+- a vision model reads the fund-use pages as an independent second reader;
+- the two readings are compared line by line; only agreement sets `verified = 1`;
+- percentages must be able to add up to 100, otherwise the company's fund use is not stored at all;
+- every figure keeps its source file and page, and the agent may only cite sources the tools return;
+- anything unreadable stays `NULL` and the agent says it does not know.
+
+Details and measurements: [docs/ocr-verification.md](docs/ocr-verification.md).
 
 ## Quick start
 
@@ -27,21 +53,23 @@ Requires [uv](https://docs.astral.sh/uv/) and a free [Google AI Studio](https://
 ```bash
 uv sync
 cp .env.example .env        # then put your key in .env (never in .env.example)
-uv run python scripts/hello_llm.py   # run twice: the second run is served from cache
 uv run pytest
 ```
 
-Model ids change over time. `.env.example` shows how to list the models your key can use.
-
 ## Design decisions
 
-- **No agent framework.** The agent loop will be plain Python so every step is visible and explainable.
-- **Provider-agnostic types.** Only `gemini.py` knows about the Google SDK; swapping providers or mocking the LLM in tests does not touch agent code.
-- **Zero cost by construction.** Free tier only, a client-side rate limiter to avoid 429s, retry with backoff for the ones that still happen, a disk cache so repeated calls cost no quota, and a daily usage log. If the server asks to wait longer than a minute (daily quota), the client gives up instead of sleeping.
-- **Tests never call the network.** Gemini is mocked with real SDK response types.
+- **No agent framework.** The loop is plain Python so every step is visible and explainable.
+- **Provider-agnostic types.** Only `gemini.py` knows the Google SDK; the loop is tested with a scripted fake model.
+- **Errors are data.** A failed tool call goes back to the model as a result, so it can fix its own SQL.
+- **Zero cost by construction.** Free tier only, client-side rate limiter, retry with backoff, disk cache, daily usage log.
+- **Missing beats wrong.** A partial or non-adding-up use-of-proceeds list is not stored.
+- **Tests never call the network.** 213 tests.
 
-## Limitations
+## Limitations (honest list)
 
-- No agent, data, retrieval or UI yet.
+- Nine companies. Only 10 of 23 use-of-proceeds rows are verified (`verified = 1`); the rest rest on one reading and the agent says so.
+- Vişne Madencilik has no use-of-proceeds data (its percentages did not add up). Akfen, Çitlekçi and Gülermak have no price or size yet (no broker summary); Kalyon has no prospectus. The intermediary column is empty everywhere.
+- KAP blocks automated requests, so the `disclosures` table is empty and no KAP data is used yet.
+- No semantic search over prospectus text yet (Stage 2). Questions about risks or business descriptions cannot be answered.
+- The model sometimes answers without calling a tool, using the row counts shown in the tool description.
 - The response cache has no expiry; disable it with `LLM_CACHE_ENABLED=false`.
-- Free-tier quotas change; set `GEMINI_RPM` from the limits shown in AI Studio.
