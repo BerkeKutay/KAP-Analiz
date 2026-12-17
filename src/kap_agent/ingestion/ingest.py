@@ -16,6 +16,7 @@ from pathlib import Path
 
 import pymupdf
 
+from kap_agent.ingestion.broker import parse_summary, read_summary_text
 from kap_agent.ingestion.compare import category_stems, judge_items
 from kap_agent.ingestion.fund_use import FundItem
 from kap_agent.ingestion.pages import fold
@@ -28,7 +29,7 @@ class CompanySpec:
     ticker: str
     name: str  # as printed on the prospectus cover
     sector: str
-    stems: tuple[str, ...]  # prospectus PDF stems belonging to this company
+    stems: tuple[str, ...]  # prospectus PDF stems belonging to this company (may be empty)
 
 
 COMPANIES = (
@@ -58,6 +59,8 @@ COMPANIES = (
     CompanySpec(
         "VSNMD", "Vişne Madencilik Üretim Sanayi ve Ticaret A.Ş.", "mining", ("VSNMD_prospectus",)
     ),
+    # Only a broker summary was found for Kalyon (no prospectus), so its fund use is unknown.
+    CompanySpec("KLYPV", "Kalyon Güneş Teknolojileri Üretim A.Ş.", "energy", ()),
 )
 
 
@@ -103,6 +106,26 @@ def evaluate_record(record: dict, text_dir: Path) -> list[StoredItem]:
     ]
 
 
+def _read_broker_summary(conn, company_id: int, spec: CompanySpec, raw_dir: Path):
+    """Register the broker summary as a document and parse it. None if there is no file."""
+    path = raw_dir / "disclosures" / f"{spec.ticker}_broker_summary.pdf"
+    if not path.exists():
+        logger.warning("%s: no broker summary, IPO price/size fields stay NULL", spec.ticker)
+        return None
+    with pymupdf.open(path) as doc:
+        pages = doc.page_count
+    conn.execute(
+        "INSERT INTO documents (company_id, source_type, file_path, page_count) "
+        "VALUES (?, 'broker_summary', ?, ?) ON CONFLICT(file_path) DO UPDATE SET "
+        "page_count=excluded.page_count",
+        (company_id, f"disclosures/{path.name}", pages),
+    )
+    summary = parse_summary(read_summary_text(path))
+    for msg in summary.problems + summary.warnings:
+        logger.warning("%s broker summary: %s", spec.ticker, msg)
+    return summary
+
+
 def ingest(
     conn: sqlite3.Connection, raw_dir: Path, text_dir: Path, vision_dir: Path
 ) -> dict[str, str]:
@@ -133,11 +156,26 @@ def ingest(
                 (company_id, f"prospectuses/{pdf.name}", pages),
             )
 
-        first_pdf = f"prospectuses/{spec.stems[0]}.pdf"
+        first_pdf = f"prospectuses/{spec.stems[0]}.pdf" if spec.stems else None
+        summary = _read_broker_summary(conn, company_id, spec, raw_dir)
         conn.execute(
-            "INSERT INTO ipos (company_id, prospectus_file) VALUES (?, ?) "
-            "ON CONFLICT(company_id) DO UPDATE SET prospectus_file=excluded.prospectus_file",
-            (company_id, first_pdf),
+            "INSERT INTO ipos (company_id, prospectus_file, offer_price, total_shares_offered, "
+            "free_float_ratio, offering_start, offering_end, offering_size_try) "
+            "VALUES (?, ?, ?, ?, ?, ?, ?, ?) ON CONFLICT(company_id) DO UPDATE SET "
+            "prospectus_file=excluded.prospectus_file, offer_price=excluded.offer_price, "
+            "total_shares_offered=excluded.total_shares_offered, "
+            "free_float_ratio=excluded.free_float_ratio, offering_start=excluded.offering_start, "
+            "offering_end=excluded.offering_end, offering_size_try=excluded.offering_size_try",
+            (
+                company_id,
+                first_pdf,
+                summary.offer_price if summary else None,
+                summary.total_shares_offered if summary else None,
+                summary.free_float_ratio if summary else None,
+                summary.offering_start if summary else None,
+                summary.offering_end if summary else None,
+                summary.offering_size_try if summary else None,
+            ),
         )
         ipo_id = conn.execute("SELECT id FROM ipos WHERE company_id=?", (company_id,)).fetchone()[0]
         conn.execute("DELETE FROM ipo_fund_usage WHERE ipo_id=?", (ipo_id,))
@@ -152,7 +190,11 @@ def ingest(
         counts = [sum(s.verified for s in ev) for ev in evaluated]
         chosen = choose_record(records, counts)
         if chosen is None:
-            status[spec.ticker] = "no fund-use data (not found by the vision pass)"
+            status[spec.ticker] = (
+                "no prospectus, fund use unknown"
+                if not spec.stems
+                else "no fund-use data (not found by the vision pass)"
+            )
             continue
         if chosen["sum_check"] != "ok":
             status[spec.ticker] = (

@@ -144,3 +144,58 @@ def test_locate_page_picks_page_with_most_category_words():
     pages = {5: "alakasız", 6: "yatırım harcamaları tablosu", 7: "yalnızca harcamaları"}
     assert ing.locate_page(item_, pages) == 6
     assert ing.locate_page(item_, {5: "hiçbiri"}) is None
+
+
+SUMMARY_LINES = [
+    "Talep Toplama Tarihleri : 12-13-14 Şubat 2025",
+    "Halka Arz Fiyatı: 10,00 TL",
+    "Halka Arz Miktarı",
+    "5.000.000 TL (Sermaye Artırımı: 5.000.000 TL)",
+    "Halka Arz Büyüklüğü",
+    "50.000.000 TL",
+    "Halka Açıklık Oranı",
+    "%25,00",
+]
+
+
+def add_summary(tmp_path, monkeypatch, ticker="ACME"):
+    """A blank one-page PDF stands in for the file; its text is faked (the built-in PDF font
+    cannot draw Turkish letters). Parsing itself is covered in test_broker.py."""
+    (tmp_path / "raw/disclosures").mkdir(parents=True, exist_ok=True)
+    doc = pymupdf.open()
+    doc.new_page()
+    doc.save(tmp_path / f"raw/disclosures/{ticker}_broker_summary.pdf")
+    doc.close()
+    monkeypatch.setattr(ing, "read_summary_text", lambda path: "\n".join(SUMMARY_LINES))
+
+
+def test_broker_summary_fills_ipo_fields_and_is_registered_as_document(env, monkeypatch):
+    tmp_path, conn = env
+    add_summary(tmp_path, monkeypatch)
+    run(tmp_path, conn)
+    row = conn.execute(
+        "SELECT offer_price, total_shares_offered, offering_size_try, free_float_ratio, "
+        "offering_start, offering_end, intermediary FROM ipos"
+    ).fetchone()
+    assert tuple(row) == (10.0, 5_000_000, 50_000_000, 25.0, "2025-02-12", "2025-02-14", None)
+    types = [r[0] for r in conn.execute("SELECT source_type FROM documents ORDER BY id")]
+    assert types == ["prospectus", "broker_summary"]
+
+
+def test_company_without_summary_keeps_null_ipo_fields(env):
+    tmp_path, conn = env
+    run(tmp_path, conn)
+    assert conn.execute("SELECT offer_price, offering_size_try FROM ipos").fetchone()[:] == (
+        None,
+        None,
+    )
+
+
+def test_company_without_prospectus_is_still_ingested(env, monkeypatch):
+    tmp_path, conn = env
+    monkeypatch.setattr(ing, "COMPANIES", (ing.CompanySpec("KLY", "Kly A.Ş.", "energy", ()),))
+    add_summary(tmp_path, monkeypatch, "KLY")
+    status = run(tmp_path, conn)
+    assert status["KLY"] == "no prospectus, fund use unknown"
+    row = conn.execute("SELECT prospectus_file, offer_price FROM ipos").fetchone()
+    assert tuple(row) == (None, 10.0)
