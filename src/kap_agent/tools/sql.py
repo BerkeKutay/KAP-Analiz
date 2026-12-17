@@ -18,6 +18,7 @@ Conventions:
 - A NULL value means the figure is not known or could not be read: say so, never guess it.
 - offer_price is TRY per share; total_shares_offered is nominal TRY; offering_size_try is \
 offer_price x shares in TRY; free_float_ratio is a percent (25.0 means 25%).
+- ipos.terms_source is the file the price/size/float/date figures come from (cite it).
 - ipo_fund_usage: each row is one use of the proceeds. pct_min/pct_max is a range in percent \
 (equal when a single value is stated). verified = 1 means two independent readings of the \
 scanned prospectus agree; verified = 0 means a single reading, mention that caveat. \

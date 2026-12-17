@@ -55,6 +55,7 @@ def _company_info(conn: sqlite3.Connection, query: str) -> dict[str, Any]:
     }
     if ipo is not None:
         info["ipo"] = {f: ipo[f] for f in _IPO_FIELDS}
+        info["ipo_source"] = ipo["terms_source"]  # where the IPO terms were read from
         info["ipo_missing_fields"] = [f for f in _IPO_FIELDS if ipo[f] is None]
         info["fund_usage"] = [
             dict(r)

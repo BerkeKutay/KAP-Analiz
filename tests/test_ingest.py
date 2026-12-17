@@ -178,6 +178,8 @@ def test_broker_summary_fills_ipo_fields_and_is_registered_as_document(env, monk
         "offering_start, offering_end, intermediary FROM ipos"
     ).fetchone()
     assert tuple(row) == (10.0, 5_000_000, 50_000_000, 25.0, "2025-02-12", "2025-02-14", None)
+    source = conn.execute("SELECT terms_source FROM ipos").fetchone()[0]
+    assert source == "disclosures/ACME_broker_summary.pdf"
     types = [r[0] for r in conn.execute("SELECT source_type FROM documents ORDER BY id")]
     assert types == ["prospectus", "broker_summary"]
 
@@ -185,10 +187,8 @@ def test_broker_summary_fills_ipo_fields_and_is_registered_as_document(env, monk
 def test_company_without_summary_keeps_null_ipo_fields(env):
     tmp_path, conn = env
     run(tmp_path, conn)
-    assert conn.execute("SELECT offer_price, offering_size_try FROM ipos").fetchone()[:] == (
-        None,
-        None,
-    )
+    row = conn.execute("SELECT offer_price, offering_size_try, terms_source FROM ipos").fetchone()
+    assert tuple(row) == (None, None, None)  # no summary, so no source is claimed
 
 
 def test_company_without_prospectus_is_still_ingested(env, monkeypatch):

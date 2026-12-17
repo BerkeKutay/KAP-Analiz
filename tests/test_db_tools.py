@@ -15,9 +15,11 @@ def db_path(tmp_path):
           (1, 'MOPAS', 'Mopaş Marketcilik Gıda Sanayi ve Ticaret A.Ş.', 'retail'),
           (2, 'BALSU', 'Balsu Gıda Sanayi ve Ticaret A.Ş.', 'food'),
           (3, 'VSNMD', 'Vişne Madencilik Üretim Sanayi ve Ticaret A.Ş.', 'mining');
-        INSERT INTO ipos (id, company_id, offer_price, offering_size_try, free_float_ratio)
-          VALUES (1, 1, 35.0, 2006550000, 21.0), (2, 2, 17.57, 4884460000, 25.0),
-                 (3, 3, NULL, NULL, NULL);
+        INSERT INTO ipos (id, company_id, offer_price, offering_size_try, free_float_ratio,
+                          terms_source)
+          VALUES (1, 1, 35.0, 2006550000, 21.0, 'disclosures/MOPAS_broker_summary.pdf'),
+                 (2, 2, 17.57, 4884460000, 25.0, NULL),
+                 (3, 3, NULL, NULL, NULL, NULL);
         INSERT INTO ipo_fund_usage (ipo_id, category, category_en, pct_min, pct_max,
                                     source_file, source_page, read_method, verified)
           VALUES (1, 'Yeni mağaza yatırımları', 'New stores', 40, 45, 'p.pdf', 276, 'vision', 0),
@@ -89,6 +91,7 @@ def test_company_by_ticker_case_insensitive(registry):
     r = call(registry, "get_company_info", company="mopas")
     assert r.content["ticker"] == "MOPAS"
     assert r.content["ipo"]["offer_price"] == 35.0
+    assert r.content["ipo_source"] == "disclosures/MOPAS_broker_summary.pdf"
     assert r.content["fund_usage"][0]["source_page"] == 276
     assert r.content["documents"][0]["page_count"] == 292
 

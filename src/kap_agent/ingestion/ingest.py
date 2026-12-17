@@ -160,12 +160,13 @@ def ingest(
         summary = _read_broker_summary(conn, company_id, spec, raw_dir)
         conn.execute(
             "INSERT INTO ipos (company_id, prospectus_file, offer_price, total_shares_offered, "
-            "free_float_ratio, offering_start, offering_end, offering_size_try) "
-            "VALUES (?, ?, ?, ?, ?, ?, ?, ?) ON CONFLICT(company_id) DO UPDATE SET "
+            "free_float_ratio, offering_start, offering_end, offering_size_try, terms_source) "
+            "VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?) ON CONFLICT(company_id) DO UPDATE SET "
             "prospectus_file=excluded.prospectus_file, offer_price=excluded.offer_price, "
             "total_shares_offered=excluded.total_shares_offered, "
             "free_float_ratio=excluded.free_float_ratio, offering_start=excluded.offering_start, "
-            "offering_end=excluded.offering_end, offering_size_try=excluded.offering_size_try",
+            "offering_end=excluded.offering_end, offering_size_try=excluded.offering_size_try, "
+            "terms_source=excluded.terms_source",
             (
                 company_id,
                 first_pdf,
@@ -175,6 +176,7 @@ def ingest(
                 summary.offering_start if summary else None,
                 summary.offering_end if summary else None,
                 summary.offering_size_try if summary else None,
+                f"disclosures/{spec.ticker}_broker_summary.pdf" if summary else None,
             ),
         )
         ipo_id = conn.execute("SELECT id FROM ipos WHERE company_id=?", (company_id,)).fetchone()[0]

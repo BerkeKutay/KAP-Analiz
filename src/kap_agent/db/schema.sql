@@ -26,7 +26,8 @@ CREATE TABLE IF NOT EXISTS ipos (
     offering_start       TEXT,        -- ISO date
     offering_end         TEXT,        -- ISO date
     intermediary         TEXT,
-    offering_size_try    REAL
+    offering_size_try    REAL,
+    terms_source         TEXT         -- file the price/size/float/date figures were read from
 );
 
 CREATE TABLE IF NOT EXISTS ipo_fund_usage (
