@@ -32,10 +32,12 @@ CREATE TABLE IF NOT EXISTS ipos (
 CREATE TABLE IF NOT EXISTS ipo_fund_usage (
     id          INTEGER PRIMARY KEY,
     ipo_id      INTEGER NOT NULL REFERENCES ipos(id),
-    category    TEXT NOT NULL,        -- e.g. debt repayment, investment, working capital
+    category    TEXT NOT NULL,        -- as printed in the prospectus (Turkish)
+    category_en TEXT,                 -- short English label from the vision pass; may be NULL
     pct_min     REAL,                 -- percent of proceeds; prospectuses often give a range
     pct_max     REAL,                 -- equals pct_min when a single value is stated
-    source_page INTEGER,              -- prospectus page the figure was read from
+    source_file TEXT,                 -- PDF the figure was read from (prospectuses can be split)
+    source_page INTEGER,              -- 1-based page of source_file
     read_method TEXT,                 -- 'text_layer' | 'ocr' | 'vision' | 'ocr+vision'
     verified    INTEGER NOT NULL DEFAULT 0,  -- 1 only if independent readers/checks agree
     CHECK (pct_min IS NULL OR pct_max IS NULL OR pct_min <= pct_max),
