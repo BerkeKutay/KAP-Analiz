@@ -76,7 +76,10 @@ def judge_item(
     needed = min(2, len(stems))
     overlaps = [sum(stem in line for stem in stems) for line in folded]
     if distinct:  # the line must also contain a word that sets this item apart from the others
-        overlaps = [o if any(d in ln for d in distinct) else 0 for o, ln in zip(overlaps, folded)]
+        overlaps = [
+            o if any(d in ln for d in distinct) else 0
+            for o, ln in zip(overlaps, folded, strict=True)
+        ]
     best = max(overlaps, default=0)
     if best < needed:
         return verdict("silent")
