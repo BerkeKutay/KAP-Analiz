@@ -20,3 +20,6 @@ data/processed/
 docs/learning-notes.md
 
 .DS_Store
+
+# Local tesseract language data
+.tessdata/
