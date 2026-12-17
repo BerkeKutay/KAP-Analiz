@@ -24,9 +24,11 @@ import pymupdf
 logger = logging.getLogger(__name__)
 
 # Lines of the SPK verification stamp that sit in the text layer of scanned pages too.
+# OCR garbles them ("Doğrulama Kodu;", "pk.gov.tr/dokuman-dogrulama"), so the patterns are
+# loose; the URL pattern is limited to short lines so real content is never dropped.
 _STAMP_PATTERNS = (
-    re.compile(r"^\s*Doğrulama Kodu:.*$", re.IGNORECASE),
-    re.compile(r"^\s*https?://(www\.)?spk\.gov\.tr/dokuman-dogrulama\S*\s*$", re.IGNORECASE),
+    re.compile(r"^\s*Do.rulama\s+Kodu\W.*$", re.IGNORECASE),
+    re.compile(r"^(?=.{0,90}$).*dokuman.{0,2}dogrulama.*$", re.IGNORECASE),
 )
 MIN_TEXT_CHARS = 200  # below this (after removing the stamp) a page counts as scanned
 DEFAULT_DPI = 200

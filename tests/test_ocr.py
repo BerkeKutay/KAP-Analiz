@@ -34,6 +34,25 @@ def test_strip_stamp_removes_only_stamp_lines():
     assert ocr.strip_stamp(text) == "Real content"
 
 
+@pytest.mark.parametrize(
+    "noisy",
+    [
+        "Doğrulama Kodu; 524cd157- - — -",
+        "Dogrulama Kodu. 524cd157-aa",
+        "pk.gov.tr/dokuman-dogrulama",
+        "ps://spk.gov.tr/dokuman-dogrulama",
+        "oğrulama Mesai dk gov tridokuman-dogrulama 524cd157",
+    ],
+)
+def test_strip_stamp_handles_ocr_garbled_stamp(noisy):
+    assert ocr.strip_stamp(f"{noisy}\nReal content") == "Real content"
+
+
+def test_strip_stamp_keeps_long_lines_mentioning_verification():
+    line = "Belge dokuman-dogrulama sayfasindan dogrulanabilir; " + "ayrinti " * 20
+    assert ocr.strip_stamp(line) == line.strip()
+
+
 def test_page_with_text_layer_is_not_ocred(tmp_path, fake_tesseract):
     pdf = make_pdf(tmp_path / "a.pdf", [LONG_TEXT])
     [result] = ocr.process_pdf(pdf, tmp_path / "out")
