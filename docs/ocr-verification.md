@@ -51,7 +51,7 @@ output is never trusted on its own.
 
 ## Planned, not done yet
 
-- Add `pct_min`/`pct_max` (and a `read_method` / `verified` marker) to the schema.
+- ~~Add `pct_min`/`pct_max`, `read_method`, `verified` to the schema.~~ Done.
 - Tesseract word-confidence (`tsv`) for the pages we actually use, as a cheap quality signal.
 - Re-OCR only unresolved critical pages with `tessdata_best` and 300 dpi.
 - Small hand-checked gold set (about 20 critical pages) to report a real error rate.

@@ -30,11 +30,18 @@ CREATE TABLE IF NOT EXISTS ipos (
 );
 
 CREATE TABLE IF NOT EXISTS ipo_fund_usage (
-    id         INTEGER PRIMARY KEY,
-    ipo_id     INTEGER NOT NULL REFERENCES ipos(id),
-    category   TEXT NOT NULL,         -- e.g. debt repayment, investment, working capital
-    percentage REAL,                  -- percent of proceeds
-    source_page INTEGER               -- prospectus page the figure was read from
+    id          INTEGER PRIMARY KEY,
+    ipo_id      INTEGER NOT NULL REFERENCES ipos(id),
+    category    TEXT NOT NULL,        -- e.g. debt repayment, investment, working capital
+    pct_min     REAL,                 -- percent of proceeds; prospectuses often give a range
+    pct_max     REAL,                 -- equals pct_min when a single value is stated
+    source_page INTEGER,              -- prospectus page the figure was read from
+    read_method TEXT,                 -- 'text_layer' | 'ocr' | 'vision' | 'ocr+vision'
+    verified    INTEGER NOT NULL DEFAULT 0,  -- 1 only if independent readers/checks agree
+    CHECK (pct_min IS NULL OR pct_max IS NULL OR pct_min <= pct_max),
+    CHECK (pct_min IS NULL OR (pct_min >= 0 AND pct_min <= 100)),
+    CHECK (pct_max IS NULL OR (pct_max >= 0 AND pct_max <= 100)),
+    CHECK (verified IN (0, 1))
 );
 
 CREATE TABLE IF NOT EXISTS disclosures (
