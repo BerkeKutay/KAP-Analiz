@@ -81,6 +81,44 @@ Measured locally (page counts, not accuracy):
 - The earlier wording "we read the PDFs" overstates this: we **searched
   everything as OCR text** and **extracted structure from selected pages**.
 
+### 1.6 Gemini vision vs Tesseract on the same pages
+- **Method:** same 21 Çitlekçi pages, one page image per request
+  (170 dpi), prompt "transcribe exactly", scored against the text layer
+  with the same code as 1.4 (`scripts/measure_vision.py`).
+- **Problem found:** Gemini returned an **empty reply on 6 of 21 pages
+  (29%)**. Cause: `finish_reason = RECITATION`, a filter that stops the
+  model when output resembles text it may have seen elsewhere (legal
+  boilerplate is common in prospectuses). The set of blocked pages varied
+  between runs (5, then 6), so it is not stable. Two more pages came back
+  partial (71% and 78% of the words), probably cut mid-page.
+- **Results on the 15 pages that did return text (5,522 words):**
+
+| | words exact | numbers exact (569) | `%` figures exact (39) |
+|---|---|---|---|
+| Gemini vision | 96.7% | 99.1% | 100% |
+| Tesseract (200 dpi) | 93.0% | 90.0% | 35.9% |
+
+- **Takeaways:** vision is far better where it matters (numbers, `%`),
+  but cannot be the only reader: nearly a third of pages may be blocked,
+  and an empty reply must be treated as "no data", never as "page is
+  blank". Best design: vision first, Tesseract fallback, and a flag on
+  which reader produced each number.
+- **Caveats:** one company, 15 usable pages; native pages (lower bound
+  for scans); blocked pages are excluded from the comparison, which
+  probably flatters Gemini a little because recitation-prone pages may
+  also be the dense legal ones. Failed empty replies are never cached.
+- **Lesson:** a measurement that silently counts failures as 0% is
+  misleading, and one that silently drops them is also misleading. Report
+  both: blocked count and score on the rest.
+
+### 1.7 Tables: is reading only a few of them a problem?
+Yes, for any question whose answer is a number in a table (financial
+statements, shareholder structure, board, sales by segment, prices). Those
+pages are about 20% of the corpus (about 462 pages) and are read as flat
+text with ~90% number accuracy and ~36% `%` accuracy. Structured tables
+are currently limited to fund use and IPO terms. Planned handling is in
+section 4 (item 3).
+
 ---
 
 ## 2. Verification design
@@ -145,7 +183,8 @@ Measured locally (page counts, not accuracy):
 ## 4. Open items (accuracy)
 
 1. Measure OCR accuracy on **real scanned pages** (needs a ground truth;
-   options: Gemini transcription of sampled pages, or hand-typed samples).
+   the vision reader is now measured at ~99% on numbers (1.6), so it can
+   serve as a reference only after a human spot-check of a few pages).
 2. Try `tessdata_best` or different page segmentation for the `%` problem.
 3. Decide how to treat tables: vision-read only the pages that matter, or
    a table-detection pass first.
