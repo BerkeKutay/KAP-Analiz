@@ -18,7 +18,8 @@ import pymupdf
 
 from kap_agent.ingestion.broker import parse_summary, read_summary_text
 from kap_agent.ingestion.compare import category_stems, judge_items
-from kap_agent.ingestion.fund_use import FundItem
+from kap_agent.ingestion.fund_use import FundItem, check_sum
+from kap_agent.ingestion.manual import StoredItem, apply_manual, load_manual
 from kap_agent.ingestion.pages import fold
 
 logger = logging.getLogger(__name__)
@@ -62,13 +63,6 @@ COMPANIES = (
     # Only a broker summary was found for Kalyon (no prospectus), so its fund use is unknown.
     CompanySpec("KLYPV", "Kalyon Güneş Teknolojileri Üretim A.Ş.", "energy", ()),
 )
-
-
-@dataclass(frozen=True)
-class StoredItem:
-    item: FundItem
-    verified: bool
-    source_page: int | None
 
 
 def locate_page(item: FundItem, page_texts: dict[int, str]) -> int | None:
@@ -127,11 +121,16 @@ def _read_broker_summary(conn, company_id: int, spec: CompanySpec, raw_dir: Path
 
 
 def ingest(
-    conn: sqlite3.Connection, raw_dir: Path, text_dir: Path, vision_dir: Path
+    conn: sqlite3.Connection,
+    raw_dir: Path,
+    text_dir: Path,
+    vision_dir: Path,
+    manual_path: Path | None = None,
 ) -> dict[str, str]:
     """Fill the database. Safe to re-run: each company's rows are replaced. Returns a status
     line per ticker for the caller to print."""
     status: dict[str, str] = {}
+    manual = load_manual(manual_path)
     for spec in COMPANIES:
         conn.execute(
             "INSERT INTO companies (ticker, name, sector) VALUES (?, ?, ?) "
@@ -191,21 +190,34 @@ def ingest(
                 evaluated.append(evaluate_record(rec, text_dir))
         counts = [sum(s.verified for s in ev) for ev in evaluated]
         chosen = choose_record(records, counts)
-        if chosen is None:
-            status[spec.ticker] = (
-                "no prospectus, fund use unknown"
-                if not spec.stems
-                else "no fund-use data (not found by the vision pass)"
-            )
+        sum_ok = chosen is not None and chosen["sum_check"] == "ok"
+        machine = evaluated[records.index(chosen)] if sum_ok else []
+        default_file = f"prospectuses/{chosen['stem']}.pdf" if chosen else first_pdf
+        stored = apply_manual(spec.ticker, machine, manual.get(spec.ticker, []))
+
+        if not stored:
+            if chosen is None:
+                status[spec.ticker] = (
+                    "no prospectus, fund use unknown"
+                    if not spec.stems
+                    else "no fund-use data (not found by the vision pass)"
+                )
+            else:
+                status[spec.ticker] = (
+                    f"fund use NOT stored: percentages do not add up ({chosen['sum_check']})"
+                )
+                logger.warning(
+                    "%s: fund use skipped, sum check %s", spec.ticker, chosen["sum_check"]
+                )
             continue
-        if chosen["sum_check"] != "ok":
-            status[spec.ticker] = (
-                f"fund use NOT stored: percentages do not add up ({chosen['sum_check']})"
+        final_check = check_sum(tuple(s.item for s in stored))
+        if final_check != "ok":
+            status[spec.ticker] = f"fund use NOT stored: percentages do not add up ({final_check})"
+            logger.warning(
+                "%s: fund use skipped after manual review, sum %s", spec.ticker, final_check
             )
-            logger.warning("%s: fund use skipped, sum check %s", spec.ticker, chosen["sum_check"])
             continue
 
-        stored = evaluated[records.index(chosen)]
         for s in stored:
             if s.source_page is None:
                 logger.warning("%s: no source page found for %r", spec.ticker, s.item.category)
@@ -219,9 +231,9 @@ def ingest(
                     s.item.category_en,
                     s.item.pct_min,
                     s.item.pct_max,
-                    f"prospectuses/{chosen['stem']}.pdf",
+                    s.source_file or default_file,
                     s.source_page,
-                    "ocr+vision" if s.verified else "vision",
+                    s.read_method or ("ocr+vision" if s.verified else "vision"),
                     int(s.verified),
                 ),
             )

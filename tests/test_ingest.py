@@ -113,7 +113,7 @@ def test_incomplete_sum_check_stores_nothing(env):
 
 def test_rerun_replaces_rows_instead_of_duplicating(env):
     tmp_path, conn = env
-    write_vision(tmp_path, record("ACME_prospectus", [item("Yatırım harcamaları", 60, 60)]))
+    write_vision(tmp_path, record("ACME_prospectus", [item("Yatırım harcamaları", 100, 100)]))
     run(tmp_path, conn)
     run(tmp_path, conn)
     for table in ("companies", "documents", "ipos", "ipo_fund_usage"):

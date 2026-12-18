@@ -29,6 +29,7 @@ def main() -> None:
             raw_dir=ROOT / "data/raw",
             text_dir=ROOT / "data/processed/text",
             vision_dir=ROOT / "data/processed/vision/fund_use",
+            manual_path=ROOT / "data/review/fund_use_manual.csv",
         )
     finally:
         conn.close()
