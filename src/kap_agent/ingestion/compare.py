@@ -19,11 +19,17 @@ from kap_agent.ingestion.pages import fold
 
 Verdict = Literal["agree", "conflict", "silent"]
 
-_STEM_LEN = 5
-_STOP = {"icin", "olarak", "yoluyla", "ile", "ve", "veya", "yapilacak", "olan", "gelen"}
+_STEM_LEN = 5  # words are cut to this many letters, so "yatirim" and "yatirimlarinda" match
+_MIN_WORD = 3  # short acronyms such as "GES" must count: they often tell items apart
+_STOP = {
+    "icin", "olarak", "yoluyla", "ile", "ve", "veya", "yapilacak", "olan", "gelen",
+    "ila", "bir", "her", "tum", "gibi", "kadar", "gore", "ise",
+}  # fmt: skip
 # "%35-%45", "% 35 ila %45", "35 - 45 %"
 _RANGE = re.compile(r"%?\s*(\d{1,3})\s*(?:-|–|—|ila|ile)\s*%?\s*(\d{1,3})\s*%?")
-_TRAILING_NUMBER = re.compile(r"(?<![\d.,])(\d{1,3})\s*$")
+# A bare figure at the end of a table row counts only if it is a clean integer after a space:
+# "“010" or "“5" are garbled "%10" / "%5" and must not be trusted.
+_TRAILING_NUMBER = re.compile(r"(?<!\S)([1-9]\d{0,2})\s*$")
 _FIGURE_LINE_MAX = 12
 _PERCENT_ONLY = re.compile(r"^\s*%\s*(\d{1,3})\s*$")
 _SINGLE = re.compile(r"%\s*(\d{1,3})|(\d{1,3})\s*%")
@@ -40,7 +46,7 @@ class ItemVerdict:
 
 def category_stems(category: str) -> set[str]:
     words = re.findall(r"[a-z]+", fold(category))
-    return {w[:_STEM_LEN] for w in words if len(w) >= _STEM_LEN and w not in _STOP}
+    return {w[:_STEM_LEN] for w in words if len(w) >= _MIN_WORD and w not in _STOP}
 
 
 def _percents_in(line: str) -> list[tuple[float, float]]:
@@ -74,10 +80,12 @@ def judge_item(
     # A line only counts if it shares at least two of the category's words: a lone generic
     # word such as "finansman" or "yatirim" must not tie a line to the wrong item.
     needed = min(2, len(stems))
-    overlaps = [sum(stem in line for stem in stems) for line in folded]
+    # A stem must start a word: the acronym "ges" must not match inside other words.
+    patterns = {stem: re.compile(r"\b" + re.escape(stem)) for stem in stems}
+    overlaps = [sum(bool(p.search(line)) for p in patterns.values()) for line in folded]
     if distinct:  # the line must also contain a word that sets this item apart from the others
         overlaps = [
-            o if any(d in ln for d in distinct) else 0
+            o if any(patterns[d].search(ln) for d in distinct if d in patterns) else 0
             for o, ln in zip(overlaps, folded, strict=True)
         ]
     best = max(overlaps, default=0)

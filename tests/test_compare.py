@@ -1,3 +1,5 @@
+import pytest
+
 from kap_agent.ingestion.compare import category_stems, judge_item, judge_items
 from kap_agent.ingestion.fund_use import FundItem
 
@@ -105,3 +107,27 @@ def test_single_distinctive_word_in_an_unrelated_sentence_is_not_enough():
     items = (item("tarımsal yatırımlarda", 15, 15), item("yeni mağaza yatırımlarında", 40, 40))
     out = judge_items(items, "tarım faaliyetleri yürütmektedir; halka arzın %15'i")
     assert out[0].verdict != "agree"
+
+
+def test_short_acronym_separates_items_with_the_same_generic_word():
+    # Real Çitlekçi case: "GES Yatırımı" was "verified" by the line of "Yeni Depo Yatırımları".
+    items = (item("Yurt İçi Yeni Depo Yatırımları", 10, 20), item("GES Yatırımı", 10, 20))
+    text = (
+        "c) Yurt İçi Yeni Depo Yatırımları: net gelirinin %10 – %20\n"
+        "d) GES Yatırımı: net gelirinin %10 – %20"
+    )
+    out = judge_items(items, text)
+    assert [v.verdict for v in out] == ["agree", "agree"]
+    assert "GES" in out[1].evidence and "Depo" in out[0].evidence
+
+
+def test_acronym_does_not_match_inside_other_words():
+    lines = ["Değerlendirilmesi için %10 – %20 yatırım"]
+    assert judge_item(item("GES Yatırımı", 10, 20), lines).verdict == "silent"
+
+
+@pytest.mark.parametrize("garbled", ["Diğer projelerin finansmanı “010", "Pazarlama giderleri “5"])
+def test_garbled_trailing_figure_is_not_evidence(garbled):
+    category = garbled.rsplit(" ", 1)[0]
+    value = 10 if "010" in garbled else 5
+    assert judge_item(item(category, value, value), [garbled]).verdict == "silent"
