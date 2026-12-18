@@ -103,6 +103,48 @@ VSNMD still has no fund-use rows.
 Caveat: this shows the vision model was right on these 13 rows; it does not measure the
 OCR error rate of prose, and price/size for AKFIS, CITAS, GLRMK is still missing.
 
+## Measured OCR error rate (2026-12-18)
+
+Method (`scripts/measure_ocr.py`, local only): Çitlekçi's PDF has a real text layer. 21 pages
+(7,946 words, every 12th eligible page of both parts) were rendered to images, read with the
+same tesseract settings as the pipeline and compared with the text layer. Order-independent
+"exact words" is the fair measure; WER also counts reading-order differences in tables.
+
+| dpi | exact words | numbers exact (711) | `%` figures exact (40) |
+|---|---|---|---|
+| 120 | 92.4% | 85.9% | 25.0% |
+| **200 (pipeline)** | **93.4%** (94.2% ignoring accents) | **90.0%** | **37.5%** |
+| 300 | 93.6% | 90.9% | 45.0% |
+
+Findings:
+- Prose is read well enough for search: about 93% of words exactly right on clean digital pages.
+- **About 10% of numbers are wrong even on clean pages, and most `%` figures are wrong.**
+  The `%` sign is read as `9`/`90`/`96` (`%120` became `96120`), turning `%20` into `9620`.
+  The same pattern explains the garbled fund-use figures found earlier.
+- Resolution helps only a little (300 dpi: 90.9% / 45%); it does not fix the `%` problem.
+- Caveats: (1) clean digital pages are easier than real scans, so this is a LOWER BOUND on the
+  error rate of the seven scanned prospectuses; (2) only one company, 21 pages, and just 40
+  `%` figures, so treat the `%` rate as indicative; (3) a first run overstated errors because
+  `'` vs typographic `’` and digital-signature timestamps were counted as mistakes; both are
+  now normalised.
+
+Consequences:
+- Never quote a number or percentage from OCR prose without a second source. Fund use and IPO
+  terms are protected by the second reader, the sum check, broker summaries and manual review;
+  free-text search results (Stage 2) are NOT, and must be treated as unverified for figures.
+- Not measured: the real error rate on scanned pages. That needs ground truth for scanned
+  text, for example a vision-model transcription of sampled prose pages (sends more page
+  images to the Gemini API, so it needs explicit approval).
+
+## Comparison fixes after a self-audit (2026-12-18)
+
+Asked whether the 10 machine-verified rows were trustworthy, the evidence behind each was
+printed. Two weaknesses were found and fixed: "GES Yatırımı" was matched to the line of "Yeni
+Depo Yatırımları" because the 3-letter acronym was ignored (the value 10-20 was in fact right,
+as the text layer on p.115 shows), and garbled figures such as `“010` were accepted as proof.
+Now 22 of 23 rows are verified; EGEGY "Pazarlama ve genel yönetim giderleri" (5%) is not,
+though 45+40+10+5 = 100.
+
 ## Planned, not done yet
 
 - ~~Add `pct_min`/`pct_max`, `read_method`, `verified` to the schema.~~ Done.

@@ -67,7 +67,7 @@ uv run pytest
 
 ## Sınırlamalar (dürüst liste)
 
-- Dokuz şirket. 23 fon kullanımı satırının hepsi doğrulanmış: 10'u iki bağımsız makine okumasıyla, 13'ü PDF'e bakılarak elle (`data/review/fund_use_manual.csv`). Doğrulanmamış her yeni satır `verified = 0` olur ve agent bunu söyler.
+- Dokuz şirket. 23 fon kullanımı satırının 22'si doğrulanmış (9'u iki bağımsız makine okumasıyla, 13'ü PDF'e bakılarak elle, `data/review/fund_use_manual.csv`); biri değil ve işaretli. OCR `%` işaretini yanlış okuyor: temiz sayfalarda sayıların yaklaşık %10'u ve `%` rakamlarının çoğu hatalı çıktı ([docs/ocr-verification.md](docs/ocr-verification.md)); bu yüzden serbest OCR metnindeki rakamlara ikinci bir kaynak olmadan güvenilmemeli.
 - Vişne Madencilik'in fon kullanımı yok (yüzdeler toplamı tutmadı). Akfen, Çitlekçi ve Gülermak için fiyat ve büyüklük henüz yok (aracı kurum özeti yok); Kalyon'un izahnamesi yok. Aracı kurum sütunu her yerde boş.
 - KAP otomatik isteklere kapalı, bu yüzden `disclosures` tablosu boş ve henüz KAP verisi kullanılmıyor.
 - İzahname metninde anlamsal arama yok (Aşama 2). Risk veya iş tanımı soruları cevaplanamaz.

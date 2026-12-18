@@ -67,7 +67,7 @@ uv run pytest
 
 ## Limitations (honest list)
 
-- Nine companies. All 23 use-of-proceeds rows are verified: 10 by two independent machine readings, 13 checked by hand against the PDF (`data/review/fund_use_manual.csv`). Any future row that is not confirmed is marked `verified = 0` and the agent says so.
+- Nine companies. 22 of 23 use-of-proceeds rows are verified (9 by two independent machine readings, 13 checked by hand against the PDF in `data/review/fund_use_manual.csv`); one is not and is flagged. OCR misreads the `%` sign: on clean pages about 10% of numbers and most `%` figures came out wrong (see [docs/ocr-verification.md](docs/ocr-verification.md)), so numbers from free OCR text must not be trusted without a second source.
 - Vişne Madencilik has no use-of-proceeds data (its percentages did not add up). Akfen, Çitlekçi and Gülermak have no price or size yet (no broker summary); Kalyon has no prospectus. The intermediary column is empty everywhere.
 - KAP blocks automated requests, so the `disclosures` table is empty and no KAP data is used yet.
 - No semantic search over prospectus text yet (Stage 2). Questions about risks or business descriptions cannot be answered.
