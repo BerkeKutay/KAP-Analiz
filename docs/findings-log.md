@@ -169,6 +169,34 @@ line) and name a table topic. Pages per kind across 9 prospectuses:
   Because the model can answer "not this kind of table", wrong picks cost
   a request, not wrong data.
 
+### 1.9 Vision read of 58 table pages on real scans
+`scripts/read_tables.py`: the 58 pages from 1.8, one image per request
+(200 dpi), prompt "transcribe every table; write ? if unreadable; reply
+NO_TABLE if there is none". Transcripts are kept locally; summary in
+`data/processed/vision/tables_summary.csv`.
+
+- **Outcome:** 53 pages read, 5 answered NO_TABLE (prose or list pages the
+  keyword finder picked), **0 blocked** (versus 6 of 21 on prose pages in
+  1.6, so the RECITATION filter hit prose transcription, not table
+  transcription, at least in this sample).
+- **Agreement with Tesseract text:** of 4,939 numbers the vision model
+  read, 4,193 (84.9%) also occur somewhere in that page's OCR text.
+  By company: EGEGY 97%, AKFIS 93%, BALSU 87%, DSTKF 86%, GLRMK 85%,
+  VSNMD 77%, MOPAS 75%. Worst pages: MOPAS p.20 (27%), VSNMD p.148 (46%),
+  DSTKF p.100 (58%).
+- **How to read this number:** it is a rough, generous measure. A number
+  counts as agreeing if the same string appears anywhere on the OCR page
+  (no position check), so true OCR accuracy on these tables is lower than
+  85%. The vision side is assumed right because it scored 99% on numbers
+  in 1.6, but that was prose on clean pages; on these scans it is
+  **not yet independently verified**. Disagreements mean "one of the two
+  is wrong", not "OCR is wrong".
+- **Why companies differ:** EGEGY and AKFIS tables are cleaner scans;
+  MOPAS and VSNMD have heavily degraded pages. Scan quality dominates.
+- **Next:** parse transcripts into structured rows only where both
+  readers agree or a human checked; anything else is stored with the
+  reader flag and `verified=0`.
+
 ---
 
 ## 2. Verification design
