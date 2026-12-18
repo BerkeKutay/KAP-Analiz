@@ -39,7 +39,7 @@ uv run python scripts/ingest.py              # data/processed/kap.db oluştur
 SPK izahnamelerinin çoğu taranmış resimdir ve tesseract tablo hücrelerindeki rakamları yanlış okur (örneğin `%55-%65`, `455-9965` çıktı). Bu yüzden bir rakama tek okumayla güvenilmez:
 
 - görüntü okuyabilen bir model, fon kullanımı sayfalarını bağımsız ikinci okuyucu olarak okur;
-- iki okuma satır satır karşılaştırılır; yalnızca uyuşma `verified = 1` yapar;
+- iki okuma satır satır karşılaştırılır; uyuşma (ya da CSV'ye kaydedilmiş bir insan kontrolü) `verified = 1` yapar;
 - yüzdeler 100'e ulaşabilmeli, değilse şirketin fon kullanımı hiç kaydedilmez;
 - her rakam kaynak dosya ve sayfasını taşır, agent yalnızca araçların döndürdüğü kaynakları gösterebilir;
 - okunamayan her şey `NULL` kalır ve agent bilmediğini söyler.
@@ -67,7 +67,7 @@ uv run pytest
 
 ## Sınırlamalar (dürüst liste)
 
-- Dokuz şirket. 23 fon kullanımı satırının yalnızca 10'u doğrulanmış (`verified = 1`); kalanı tek okumaya dayanır ve agent bunu söyler.
+- Dokuz şirket. 23 fon kullanımı satırının hepsi doğrulanmış: 10'u iki bağımsız makine okumasıyla, 13'ü PDF'e bakılarak elle (`data/review/fund_use_manual.csv`). Doğrulanmamış her yeni satır `verified = 0` olur ve agent bunu söyler.
 - Vişne Madencilik'in fon kullanımı yok (yüzdeler toplamı tutmadı). Akfen, Çitlekçi ve Gülermak için fiyat ve büyüklük henüz yok (aracı kurum özeti yok); Kalyon'un izahnamesi yok. Aracı kurum sütunu her yerde boş.
 - KAP otomatik isteklere kapalı, bu yüzden `disclosures` tablosu boş ve henüz KAP verisi kullanılmıyor.
 - İzahname metninde anlamsal arama yok (Aşama 2). Risk veya iş tanımı soruları cevaplanamaz.

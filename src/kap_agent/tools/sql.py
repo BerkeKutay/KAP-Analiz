@@ -20,8 +20,10 @@ Conventions:
 offer_price x shares in TRY; free_float_ratio is a percent (25.0 means 25%).
 - ipos.terms_source is the file the price/size/float/date figures come from (cite it).
 - ipo_fund_usage: each row is one use of the proceeds. pct_min/pct_max is a range in percent \
-(equal when a single value is stated). verified = 1 means two independent readings of the \
-scanned prospectus agree; verified = 0 means a single reading, mention that caveat. \
+(equal when a single value is stated). verified = 1 means the figure was confirmed (two \
+independent readings of the scanned page agreed, or a person checked it against the \
+PDF); verified = 0 \
+means a single machine reading, mention that caveat. \
 source_file and source_page tell where the figure is printed: cite them.
 - category is the Turkish text from the prospectus; category_en is a short English label.
 - A company with no ipo_fund_usage rows has no usable use-of-proceeds data.

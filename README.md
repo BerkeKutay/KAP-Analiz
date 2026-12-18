@@ -39,7 +39,7 @@ uv run python scripts/ingest.py              # build data/processed/kap.db
 Most SPK prospectuses are scanned images, and tesseract misreads digits inside table cells (for example `%55-%65` came out as `455-9965`). So a number is never trusted on one reading:
 
 - a vision model reads the fund-use pages as an independent second reader;
-- the two readings are compared line by line; only agreement sets `verified = 1`;
+- the two readings are compared line by line; agreement (or a human check recorded in a CSV) sets `verified = 1`;
 - percentages must be able to add up to 100, otherwise the company's fund use is not stored at all;
 - every figure keeps its source file and page, and the agent may only cite sources the tools return;
 - anything unreadable stays `NULL` and the agent says it does not know.
@@ -67,7 +67,7 @@ uv run pytest
 
 ## Limitations (honest list)
 
-- Nine companies. Only 10 of 23 use-of-proceeds rows are verified (`verified = 1`); the rest rest on one reading and the agent says so.
+- Nine companies. All 23 use-of-proceeds rows are verified: 10 by two independent machine readings, 13 checked by hand against the PDF (`data/review/fund_use_manual.csv`). Any future row that is not confirmed is marked `verified = 0` and the agent says so.
 - Vişne Madencilik has no use-of-proceeds data (its percentages did not add up). Akfen, Çitlekçi and Gülermak have no price or size yet (no broker summary); Kalyon has no prospectus. The intermediary column is empty everywhere.
 - KAP blocks automated requests, so the `disclosures` table is empty and no KAP data is used yet.
 - No semantic search over prospectus text yet (Stage 2). Questions about risks or business descriptions cannot be answered.

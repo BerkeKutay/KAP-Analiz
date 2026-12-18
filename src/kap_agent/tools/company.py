@@ -84,10 +84,11 @@ def make_company_info_tool(db_path: Path) -> Tool:
         description=(
             "Get everything known about one company in one call: sector, IPO terms (price in "
             "TRY per share, offering size in TRY, free float percent, dates), use of proceeds "
-            "(percent ranges; verified=1 means two independent readings agree, 0 means a "
-            "single reading) and the source documents. A null field means the figure is not "
-            "known: say so, do not guess. Prefer this over run_sql when the question is about "
-            "one company. Accepts the ticker (e.g. MOPAS) or a name (e.g. 'Mopaş')."
+            "(percent ranges; verified=1 means confirmed by two independent readings or by a "
+            "human check, 0 means a single machine reading) and the source documents. "
+            "A null field means the figure is not known: say so, do not guess. Prefer this over "
+            "run_sql when the question is about one company. Accepts the ticker (e.g. MOPAS) or a "
+            "name (e.g. 'Mopaş')."
         ),
         parameters={
             "type": "object",

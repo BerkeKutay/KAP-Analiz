@@ -91,6 +91,18 @@ Findings:
 - Known limit: AKFIS (3/3 correct by hand) stays unverified because the garbled table line
   matches only half the range and the prose line shares one category word.
 
+## Manual review (2026-12-18)
+
+The 13 rows that no second reader could confirm were listed with PDF pages and checked
+by the project owner against the PDFs; all 13 were correct, including MOPAS agricultural
+investment = 15% (tesseract's `%5` was the misread). Decisions live in
+`data/review/fund_use_manual.csv` and are re-applied on every ingest
+(`read_method = 'manual'`). Final state: 23 of 23 rows verified (10 machine, 13 manual);
+VSNMD still has no fund-use rows.
+
+Caveat: this shows the vision model was right on these 13 rows; it does not measure the
+OCR error rate of prose, and price/size for AKFIS, CITAS, GLRMK is still missing.
+
 ## Planned, not done yet
 
 - ~~Add `pct_min`/`pct_max`, `read_method`, `verified` to the schema.~~ Done.
