@@ -197,6 +197,35 @@ NO_TABLE if there is none". Transcripts are kept locally; summary in
   readers agree or a human checked; anything else is stored with the
   reader flag and `verified=0`.
 
+### 1.10 From transcripts to structured rows: what the shareholder pages show
+Looked at the vision transcripts of the 13 "shareholders" pages before
+writing any parser.
+
+- **Reading quality looks good, layouts are not uniform.** Akfen lists one
+  parent with share groups A/B and separate capital and voting columns;
+  Mopaş repeats one percentage for both of a person's share groups
+  (`Fatma NARMAN ÜLKÜ | A | 5.750.000 | 20,26` and `| B | 40.848.000 |
+  20,26`: the % is the person's total, not the row's share); Vişne lists
+  capital and voting percentages per group; one Mopaş table is a
+  seller list with percentages of the post-IPO capital. A generic
+  "name, shares, percent" parser would silently double count Mopaş.
+- **The page picker missed the main table for 4 of 7 companies.** Balsu,
+  Destek, Ege Gübre and Gülermak "shareholder" picks were a balance
+  sheet, a loan list, prose, or a cost table; their real ownership table
+  was not on the sent pages. Only Akfen, Mopaş and Vişne have one.
+- **Placeholders work as designed:** the model wrote `?` for unreadable
+  cells (for example a column header on Mopaş p.218) instead of guessing.
+- **Decision:** do not build a one-size parser. Next steps, smallest first:
+  (1) use the transcripts as better text for those 53 pages in the Stage 2
+  search index, tagged with the reader (`vision`) so answers can say where
+  a number came from; (2) for ownership, send the right pages (needs a
+  better finder and fresh approval) and store rows per company with the
+  column meaning written down; (3) check each stored table with sums
+  (percentages of the same column must add to ~100).
+- **Lesson:** a structured schema is an interpretation, not a copy. The
+  same printed number can mean "row share" or "person total"; decide the
+  meaning per table and test it with a sum before trusting it.
+
 ---
 
 ## 2. Verification design
