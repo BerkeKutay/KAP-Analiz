@@ -21,18 +21,31 @@ TABLE_KINDS: dict[str, tuple[tuple[re.Pattern[str], int], ...]] = {
         (re.compile(r"halka arz oncesi|halka arz sonrasi"), 3),
     ),
     "financials": (
-        (re.compile(r"ozet finansal|finansal durum tablosu|bilanco"), 4),
-        (re.compile(r"kar veya zarar|gelir tablosu|nakit akis"), 4),
-        (re.compile(r"toplam varlik|toplam kaynak|donen varlik|duran varlik"), 2),
-        (re.compile(r"net donem kar|hasilat|satis gelir"), 2),
+        # heading words or typical row labels; continuation pages have only the rows
+        (
+            re.compile(
+                r"ozet finansal|finansal durum tablosu|bilanco|kar veya zarar|gelir tablosu"
+                r"|nakit akis|toplam varlik|toplam kaynak|donen varlik|duran varlik"
+                r"|net donem kar|hasilat"
+            ),
+            4,
+        ),
+        (re.compile(r"toplam (varlik|kaynak|yukumluluk)|brut kar|esas faaliyet"), 2),
+        (re.compile(r"satis gelir|ozkaynak"), 2),
     ),
     "board": (
         (re.compile(r"yonetim kurulu uye|yonetim kurulu (baskan|uyeleri)"), 4),
         (re.compile(r"gorev suresi|goreve baslama|bagimsiz uye"), 2),
     ),
     "segments": (
-        (re.compile(r"(satis|gelir)\w* (dagilim|kirilim)|segment"), 4),
-        (re.compile(r"faaliyet alan\w* gore|urun grubu|bolgesel"), 2),
+        (
+            re.compile(
+                r"segment|(satis|gelir|hasilat)\w* (dagilim|kirilim)|sektorel (dagilim|kirilim)"
+                r"|urun (bazinda|gruplar|kategori)|yurt ?ici\b.{0,25}yurt ?disi"
+            ),
+            4,
+        ),
+        (re.compile(r"faaliyet alan\w* gore|bolgesel|ihracat"), 2),
     ),
     "debt": (
         (re.compile(r"finansal borc|banka kredi|kredi borc|borclanma"), 3),
@@ -40,6 +53,8 @@ TABLE_KINDS: dict[str, tuple[tuple[re.Pattern[str], int], ...]] = {
     ),
 }
 MIN_WEIGHT = 6
+HEAD_LINES = 10  # a topic named in the first lines is a heading; later it may be a passing remark
+MIN_NUMBER_LINES = 0.3  # share of lines carrying at least two numbers
 _NUMBER = re.compile(r"\d[\d.,]*")
 
 
@@ -58,14 +73,30 @@ def table_likeness(text: str) -> tuple[int, int]:
     return len(_NUMBER.findall(text)), len(lines)
 
 
+def _number_line_share(text: str) -> float:
+    lines = [ln for ln in text.splitlines() if ln.strip()]
+    if not lines:
+        return 0.0
+    return sum(len(_NUMBER.findall(ln)) >= 2 for ln in lines) / len(lines)
+
+
 def classify_page(text: str) -> dict[str, float]:
-    """Score per kind for one page; empty when it is not table-like or names no topic."""
+    """Score per kind for one page; empty when it is not table-like or names no topic.
+
+    The first signal of a kind is its main topic words. It must appear in the first
+    HEAD_LINES lines (a heading) or at least twice on the page, so a passing mention in
+    prose does not make the page a candidate.
+    """
     numbers, lines = table_likeness(text)
-    if numbers < 20 or lines == 0 or numbers / lines < 0.8:
+    if numbers < 20 or lines == 0 or _number_line_share(text) < MIN_NUMBER_LINES:
         return {}
     folded = fold(text)
+    head = fold("\n".join(text.splitlines()[:HEAD_LINES]))
     out: dict[str, float] = {}
     for kind, signals in TABLE_KINDS.items():
+        main = signals[0][0]
+        if not main.search(head) and len(main.findall(folded)) < 2:
+            continue
         weight = sum(w * min(len(p.findall(folded)), 3) for p, w in signals if p.search(folded))
         if weight >= MIN_WEIGHT:
             out[kind] = weight + min(numbers / 20, 5)
@@ -84,3 +115,29 @@ def find_table_pages(text_dir: Path) -> list[TableCandidate]:
                     )
                 )
     return out
+
+
+# What is worth a vision read (see docs/findings-log.md 1.8): numbers whose errors matter.
+# Board and debt pages stay as searchable text: board tables are mostly names (Tesseract reads
+# words well) and debt pages are mostly prose, so a vision read adds little for its cost.
+SEND_ALL = ("shareholders", "segments")
+SEND_TOP_PER_COMPANY = {"financials": 6}
+NATIVE_TEXT = ("CITAS_part1", "CITAS_part2")  # real text layer: already exact, never send
+
+
+def build_send_list(candidates: list[TableCandidate]) -> list[TableCandidate]:
+    """Pick the pages a vision model should read, at most one entry per (company, page)."""
+    chosen: dict[tuple[str, int], TableCandidate] = {}
+    pool = [c for c in candidates if c.company not in NATIVE_TEXT]
+    for c in pool:
+        if c.kind in SEND_ALL:
+            chosen.setdefault((c.company, c.page), c)
+    for kind, top in SEND_TOP_PER_COMPANY.items():
+        for company in sorted({c.company for c in pool}):
+            ranked = sorted(
+                (c for c in pool if c.company == company and c.kind == kind),
+                key=lambda c: (-c.score, c.page),
+            )
+            for c in ranked[:top]:
+                chosen.setdefault((c.company, c.page), c)
+    return sorted(chosen.values(), key=lambda c: (c.company, c.page))

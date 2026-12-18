@@ -145,6 +145,30 @@ line) and name a table topic. Pages per kind across 9 prospectuses:
   with a letter in it is a cheap, reliable "do not trust" signal.
 - Status: list only. No page images were sent.
 
+**Tuning round (same day):**
+- First scan over-matched (334 pages): prose that mentions a topic counted.
+  Tightening it with "topic in the first 10 lines, or at least twice on the
+  page" plus "at least 30% of lines carry two or more numbers" fell to 102
+  pages, which was **too strict**: continuation pages of a balance sheet
+  have no heading, and Ege Gübre/Balsu lost every finance page. Fixed by
+  letting finance match on typical row labels (`toplam varlıklar`,
+  `hasılat`, `net dönem karı`...) instead of headings. Result: 209 pages.
+  Lesson: tune precision and recall together, and check against pages you
+  know are positives (here: pages containing `toplam varlık`).
+- Segments: the word "segment" is rare. Real prospectuses describe sales
+  breakdown as customers/channels/product groups or domestic vs. export,
+  so the kind now also matches those phrases (4 pages found, still weak).
+- Board tables are mostly names, titles and dates with few numbers, so
+  the numeric table heuristic cannot see them (about 30 board-related
+  pages per company). Decision: leave board and debt as searchable text,
+  since Tesseract reads words at ~93% and the numbers there matter less.
+- Çitlekçi has a real text layer, so it is never sent to a vision model.
+- **Proposed vision list: 58 pages** (shareholders + segments all;
+  top 6 finance pages per company). Roughly half of the finance picks
+  are real statements; the rest are analysis prose with many numbers.
+  Because the model can answer "not this kind of table", wrong picks cost
+  a request, not wrong data.
+
 ---
 
 ## 2. Verification design

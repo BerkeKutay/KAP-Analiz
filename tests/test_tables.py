@@ -30,3 +30,18 @@ def test_find_table_pages_reads_folder(tmp_path):
     (d / "page_0008.txt").write_text("plain prose", encoding="utf-8")
     found = find_table_pages(tmp_path)
     assert [(c.company, c.page, c.kind) for c in found] == [("ACME", 7, "board")]
+
+
+def test_send_list_skips_native_text_and_limits_financials():
+    from kap_agent.ingestion.tables import TableCandidate, build_send_list
+
+    cands = [TableCandidate("ACME", "financials", p, float(p), 50) for p in range(1, 11)]
+    cands += [TableCandidate("CITAS_part1", "shareholders", 3, 9.0, 50)]
+    cands += [TableCandidate("ACME", "shareholders", 3, 9.0, 50)]
+    cands += [TableCandidate("ACME", "board", 20, 9.0, 50)]
+    send = build_send_list(cands)
+    pages = [(c.company, c.page) for c in send]
+    assert ("CITAS_part1", 3) not in pages  # native text layer
+    assert ("ACME", 20) not in pages  # board stays text-only
+    assert ("ACME", 3) in pages  # shareholders always
+    assert len([p for p in pages if p[0] == "ACME"]) <= 7  # 6 financials + 1 shareholder page
