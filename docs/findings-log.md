@@ -119,6 +119,32 @@ text with ~90% number accuracy and ~36% `%` accuracy. Structured tables
 are currently limited to fund use and IPO terms. Planned handling is in
 section 4 (item 3).
 
+### 1.8 Table inventory (local keyword scan, nothing sent anywhere)
+`scripts/find_tables.py` marks pages that are table-like (many numbers per
+line) and name a table topic. Pages per kind across 9 prospectuses:
+
+| kind | pages |
+|---|---|
+| financials (balance sheet, income, cash flow, summary) | 180 |
+| debt / borrowing | 155 |
+| shareholders (ownership before/after IPO) | 38 |
+| board members and pay | 21 |
+| segments (sales breakdown) | 2 |
+
+- 334 distinct pages in total (about 15% of 2,281; a page can match
+  several kinds).
+- **Precision is moderate, recall unknown.** Spot check: shareholder and
+  board hits were on target, but the "shareholders" kind also matched a
+  dilution table, "board" matched a pay table, "debt" matched prose about
+  funding sources. The "segments" kind found almost nothing, so either
+  the wording differs ("faaliyet gelirlerinin dağılımı"?) or those tables
+  are images with little text; this needs a look at real pages.
+- **Real scan evidence of number errors** (MOPAS p.19, balance sheet):
+  `2.067.BB0.312`, `1.416.779.624]`, `1.328,287.235`. Letters inside
+  numbers and brackets next to numbers are typical OCR damage; a number
+  with a letter in it is a cheap, reliable "do not trust" signal.
+- Status: list only. No page images were sent.
+
 ---
 
 ## 2. Verification design
