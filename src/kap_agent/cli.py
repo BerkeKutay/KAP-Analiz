@@ -38,11 +38,15 @@ def main(argv: list[str] | None = None) -> int:
         print(f"Database not found: {db_path}. Run scripts/ingest.py first.", file=sys.stderr)
         return 2
 
+    index_dir = Path(settings.index_dir)
+    if not index_dir.is_absolute():
+        index_dir = ROOT / index_dir
+
     try:
         result = run_agent(
             args.question,
             GeminiClient(settings),
-            build_registry(db_path),
+            build_registry(db_path, index_dir),
             max_steps=args.max_steps,
         )
     except Exception as exc:  # quota, network, auth: show a short message, not a traceback

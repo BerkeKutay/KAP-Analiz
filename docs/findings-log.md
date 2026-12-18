@@ -302,3 +302,72 @@ writing any parser.
 6. EGEGY "Pazarlama" 5% is unverified.
 7. Price/size for AKFIS, CITAS, GLRMK; Vişne fund use; `intermediary`;
    KAP `disclosures` table are empty or missing.
+
+---
+
+## 5. Stage 2: retrieval (RAG)
+
+### 5.1 Setup
+- 9,750 chunks (about 800 characters, 120 overlap, never across a page) from
+  2,281 pages; 160 of them from the 53 vision-read table pages, which replace
+  the OCR text of those pages. Each chunk keeps file, PDF page, section
+  heading and reader (`ocr` / `vision`).
+- Embeddings: `intfloat/multilingual-e5-small` through PyTorch, local; index
+  build took 292 s on an M1 with 8 GB (model peaked around 770 MB).
+  Store: ChromaDB, cosine.
+
+### 5.2 Section headings: OCR noise looked like headings
+First heading detector (any short all-caps line) produced 579 "sections"
+such as `THINS PEER` and `WE MA A`. Requiring the numbered SPK form
+(`5. RİSK FAKTÖRLERİ`) gave 55 sections that match the real prospectus
+structure. Lesson: look at the distinct values of an extracted field.
+
+### 5.3 First retrieval check was poor, and our own yardstick was too narrow
+`scripts/eval_retrieval.py`: for 7 companies, does the page we know holds the
+fund-use table (from the verified DB rows) appear in the top 5, and the same
+for ownership tables read by hand. 20 queries, TR and EN.
+
+| setup | hit@5 | MRR |
+|---|---|---|
+| dense only, exact pages | 5/20 | 0.23 |
+| dense, neighbouring pages count | 7/20 | 0.26 |
+| keywords (BM25) only | 7/20 | 0.33 |
+| dense + keywords fused | 6/20 | 0.27 |
+
+- The yardstick mistake: the ownership information spans pages (VSNMD
+  pp.172–174), so counting only one page marked correct answers wrong.
+  Fix: neighbouring pages count (±1 fund use, ±2 ownership).
+- **English queries found nothing (0 of 10 for fund use and ownership) in
+  every setup**, although a clean-sentence test had worked (an English risk
+  query scored 0.86 against a Turkish risk sentence and 0.76 against an
+  unrelated one). On the real corpus the Turkish legal boilerplate, OCR
+  noise and near-duplicate chunks swamp the signal.
+- **Things that did not help** (3 companies, 3,390 chunks, tiny sample so
+  only the direction counts): leaving the section heading out of the
+  embedding, and the larger `multilingual-e5-base` model (4x slower).
+- Differences between dense, keyword and fused search are within noise at
+  20 queries; fused search is kept as default because it covers both exact
+  headings and meaning.
+
+### 5.4 What worked: let the agent write Turkish queries
+The tool description tells the model to always search in Turkish prospectus
+vocabulary, even for English questions. In real runs it did ("risk
+faktörleri döviz kuru", "mağaza sayısı şube coğrafi dağılım"), retried with
+other words when needed, and answered in the user's language.
+- Faithfulness spot check of three answers (Balsu risks, Mopaş business,
+  Gülermak currency): 14 of 15 cited claims were found on the cited page;
+  the 15th was on another page cited in the same sentence.
+- **The agent still stated OCR numbers as fact** (127 stores, 71.75%) with
+  only a general note at the end. The prompt now requires every OCR number
+  to be marked at the place it is written; the next run did.
+- Cost of this approach: the user-facing English question is not matched by
+  the retrieval itself, so quality now depends on the model's translation.
+
+### 5.5 Open items
+- Retrieval metric covers only fund-use and ownership pages; no risk-factor
+  or business-description ground truth yet (the Stage 5 eval set should add
+  it).
+- Re-ranking, query rewriting in code, or a cross-encoder could lift the
+  hit rate; not tried.
+- Many Balsu risk-section chunks are OCR noise and rank high; a text
+  quality signal that does not punish number tables is still missing.

@@ -23,6 +23,7 @@ class Settings:
     llm_cache_dir: Path = Path(".cache/llm")
     llm_cache_enabled: bool = True
     db_path: Path = Path("data/processed/kap.db")
+    index_dir: Path = Path("data/processed/chroma")
 
 
 def load_settings(env: Mapping[str, str] | None = None) -> Settings:
@@ -42,5 +43,6 @@ def load_settings(env: Mapping[str, str] | None = None) -> Settings:
         gemini_max_retries=int(env.get("GEMINI_MAX_RETRIES") or defaults.gemini_max_retries),
         llm_cache_dir=Path(env.get("LLM_CACHE_DIR") or defaults.llm_cache_dir),
         db_path=Path(env.get("KAP_DB_PATH") or defaults.db_path),
+        index_dir=Path(env.get("KAP_INDEX_DIR") or defaults.index_dir),
         llm_cache_enabled=_as_bool(env.get("LLM_CACHE_ENABLED", str(defaults.llm_cache_enabled))),
     )
