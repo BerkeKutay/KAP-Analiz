@@ -174,3 +174,31 @@ def test_hybrid_search_finds_keyword_match_and_modes_work(tmp_path):
         hits = search(idx, emb, "kullanım yerleri", top_k=2, company="AAA", mode=mode)
         assert hits[0].page == 2, mode
     assert search(idx, emb, "zzzz", top_k=2, mode="lexical") == []
+
+
+def test_reranker_reorders_candidates_and_search_tool_uses_it(tmp_path):
+    from kap_agent.llm.base import ToolCall
+    from kap_agent.rag.chunking import Chunk
+    from kap_agent.tools.base import ToolRegistry
+    from kap_agent.tools.search import make_search_documents_tool
+
+    class PreferPage9:
+        def score(self, query, passages):
+            return [10.0 if "ikinci" in p else 0.0 for p in passages]
+
+    chunks = [
+        Chunk("a", "risk faktörleri birinci metin", "AAA", "a.pdf", 1, "", "ocr"),
+        Chunk("b", "risk faktörleri ikinci metin", "AAA", "a.pdf", 9, "", "ocr"),
+    ]
+    idx, emb = tmp_path / "c", FakeEmbedder()
+    build_index(idx, chunks, emb)
+    plain = search(idx, emb, "risk faktörleri birinci", top_k=2, company="AAA")
+    assert plain[0].page == 1
+    reranked = search(
+        idx, emb, "risk faktörleri birinci", top_k=1, company="AAA", reranker=PreferPage9()
+    )
+    assert [h.page for h in reranked] == [9] and reranked[0].score == 10.0
+
+    reg = ToolRegistry([make_search_documents_tool(idx, emb, PreferPage9())])
+    out = reg.execute(ToolCall("search_documents", {"query": "risk faktörleri birinci"}))
+    assert out.content["results"][0]["source"] == "a.pdf, p.9"

@@ -45,9 +45,16 @@ def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("--index-dir", type=Path, default=ROOT / "data/processed/chroma")
     ap.add_argument("--k", type=int, default=5)
+    ap.add_argument("--rerank", choices=["mmarco", "bge"], help="cross-encoder reranking")
+    ap.add_argument("--pool", type=int, default=40, help="candidates before reranking")
     ap.add_argument("--mode", default="hybrid", choices=["dense", "lexical", "hybrid"])
     args = ap.parse_args()
     emb = E5Embedder()
+    reranker = None
+    if args.rerank:
+        from kap_agent.rag.rerank import BGE_M3, MMARCO, CrossEncoderReranker
+
+        reranker = CrossEncoderReranker(MMARCO if args.rerank == "mmarco" else BGE_M3)
     cases = []
     for name, q in QUERIES.items():
         cases += [(name, q, t, p) for t, p in fund_use_truth().items()]
@@ -57,7 +64,17 @@ def main() -> None:
     for name, q, ticker, pages in cases:
         slack = 2 if name.startswith("owners") else 1  # tables and sections span pages
         pages = {p + d for p in pages for d in range(-slack, slack + 1)}
-        hits = search(args.index_dir, emb, q, top_k=args.k, company=ticker, mode=args.mode)
+        hits = search(
+            args.index_dir,
+            emb,
+            q,
+            top_k=args.k,
+            company=ticker,
+            mode=args.mode,
+            reranker=reranker,
+            pool=args.pool,
+            rerank_pool=args.pool,
+        )
         rank = next((i for i, h in enumerate(hits, 1) if h.page in pages), None)
         by_kind.setdefault(name, []).append(1 / rank if rank else 0.0)
         print(f"{name:12} {ticker:6} expected {sorted(pages)[:3]}.. -> rank {rank}")

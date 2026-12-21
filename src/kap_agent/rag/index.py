@@ -3,7 +3,7 @@
 from __future__ import annotations
 
 from collections.abc import Iterable, Iterator
-from dataclasses import dataclass
+from dataclasses import dataclass, replace
 from pathlib import Path
 
 import chromadb
@@ -11,6 +11,7 @@ import chromadb
 from kap_agent.rag.chunking import Chunk, chunk_page, clean_vision_text
 from kap_agent.rag.embedder import Embedder
 from kap_agent.rag.lexical import BM25
+from kap_agent.rag.rerank import Reranker
 
 COLLECTION = "prospectus_chunks"
 
@@ -155,8 +156,21 @@ def search(
     company: str | None = None,
     mode: str = "hybrid",
     pool: int = 30,
+    reranker: Reranker | None = None,
+    rerank_pool: int = 40,
 ) -> list[Hit]:
-    """mode: "dense" (meaning only), "lexical" (keywords only) or "hybrid" (both, fused)."""
+    """mode: "dense" (meaning only), "lexical" (keywords only) or "hybrid" (both, fused).
+
+    With a reranker, the first stage returns `rerank_pool` candidates and the cross-encoder
+    picks the final `top_k`.
+    """
+    if reranker is not None:
+        candidates = search(
+            index_dir, embedder, query, top_k=rerank_pool, company=company, mode=mode, pool=pool
+        )
+        scores = reranker.score(query, [h.text for h in candidates])
+        ranked = sorted(zip(candidates, scores, strict=True), key=lambda t: -t[1])
+        return [replace(h, score=round(sc, 4)) for h, sc in ranked[:top_k]]
     if mode == "dense":
         return _dense(index_dir, embedder, query, top_k, company)
     bm25, rows = _lexical(index_dir, company)

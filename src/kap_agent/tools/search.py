@@ -8,9 +8,11 @@ from typing import Any
 from kap_agent.llm.base import ToolSpec
 from kap_agent.rag.embedder import Embedder
 from kap_agent.rag.index import known_companies, search
+from kap_agent.rag.rerank import Reranker
 from kap_agent.tools.base import Tool, ToolError
 
 MAX_TOP_K = 8
+RERANK_POOL = 200  # candidates the cross-encoder reads per query (~5 s on an M1)
 SNIPPET_CHARS = 700
 
 _DESCRIPTION = """Search the text of the IPO prospectuses (izahname) by meaning and return the \
@@ -32,11 +34,13 @@ returned). `reader` says how the text was read: "ocr" = Tesseract, "vision" = a 
 model. Words in OCR text are about 93% exact, but NUMBERS and especially percentages can \
 be wrong (about 1 in 10 numbers; the % sign is often misread). Never state a number from \
 an "ocr" passage as fact: say it comes from OCR text and is unverified, or confirm it \
-through get_company_info / run_sql. `score` only ranks the passages; a low score or \
+through get_company_info / run_sql. `score` only orders the passages (higher is better); a low score or \
 off-topic text means the prospectus may not cover the question."""
 
 
-def make_search_documents_tool(index_dir: Path, embedder: Embedder) -> Tool:
+def make_search_documents_tool(
+    index_dir: Path, embedder: Embedder, reranker: Reranker | None = None
+) -> Tool:
     tickers = known_companies(index_dir)
     spec = ToolSpec(
         name="search_documents",
@@ -63,7 +67,16 @@ def make_search_documents_tool(index_dir: Path, embedder: Embedder) -> Tool:
                     f"No documents for '{company}'. Tickers with documents: {', '.join(tickers)}."
                 )
         k = max(1, min(int(top_k), MAX_TOP_K))
-        hits = search(index_dir, embedder, query, top_k=k, company=ticker)
+        hits = search(
+            index_dir,
+            embedder,
+            query,
+            top_k=k,
+            company=ticker,
+            reranker=reranker,
+            pool=RERANK_POOL,
+            rerank_pool=RERANK_POOL,
+        )
         return {
             "results": [
                 {

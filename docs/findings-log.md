@@ -150,7 +150,7 @@ line) and name a table topic. Pages per kind across 9 prospectuses:
   Tightening it with "topic in the first 10 lines, or at least twice on the
   page" plus "at least 30% of lines carry two or more numbers" fell to 102
   pages, which was **too strict**: continuation pages of a balance sheet
-  have no heading, and Ege Gübre/Balsu lost every finance page. Fixed by
+  have no heading, and Egeyapı (EGEGY)/Balsu lost every finance page. Fixed by
   letting finance match on typical row labels (`toplam varlıklar`,
   `hasılat`, `net dönem karı`...) instead of headings. Result: 209 pages.
   Lesson: tune precision and recall together, and check against pages you
@@ -210,7 +210,7 @@ writing any parser.
   seller list with percentages of the post-IPO capital. A generic
   "name, shares, percent" parser would silently double count Mopaş.
 - **The page picker missed the main table for 4 of 7 companies.** Balsu,
-  Destek, Ege Gübre and Gülermak "shareholder" picks were a balance
+  Destek, Egeyapı and Gülermak "shareholder" picks were a balance
   sheet, a loan list, prose, or a cost table; their real ownership table
   was not on the sent pages. Only Akfen, Mopaş and Vişne have one.
 - **Placeholders work as designed:** the model wrote `?` for unreadable
@@ -371,3 +371,36 @@ other words when needed, and answered in the user's language.
   hit rate; not tried.
 - Many Balsu risk-section chunks are OCR noise and rank high; a text
   quality signal that does not punish number tables is still missing.
+
+### 5.6 Improving retrieval: reranking and candidate pool (same 20 queries)
+A cross-encoder reads query and passage together and rescores a candidate
+list (`rag/rerank.py`). Hit@5 and MRR on the 20-query check:
+
+| setup | hit@5 | MRR | seconds / query |
+|---|---|---|---|
+| no rerank (dense + keywords) | 6/20 | 0.27 | < 1 |
+| rerank `mmarco` multilingual mini, pool 40 | 10/20 | 0.39 | ~1 |
+| same, pool 100 | 12/20 | 0.45 | 2.4 |
+| same, pool 200 | 12/20 | 0.51 | 4.9 |
+| same, pool 400 | 14/20 | 0.55 | 10.6 |
+| `bge-reranker-v2-m3` (large), pool 40 | 10/20 | 0.39 | about 10x slower |
+
+- Default for the tool: pool 200 (accuracy first, but each search is about
+  5 s and the first one loads the models).
+- The large reranker gave the same ranking as the small one on this check,
+  at 10x the cost, so the small one is used.
+- English fund-use queries went from 0/7 to 4-5/7 once the pool was large
+  enough: the relevant chunk was simply not in the first 40 candidates, so
+  reranking could not rescue it. A reranker only fixes the order of what
+  the first stage hands it.
+- **Measurement bug of mine:** the first "pool 100/200" runs were identical
+  because my `--pool` flag was never passed to the search call; the numbers
+  were not real. I noticed because identical results to two decimals in
+  every category were implausible, reproduced one query by hand, found the
+  missing argument and re-ran. Lesson: when a parameter change leaves every
+  number unchanged, suspect the plumbing before the model.
+- **Caveat:** pool size was chosen on the same 20 queries it is reported on
+  (three values tried), so these numbers are optimistic. The next check
+  needs queries and labels that were not used for tuning (risk factors,
+  business description).
+
