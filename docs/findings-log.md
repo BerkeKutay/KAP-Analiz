@@ -503,3 +503,27 @@ message, so the exception is now also logged with its traceback.
 - Dashboard cells that are not in the database stay empty; unverified fund-use
   rows are hatched in the chart.
 
+## 7. Stage 4: MCP server
+
+### 7.1 Design
+- The server is a thin translation layer (`mcp_server.py`): `tools/list` returns
+  the registry's specs, `tools/call` runs `registry.execute`. Tool errors come
+  back as `is_error` results, so the client's model can read and fix them; an
+  unknown tool or bad arguments do not crash the server.
+- Tools are blocking (SQLite, model inference), so each call runs in a worker
+  thread to keep the event loop free.
+- `search_documents` returns raw passages (no Gemini evidence step): the MCP
+  client has its own model, and the server then needs no API key.
+
+### 7.2 Things worth knowing
+- The installed SDK is `mcp` 2.4.0, whose server API differs from the 1.x
+  examples found online (handlers are passed to the `Server` constructor).
+  The API was read from the installed package instead of written from memory.
+- stdout carries the protocol, so any print or log to stdout would corrupt it;
+  logging is configured to stderr.
+- Async tests use `anyio`'s pytest plugin (already installed), so no new test
+  dependency.
+- The acceptance test starts the real server as a subprocess, lists the tools
+  and calls `calculate` and `run_sql`. It was also checked by hand with
+  `search_documents`. Not tested inside Claude Desktop itself.
+

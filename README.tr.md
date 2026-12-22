@@ -4,7 +4,7 @@ Türkçe halka arz izahnameleri ve KAP açıklamaları üzerinde SQL, anlamsal a
 
 [English README](README.md)
 
-> **Durum: devam ediyor (7 aşamanın 3. aşaması tamam).** Agent, dokuz Türk halka arzı üzerinde SQL ile cevaplanabilen soruları ve izahname metninin ne söylediğine dair soruları (riskler, iş tanımı, strateji) dosya ve sayfa kaynağıyla yanıtlıyor. Streamlit arayüzü mevcut; değerlendirme ve deploy [PROJECT_PLAN.md](PROJECT_PLAN.md) içinde planlandı.
+> **Durum: devam ediyor (7 aşamanın 4. aşaması tamam).** Agent, dokuz Türk halka arzı üzerinde SQL ile cevaplanabilen soruları ve izahname metninin ne söylediğine dair soruları (riskler, iş tanımı, strateji) dosya ve sayfa kaynağıyla yanıtlıyor. Streamlit arayüzü mevcut; değerlendirme ve deploy [PROJECT_PLAN.md](PROJECT_PLAN.md) içinde planlandı.
 >
 > Bu bir portföy projesidir, yatırım tavsiyesi değildir.
 
@@ -76,6 +76,36 @@ dahil) açılır iznini gösterir. Kenar çubuğundaki örnek sorular önceden �
 Canlı sorular ücretsiz kotayı korumak için oturum ve gün başına sınırlıdır.
 Ekran görüntüsü ve GIF talimatı: [docs/screenshots.md](docs/screenshots.md).
 
+## Araçları Claude Desktop veya Claude Code'dan kullanma (MCP)
+
+Aynı dört araç [MCP](https://modelcontextprotocol.io) sunucusu olarak stdio üzerinden sunulur
+(`src/kap_agent/mcp_server.py`; ajanın araç kaydını kullanır, araç kodu kopyalanmaz).
+MCP istemcisinin kendi modeli vardır, bu yüzden `search_documents` dosya ve sayfa bilgisiyle
+ham pasajları döndürür ve sunucu API anahtarı istemez. `/path/to/KAP-Analiz` yerine kendi klasörünü yaz.
+
+Claude Code:
+
+```bash
+claude mcp add kap-analyst -- uv run --directory /path/to/KAP-Analiz python -m kap_agent.mcp_server
+```
+
+Claude Desktop (`claude_desktop_config.json`):
+
+```json
+{
+  "mcpServers": {
+    "kap-analyst": {
+      "command": "uv",
+      "args": ["run", "--directory", "/path/to/KAP-Analiz", "python", "-m", "kap_agent.mcp_server"]
+    }
+  }
+}
+```
+
+Resmi MCP Python istemcisiyle test edildi (gerçek bir stdio alt sürecinde araç listeleme ve
+çağrı). Claude Desktop'ın kendisinde henüz denenmedi. İlk belge aramasında gömme ve yeniden
+sıralama modelleri yüklenir, birkaç saniye sürer.
+
 ## Tasarım kararları
 
 - **Agent framework'ü yok.** Döngü sade Python; her adım görünür ve anlatılabilir.
@@ -85,7 +115,7 @@ Ekran görüntüsü ve GIF talimatı: [docs/screenshots.md](docs/screenshots.md)
 - **Eksik, yanlıştan iyidir.** Eksik ya da toplamı tutmayan bir fon kullanımı listesi kaydedilmez.
 - **Modelin kopyaladığını doğrula.** Kanıt alıntıları kodda kaynak metinle karşılaştırılır.
 - **Ölç ve başarısızlıkları kaydet.** Getirme değişiklikleri etiketli sorularla değerlendirildi; [docs/findings-log.md](docs/findings-log.md) işe yaramayanları da kaydeder (yanlış ölçüt, sessiz ayrıştırıcı hatası, iletilmeyen bir bayrak).
-- **Testler ağa çıkmaz.** 285 test.
+- **Testler ağa çıkmaz.** 289 test.
 
 ## Sınırlamalar (dürüst liste)
 

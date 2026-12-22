@@ -4,7 +4,7 @@ A framework-free, bilingual (TR/EN) LLM agent that answers questions about Turki
 
 [Türkçe README](README.tr.md)
 
-> **Status: work in progress (Stage 3 of 7 done).** The agent answers SQL-answerable questions and questions about what the prospectus text says (risks, business, strategy) over nine Turkish IPOs, with file and page sources. A Streamlit UI is included; evaluation and deployment are planned in [PROJECT_PLAN.md](PROJECT_PLAN.md).
+> **Status: work in progress (Stage 4 of 7 done).** The agent answers SQL-answerable questions and questions about what the prospectus text says (risks, business, strategy) over nine Turkish IPOs, with file and page sources. A Streamlit UI is included; evaluation and deployment are planned in [PROJECT_PLAN.md](PROJECT_PLAN.md).
 >
 > This is a portfolio project, not investment advice.
 
@@ -76,6 +76,36 @@ are pre-computed (`scripts/build_examples.py`, stored in `data/examples/`), so t
 work without an API key. Live questions are limited per session and per day to
 protect the free quota. Screenshot and GIF instructions: [docs/screenshots.md](docs/screenshots.md).
 
+## Use the tools from Claude Desktop or Claude Code (MCP)
+
+The same four tools are available as an [MCP](https://modelcontextprotocol.io) server over stdio
+(`src/kap_agent/mcp_server.py`; it reuses the agent's tool registry, no tool code is copied).
+The MCP client brings its own model, so `search_documents` returns raw passages with file and
+page, and the server needs no API key. Replace `/path/to/KAP-Analiz` with your clone.
+
+Claude Code:
+
+```bash
+claude mcp add kap-analyst -- uv run --directory /path/to/KAP-Analiz python -m kap_agent.mcp_server
+```
+
+Claude Desktop (`claude_desktop_config.json`):
+
+```json
+{
+  "mcpServers": {
+    "kap-analyst": {
+      "command": "uv",
+      "args": ["run", "--directory", "/path/to/KAP-Analiz", "python", "-m", "kap_agent.mcp_server"]
+    }
+  }
+}
+```
+
+Tested with the official MCP Python client (tool listing and calls over a real stdio
+subprocess). Not yet tested inside Claude Desktop itself. The first document search loads
+the embedding and rerank models, which takes a few seconds.
+
 ## Design decisions
 
 - **No agent framework.** The loop is plain Python so every step is visible and explainable.
@@ -85,7 +115,7 @@ protect the free quota. Screenshot and GIF instructions: [docs/screenshots.md](d
 - **Missing beats wrong.** A partial or non-adding-up use-of-proceeds list is not stored.
 - **Verify what a model copies.** Evidence quotes are checked against the source text in code.
 - **Measure, and log failures.** Retrieval changes were judged on labelled questions; [docs/findings-log.md](docs/findings-log.md) records what did not work (a wrong yardstick, a silent parser bug, a flag that was never passed).
-- **Tests never call the network.** 285 tests.
+- **Tests never call the network.** 289 tests.
 
 ## Limitations (honest list)
 
