@@ -648,3 +648,28 @@ runtime and, if numbers are unsupported, send the model one correction turn ("th
 not in any tool result: remove them or fetch them with a tool"), and replace the answer if it
 still fails. That changes the agent loop and costs an extra call on flagged answers only.
 
+## 10. Runtime grounding guard
+
+### 10.1 What it is
+`run_agent(..., grounding_guard=True)`: before a final answer is accepted, every figure in it must
+appear in the question or in a tool result **the model was shown** (the truncated text, not the
+full result). If not, the model gets one correction turn (it may call tools). If the figures are
+still unsupported, the answer is replaced by a plain bilingual "could not verify" message. Result
+fields: `grounding` (off/ok/corrected/blocked) and `flagged_numbers`. It is on in the UI, CLI,
+example builder and the eval; `--no-guard` turns it off in the eval. The number-reading code moved
+to `kap_agent/numbers.py` so the agent loop and the scorers share one implementation (importing it
+from the scorers would have been a circular import).
+
+### 10.2 How it is measured (criteria fixed before the run)
+Two runs: the 22 held-out questions under the current prompt, and the original 37 under the old
+prompt `eval/prompts/v1.txt` (so the first model call of each question is served from the cache and
+only guard corrections cost quota). Final-answer ungrounded numbers are zero by construction when
+the guard is on, so that is a sanity check, not evidence. What counts:
+- (a) Known fabrications (trap-02 in the first set; h-trap-01/04/05 in the held-out set) must not
+  reach the final answer as invented figures.
+- (b) False positives: for every answerable question where the guard fired, read the draft and the
+  final answer; count answers that were right before and are damaged. Code-checked accuracy on
+  answerable questions must not fall below 12/12 (held-out) and 30/30 (original).
+- (c) Cost: extra model calls per question.
+- (d) Judge verdict on the unanswerable questions must not get worse.
+
