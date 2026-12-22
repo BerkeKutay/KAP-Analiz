@@ -4,7 +4,7 @@ Türkçe halka arz izahnameleri ve KAP açıklamaları üzerinde SQL, anlamsal a
 
 [English README](README.md)
 
-> **Durum: devam ediyor (7 aşamanın 1. aşaması tamam).** Agent, dokuz Türk halka arzı üzerinde SQL ile cevaplanabilen soruları yanıtlıyor. İzahname metninde anlamsal arama, arayüz, değerlendirme ve deploy [PROJECT_PLAN.md](PROJECT_PLAN.md) içinde planlandı.
+> **Durum: devam ediyor (7 aşamanın 2. aşaması tamam).** Agent, dokuz Türk halka arzı üzerinde SQL ile cevaplanabilen soruları ve izahname metninin ne söylediğine dair soruları (riskler, iş tanımı, strateji) dosya ve sayfa kaynağıyla yanıtlıyor. Arayüz, değerlendirme ve deploy [PROJECT_PLAN.md](PROJECT_PLAN.md) içinde planlandı.
 >
 > Bu bir portföy projesidir, yatırım tavsiyesi değildir.
 
@@ -20,7 +20,17 @@ Hangi aracın çağrılacağına model karar verir; araçları sade Python çal�
 |---|---|
 | `run_sql` | Halka arz veritabanında salt okunur SQL. Şema veritabanından okunup araç açıklamasına konur. Yazma girişimleri dört katmanda reddedilir (salt okunur bağlantı, SQLite authorizer, tek SELECT/WITH ifadesi, satır ve süre sınırı). |
 | `get_company_info` | Bir şirket için tek çağrı: halka arz koşulları, fon kullanımı, kaynak belgeler. Ticker ve adı büyük/küçük harf ve Türkçe karakter farkı gözetmeden eşler. |
+| `search_documents` | İzahname metninde anlamsal arama. Soruya cevap veren birebir alıntıları, dosya ve PDF sayfası ile metnin nasıl okunduğunu (`ocr` ya da `vision`) birlikte döndürür. |
 | `calculate` | Beyaz listeli AST ile tam hesaplama, `eval` yok. |
+
+### Belge araması nasıl çalışıyor
+
+1. **Parçalama** (`rag/chunking.py`): yaklaşık 800 karakter, sayfa sınırını geçmez (atıf edilen sayfa kesin olur); her parça bölüm başlığını taşır (örneğin `5. RİSK FAKTÖRLERİ`).
+2. **İndeks** (`scripts/build_index.py`): yerel `multilingual-e5-small` gömmeleri (PyTorch), ChromaDB'de 9.750 parça; 8 GB'lık M1'de yaklaşık 5 dakikada kurulur. Görüntü modelinin okuduğu 53 tablo sayfası OCR metninin yerini alır.
+3. **Getirme**: anlam ve BM25 adayları, sonra çok dilli bir cross-encoder 200 adayı yeniden sıralar.
+4. **Kanıt çıkarma** (`rag/evidence.py`): bir model çağrısı soruya cevap veren cümleleri kopyalar; kod her alıntının kendi parçasında birebir geçtiğini doğrular, geçmeyeni atar (12 soruluk kontrolde %7 atıldı). Agent yalnızca doğrulanmış alıntılarla cevap verir.
+
+12 risk ve iş tanımı sorusunda ölçüldü (etiketleri bir LLM hakem verdi, yani gösterge): yeniden sıralama kesinlik@5'i Türkçede yaklaşık 0,40'tan 0,57'ye, İngilizcede 0,23'ten 0,48'e çıkardı; İngilizce sorgular 12 sorunun 12'sinde alakalı parça buldu. İşe yaramayanlar dahil tüm deneyler [docs/findings-log.md](docs/findings-log.md) içinde.
 
 Altında: Gemini function calling, rate limit, retry ve disk cache'li provider'dan bağımsız LLM katmanı (`src/kap_agent/llm/`) ve veri hattı (`src/kap_agent/ingestion/`).
 
@@ -34,6 +44,9 @@ uv run python scripts/find_pages.py          # fon kullanımı aday sayfaların�
 uv run python scripts/extract_fund_use.py    # bu sayfaların görüntülerini ikinci okuyucu olarak Gemini API'ye GÖNDERİR
 uv run python scripts/compare_fund_use.py    # tesseract ile karşılaştır, inceleme CSV'si yaz
 uv run python scripts/ingest.py              # data/processed/kap.db oluştur
+uv run python scripts/find_tables.py         # görüntü okumaya değer tablo sayfalarını listele (yerel)
+uv run python scripts/read_tables.py         # listedeki sayfa görüntülerini Gemini'ye GÖNDERİR (yalnızca onaylı liste)
+uv run python scripts/build_index.py --reset # metni ChromaDB'ye göm (ilk çalıştırma ~470 MB indirir)
 ```
 
 SPK izahnamelerinin çoğu taranmış resimdir ve tesseract tablo hücrelerindeki rakamları yanlış okur (örneğin `%55-%65`, `455-9965` çıktı). Bu yüzden bir rakama tek okumayla güvenilmez:
@@ -63,13 +76,17 @@ uv run pytest
 - **Hatalar veridir.** Başarısız araç çağrısı modele sonuç olarak döner, model kendi SQL'ini düzeltebilir.
 - **Tasarım gereği sıfır maliyet.** Sadece ücretsiz katman, istemci tarafı limiter, backoff'lu retry, disk cache'i, günlük kullanım logu.
 - **Eksik, yanlıştan iyidir.** Eksik ya da toplamı tutmayan bir fon kullanımı listesi kaydedilmez.
-- **Testler ağa çıkmaz.** 213 test.
+- **Modelin kopyaladığını doğrula.** Kanıt alıntıları kodda kaynak metinle karşılaştırılır.
+- **Ölç ve başarısızlıkları kaydet.** Getirme değişiklikleri etiketli sorularla değerlendirildi; [docs/findings-log.md](docs/findings-log.md) işe yaramayanları da kaydeder (yanlış ölçüt, sessiz ayrıştırıcı hatası, iletilmeyen bir bayrak).
+- **Testler ağa çıkmaz.** 268 test.
 
 ## Sınırlamalar (dürüst liste)
 
 - Dokuz şirket. 23 fon kullanımı satırının 22'si doğrulanmış (9'u iki bağımsız makine okumasıyla, 13'ü PDF'e bakılarak elle, `data/review/fund_use_manual.csv`); biri değil ve işaretli. OCR `%` işaretini yanlış okuyor: temiz sayfalarda sayıların yaklaşık %10'u ve `%` rakamlarının çoğu hatalı çıktı ([docs/ocr-verification.md](docs/ocr-verification.md)); bu yüzden serbest OCR metnindeki rakamlara ikinci bir kaynak olmadan güvenilmemeli.
 - Vişne Madencilik'in fon kullanımı yok (yüzdeler toplamı tutmadı). Akfen, Çitlekçi ve Gülermak için fiyat ve büyüklük henüz yok (aracı kurum özeti yok); Kalyon'un izahnamesi yok. Aracı kurum sütunu her yerde boş.
 - KAP otomatik isteklere kapalı, bu yüzden `disclosures` tablosu boş ve henüz KAP verisi kullanılmıyor.
-- İzahname metninde anlamsal arama yok (Aşama 2). Risk veya iş tanımı soruları cevaplanamaz.
+- Belge araması OCR kadar iyi: ilk 5 parçanın yaklaşık yarısı konuyla ilgili, taranmış sayfaların çoğu gürültülü ve `ocr` parçalarındaki sayılar cevaplarda doğrulanmamış diye işaretleniyor. İngilizce sorular, model Türkçe arama yaptığı ve yeniden sıralayıcı sırayı düzelttiği için çalışıyor; gömme modeli karışık OCR metnini iyi işlediği için değil.
+- Getirme etiketleri bir insandan değil LLM hakemden geliyor ve 12 soruyu kapsıyor; cevap kalitesi karşılaştırması birkaç örnekte elle okundu. Cevap düzeyinde değerlendirme henüz yok (Aşama 5).
+- Tablo sayfaları kısmen yapılandırıldı: fon kullanımı ve halka arz koşulları veritabanında satır; diğer tablolar (finansallar, ortaklık) yalnızca arama indeksinde görüntü okuma metni olarak var.
 - Model bazen araç çağırmadan, araç açıklamasındaki satır sayılarına bakarak cevap veriyor.
 - Cache'in süre sonu yok; `LLM_CACHE_ENABLED=false` ile kapatılabilir.

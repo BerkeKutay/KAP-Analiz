@@ -4,7 +4,7 @@ A framework-free, bilingual (TR/EN) LLM agent that answers questions about Turki
 
 [Türkçe README](README.tr.md)
 
-> **Status: work in progress (Stage 1 of 7 done).** The agent answers SQL-answerable questions over nine Turkish IPOs. Semantic search over the prospectus text, a UI, evaluation and deployment are planned in [PROJECT_PLAN.md](PROJECT_PLAN.md).
+> **Status: work in progress (Stage 2 of 7 done).** The agent answers SQL-answerable questions and questions about what the prospectus text says (risks, business, strategy) over nine Turkish IPOs, with file and page sources. A UI, evaluation and deployment are planned in [PROJECT_PLAN.md](PROJECT_PLAN.md).
 >
 > This is a portfolio project, not investment advice.
 
@@ -20,7 +20,17 @@ The model decides which tools to call; plain Python runs them and feeds the resu
 |---|---|
 | `run_sql` | Read-only SQL over the IPO database. The schema is read from the database and put into the tool description. Writes are rejected in four layers (read-only connection, SQLite authorizer, single SELECT/WITH statement, row and time caps). |
 | `get_company_info` | One call for a company: IPO terms, use of proceeds, source documents. Matches tickers and names ignoring case and Turkish letters. |
+| `search_documents` | Semantic search over the prospectus text. Returns verbatim quotes that answer the query, each with its file and PDF page and how the text was read (`ocr` or `vision`). |
 | `calculate` | Exact arithmetic through a whitelisted AST, never `eval`. |
+
+### How document search works
+
+1. **Chunking** (`rag/chunking.py`): about 800 characters, never across a page, so the cited page is exact; each chunk keeps its section heading (for example `5. RİSK FAKTÖRLERİ`).
+2. **Index** (`scripts/build_index.py`): local `multilingual-e5-small` embeddings (PyTorch) in ChromaDB, 9,750 chunks, built in about 5 minutes on an M1 with 8 GB. The 53 table pages that a vision model read replace their OCR text.
+3. **Retrieval**: dense and BM25 candidates, then a multilingual cross-encoder reranks 200 candidates.
+4. **Evidence extraction** (`rag/evidence.py`): one model call copies the sentences that answer the question; the code checks that each quote occurs verbatim in its passage and drops it otherwise (7% were dropped in a 12-question check). The agent answers only from verified quotes.
+
+Measured on 12 risk and business questions (labels by an LLM judge, so indicative): reranking lifted precision@5 from about 0.40 to 0.57 in Turkish and from 0.23 to 0.48 in English, and English queries found a relevant passage for 12 of 12 questions. Every experiment, including the ones that failed, is in [docs/findings-log.md](docs/findings-log.md).
 
 Layers underneath: a provider-agnostic LLM layer with Gemini function calling, rate limiting, retry and a disk cache (`src/kap_agent/llm/`), and an ingestion pipeline (`src/kap_agent/ingestion/`).
 
@@ -34,6 +44,9 @@ uv run python scripts/find_pages.py          # rank candidate fund-use pages
 uv run python scripts/extract_fund_use.py    # SENDS those page images to the Gemini API as a second reader
 uv run python scripts/compare_fund_use.py    # compare with tesseract, write a review CSV
 uv run python scripts/ingest.py              # build data/processed/kap.db
+uv run python scripts/find_tables.py         # list table pages worth a vision read (local)
+uv run python scripts/read_tables.py         # SENDS the listed page images to Gemini (approved list only)
+uv run python scripts/build_index.py --reset # embed the text into ChromaDB (first run downloads ~470 MB)
 ```
 
 Most SPK prospectuses are scanned images, and tesseract misreads digits inside table cells (for example `%55-%65` came out as `455-9965`). So a number is never trusted on one reading:
@@ -63,13 +76,17 @@ uv run pytest
 - **Errors are data.** A failed tool call goes back to the model as a result, so it can fix its own SQL.
 - **Zero cost by construction.** Free tier only, client-side rate limiter, retry with backoff, disk cache, daily usage log.
 - **Missing beats wrong.** A partial or non-adding-up use-of-proceeds list is not stored.
-- **Tests never call the network.** 213 tests.
+- **Verify what a model copies.** Evidence quotes are checked against the source text in code.
+- **Measure, and log failures.** Retrieval changes were judged on labelled questions; [docs/findings-log.md](docs/findings-log.md) records what did not work (a wrong yardstick, a silent parser bug, a flag that was never passed).
+- **Tests never call the network.** 268 tests.
 
 ## Limitations (honest list)
 
 - Nine companies. 22 of 23 use-of-proceeds rows are verified (9 by two independent machine readings, 13 checked by hand against the PDF in `data/review/fund_use_manual.csv`); one is not and is flagged. OCR misreads the `%` sign: on clean pages about 10% of numbers and most `%` figures came out wrong (see [docs/ocr-verification.md](docs/ocr-verification.md)), so numbers from free OCR text must not be trusted without a second source.
 - Vişne Madencilik has no use-of-proceeds data (its percentages did not add up). Akfen, Çitlekçi and Gülermak have no price or size yet (no broker summary); Kalyon has no prospectus. The intermediary column is empty everywhere.
 - KAP blocks automated requests, so the `disclosures` table is empty and no KAP data is used yet.
-- No semantic search over prospectus text yet (Stage 2). Questions about risks or business descriptions cannot be answered.
+- Document search is only as good as the OCR: about half of the top-5 passages are on topic, many scanned pages are noisy, and numbers in `ocr` passages are marked unverified in answers. English questions work because the model searches in Turkish and the reranker repairs the order, not because the embedding model handles the mixed OCR text well.
+- The retrieval labels come from an LLM judge, not a person, and cover 12 questions; the answer-quality comparison was read by hand on a few examples. There is no answer-level evaluation yet (Stage 5).
+- Table pages are only partly structured: fund use and IPO terms are rows in the database; other tables (financials, ownership) exist as vision transcripts in the search index only.
 - The model sometimes answers without calling a tool, using the row counts shown in the tool description.
 - The response cache has no expiry; disable it with `LLM_CACHE_ENABLED=false`.
