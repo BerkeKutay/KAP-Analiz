@@ -136,7 +136,7 @@ def evaluate(k: int) -> None:
         print(f"\n== {lang.upper()} queries ({k=})")
         for name in SYSTEMS:
             hit = prec = ndcg = n = 0.0
-            for nid, d in data.items():
+            for d in data.values():
                 if not any(d["labels"].values()):
                     continue  # judge found nothing relevant: no signal for this need
                 hits = run_system(name, emb, rr, d[lang], d["company"], k)

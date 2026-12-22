@@ -19,13 +19,14 @@ def build_registry(
     index_dir: Path | None = None,
     embedder: Embedder | None = None,
     reranker: Reranker | None = None,
+    client=None,
 ) -> ToolRegistry:
     """SQL, company info and calculator; plus document search when an index exists."""
     tools = [make_run_sql_tool(db_path), make_company_info_tool(db_path), make_calculate_tool()]
     if index_dir is not None and index_dir.exists() and count(index_dir) > 0:
         tools.append(
             make_search_documents_tool(
-                index_dir, embedder or E5Embedder(), reranker or CrossEncoderReranker()
+                index_dir, embedder or E5Embedder(), reranker or CrossEncoderReranker(), client
             )
         )
     return ToolRegistry(tools)

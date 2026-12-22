@@ -1,4 +1,5 @@
 import hashlib
+import json
 
 from kap_agent.rag.chunking import chunk_page, clean_vision_text, detect_heading
 from kap_agent.rag.index import build_index, count, iter_chunks, known_companies, search
@@ -202,3 +203,101 @@ def test_reranker_reorders_candidates_and_search_tool_uses_it(tmp_path):
     reg = ToolRegistry([make_search_documents_tool(idx, emb, PreferPage9())])
     out = reg.execute(ToolCall("search_documents", {"query": "risk faktörleri birinci"}))
     assert out.content["results"][0]["source"] == "a.pdf, p.9"
+
+
+class ScriptedClient:
+    def __init__(self, text):
+        self.text, self.calls = text, 0
+
+    def generate(self, messages, *, system=None, tools=None):
+        from kap_agent.llm.base import LLMResponse
+
+        self.calls += 1
+        return LLMResponse(text=self.text)
+
+
+def _hits():
+    from kap_agent.rag.index import Hit
+
+    return [
+        Hit("Şirket 127 adet satış mağazası işletmektedir.\nBaşka.", "A", "a.pdf", 5, "", "ocr", 1),
+        Hit("Genel kurul toplantısı yapılır.", "A", "a.pdf", 9, "", "ocr", 1),
+    ]  # fmt: skip
+
+
+def test_verify_quote_is_verbatim_but_ignores_whitespace_and_case():
+    from kap_agent.rag.evidence import verify_quote
+
+    passage = "Şirket 127 adet\nsatış mağazası işletmektedir."
+    assert verify_quote("şirket 127 adet satış mağazası", passage)
+    assert not verify_quote("Şirket 128 adet satış mağazası", passage)  # changed number
+    assert not verify_quote("kısa", "kısa metin")  # too short to count as evidence
+    assert verify_quote("Şirket 127 adet ... işletmektedir.", passage)  # ellipsis joins pieces
+
+
+def test_extraction_keeps_verified_quotes_and_drops_invented_ones():
+    from kap_agent.rag.evidence import extract_evidence
+
+    reply = (
+        '{"evidence": [{"passage": 1, "quotes": ["Şirket 127 adet satış mağazası işletmektedir.", '
+        '"Şirket 500 adet mağaza işletmektedir bence."]}, {"passage": 7, "quotes": ["x" ]}]}'
+    )
+    client = ScriptedClient(reply)
+    got = extract_evidence(client, "kaç mağaza?", _hits())
+    assert [(e.hit.page, e.quotes) for e in got.evidence] == [
+        (5, ("Şirket 127 adet satış mağazası işletmektedir.",))
+    ]
+    assert got.dropped_quotes == 2 and got.passages_read == 2 and client.calls == 1
+
+
+def test_extraction_rejects_unparseable_reply():
+    import pytest
+
+    from kap_agent.rag.evidence import extract_evidence
+
+    with pytest.raises(ValueError):
+        extract_evidence(ScriptedClient("sorry, no"), "q", _hits())
+
+
+def test_search_tool_returns_evidence_and_falls_back(tmp_path):
+    from kap_agent.llm.base import ToolCall
+    from kap_agent.rag.chunking import Chunk
+    from kap_agent.tools.base import ToolRegistry
+    from kap_agent.tools.search import make_search_documents_tool
+
+    idx, emb = tmp_path / "c", FakeEmbedder()
+    build_index(
+        idx,
+        [Chunk("a", "Şirket 127 adet satış mağazası işletmektedir.", "A", "a.pdf", 5, "", "ocr")],
+        emb,
+    )
+    quote = "Şirket 127 adet satış mağazası işletmektedir."
+    good = ScriptedClient(json.dumps({"evidence": [{"passage": 1, "quotes": [quote]}]}))
+    reg = ToolRegistry([make_search_documents_tool(idx, emb, None, good)])
+    out = reg.execute(ToolCall("search_documents", {"query": "mağaza sayısı"}))
+    assert out.content["evidence"][0]["source"] == "a.pdf, p.5"
+    assert out.content["evidence"][0]["quotes"] == ["Şirket 127 adet satış mağazası işletmektedir."]
+
+    empty = ToolRegistry(
+        [make_search_documents_tool(idx, emb, None, ScriptedClient('{"evidence": []}'))]
+    )
+    out = empty.execute(ToolCall("search_documents", {"query": "mağaza sayısı"}))
+    assert out.content["evidence"] == [] and "rephrase" in out.content["note"]
+
+    broken = ToolRegistry([make_search_documents_tool(idx, emb, None, ScriptedClient("nonsense"))])
+    out = broken.execute(ToolCall("search_documents", {"query": "mağaza sayısı"}))
+    assert "results" in out.content  # fell back to raw passages
+
+
+def test_parse_reply_accepts_passage_as_list_or_string_and_rejects_junk():
+    import pytest
+
+    from kap_agent.rag.evidence import parse_reply
+
+    reply = (
+        '```json\n{"evidence": [{"passage": [1], "quotes": ["a"]}, '
+        '{"passage": "2", "quotes": ["b"]}, {"passage": 3, "quotes": []}]}\n```'
+    )
+    assert parse_reply(reply) == [(1, ["a"]), (2, ["b"]), (3, [])]
+    with pytest.raises(ValueError):  # a silent drop hid this bug once: fail loudly instead
+        parse_reply('{"evidence": [{"passage": "first", "quotes": ["a"]}]}')

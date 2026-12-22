@@ -443,3 +443,36 @@ ones that directly help answer the need. Labels: `data/review/retrieval_labels.j
   pass over a sample of labels (about 30 passages) would tell how much to
   trust it.
 
+### 5.8 Evidence extraction before answering
+`rag/evidence.py` + `search_documents`: retrieve 8 passages, one model call
+copies the sentences that answer the question, **code checks every quote
+occurs verbatim in its passage** (whitespace and case aside, `...` joins
+pieces), the agent answers only from verified quotes with their sources.
+If the model call fails the tool falls back to raw passages.
+
+- **Silent failure I introduced (and caught):** the model writes the passage
+  number as `[1]` (a list), my parser accepted only `1`, and every item was
+  skipped *without an error*. The step looked healthy ("no passage answers")
+  while returning nothing for 7 of 12 questions, and an A/B comparison run on
+  top of it was invalid (the agent kept rephrasing and retrying). Found by
+  looking at the per-question counts (a clearly answerable question with 0
+  evidence) and then at the raw model reply. Fix: accept `1`, `[1]`, `"1"`;
+  anything else now raises instead of being dropped; unit test added.
+  Lesson: a filter that can return "nothing" must report *why* (parsed vs
+  dropped vs empty), otherwise a bug looks like a result.
+- **After the fix (12 needs, 8 passages each, Turkish queries):** evidence from
+  46 of 96 passages (48%); 104 quotes kept, 8 dropped for not being found in
+  their passage (7%). The verifier is doing real work: those 8 would have
+  been paraphrases or altered text presented as quotes.
+- **Answer comparison, 12 questions** (`scripts/compare_answers.py`, output
+  kept locally for human reading): A = raw passages, B = verified evidence.
+  Totals: 35 vs 37 model calls, 144k vs 109k input tokens (-24%). Latency is
+  not comparable: the first run had warmed the disk cache for A. Content: B
+  answers were at least as complete and often more specific (for the Mopaş
+  stores question B listed per-district counts from p.103, A gave names only);
+  neither mode removed the OCR-number caveat. This is my reading of 3 of 12
+  answer pairs; a judge for answer quality does not exist yet.
+- Cost: one extra model call per search (about +2-5 s).
+- Open: answer-level evaluation (Stage 5), and whether quotes should be
+  shown to the user as expandable sources in the UI (Stage 3).
+

@@ -22,6 +22,9 @@ def main(argv: list[str] | None = None) -> int:
     ap.add_argument("--trace", action="store_true", help="print every tool call")
     ap.add_argument("--max-steps", type=int, default=8)
     ap.add_argument("--verbose", action="store_true", help="show HTTP and retry logs")
+    ap.add_argument(
+        "--raw-passages", action="store_true", help="skip evidence extraction (compare)"
+    )
     args = ap.parse_args(argv)
     logging.basicConfig(
         level=logging.INFO if args.verbose else logging.ERROR, format="%(levelname)s %(message)s"
@@ -42,11 +45,12 @@ def main(argv: list[str] | None = None) -> int:
     if not index_dir.is_absolute():
         index_dir = ROOT / index_dir
 
+    client = GeminiClient(settings)
     try:
         result = run_agent(
             args.question,
-            GeminiClient(settings),
-            build_registry(db_path, index_dir),
+            client,
+            build_registry(db_path, index_dir, client=None if args.raw_passages else client),
             max_steps=args.max_steps,
         )
     except Exception as exc:  # quota, network, auth: show a short message, not a traceback
