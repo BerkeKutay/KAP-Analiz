@@ -746,3 +746,61 @@ questions and that the model usually repairs a flagged draft by calling a tool. 
   copies of the models load on first use (about 1 GB each) - tight on 8 GB.
 - `ghcr.io/astral-sh/uv:latest` is not pinned to a version.
 
+## 12. Grounding guard, part 2: names and wrong-company figures
+
+The guard of section 10 only asked "does this figure appear in any source?". Two things pass it:
+an invented name, and a real figure attached to the wrong company (§8.4 already noted the second).
+Both are now checked in code (`src/kap_agent/grounding.py`), no model call.
+
+### 12.1 What was built
+- **Wrong-company figures.** Tool results are split into per-company pieces (a row or object belongs
+  to the companies named in its short cells, e.g. ticker; nested parts inherit; long passage text is
+  never scanned for names). The answer is read one sentence at a time; if a sentence names exactly one
+  known company, each figure in it must be in that company's pool or in the pool of figures tied to no
+  company (question, calculator results). A figure that exists only under another company is flagged.
+- **Invented names.** Only company-shaped names are checked: capitalised words right before a
+  company-form word ("Xyz Holding"), right after a cue word ("company Xyz"), and unknown all-caps
+  4-6 letter words (tickers). Known companies are never flagged.
+- Both go through the same path as the number check: one correction turn, then the fallback text.
+  `AgentResult` gained `flagged_names` and `flagged_attributions`. The company list is attached to the
+  tool registry (read from the database), so UI, API, CLI and eval all get it.
+
+### 12.2 First version: far too many false alarms (caught by replaying stored conversations)
+The first name check flagged every capitalised word in mid-sentence that no source contained. Replayed
+offline over the 59 stored conversations it flagged table headers ("Arz Fiyatı", "Kaynak", "Offering
+Terms"), section labels, and the known ticker GLRMK (the model had seen it in a tool description, not
+in a tool result). That check would have blocked correct answers. It was narrowed to the shapes
+above; precision was chosen over recall on purpose, because a blocked correct answer is worse than a
+missed invented word. Two more defects found by unit tests: a sentence-initial ordinary word joined
+the company-name run ("Aracı Alnus Holding"), and words of a known company's full name
+("Mopaş Marketcilik Gıda ...") were flagged. A first company-form list also contained ordinary
+nouns (Enerji): "Yeşil enerji yatırımları" was read as a company name; those were removed.
+
+### 12.3 Offline replay (no Gemini call: only the disk cache is read, a cache miss stops the run)
+Method: `run_agent` with the guard on, over the 37 original and 22 held-out questions, with a client
+whose network call raises. A run that stops at call N after a final answer means the guard objected to
+that answer (the correction prompt is new, so it is not cached).
+- Prompt v1 (the prompt of the original runs): 54 of 59 conversations replayed to the end without any
+  objection. 5 stopped at an objected final answer.
+- Of those 5: 4 contain figures that appear in no source (the same no-tool-call fabrications found in
+  §8.4 and §9, or the malformed "898,560000"); in 3 of them the name check also caught an invented
+  intermediary (Alnus, Ahlatcı, İnfo Yatırım Menkul Değerler A.Ş.). The fifth, trap-03, was flagged only
+  by the name check: the model declined a question about Ford Otosan and wrote the company's official
+  name ("Ford Otomotiv Sanayi A.Ş.") from memory. That is consistent with the rule (every name must come
+  from a tool result) but it is a harmless flag: a correction turn would be spent on a correct answer.
+- **Wrong-company check: 0 objections on all stored real answers.** So it produced no false alarm there,
+  and also no real catch: the real answers never mixed companies. Its evidence is the synthetic unit
+  tests only.
+- With the current prompt only 20 of 59 conversations are in the cache (the others were run with the
+  older prompt), so that replay is partial; it added no new objection.
+
+### 12.4 What this does not show
+- Not re-measured live: whether the correction turn fixes name/attribution objections, and what the
+  extra checks cost in model calls. A live eval run needs a separate approval to send questions and
+  tool results to Gemini.
+- Known blind spots (kept, documented in the code): an invented name with no company-form word or cue
+  next to it; names at the start of a sentence; sentences naming two companies or none; pronouns
+  ("that company"); a figure that two companies happen to share; a real name used for the wrong thing.
+- Whole-name heuristics are language-specific (Turkish/English word lists).
+- 20 new unit tests (tests/test_grounding_names.py); 368 tests in total.
+

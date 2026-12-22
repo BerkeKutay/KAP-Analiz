@@ -19,8 +19,8 @@ from kap_agent.agent.prompts import (
     STEP_LIMIT_NOTICE,
     SYSTEM_PROMPT,
 )
+from kap_agent.grounding import Evidence, Issues, check_answer
 from kap_agent.llm.base import LLMClient, Message, ToolResult
-from kap_agent.numbers import ungrounded_numbers
 from kap_agent.tools.base import ToolRegistry
 
 logger = logging.getLogger(__name__)
@@ -53,9 +53,11 @@ class AgentResult:
     output_tokens: int = 0
     finished: bool = True  # False when the step limit forced the answer
     # Runtime grounding guard: "off", "ok" (nothing flagged), "corrected" (one correction turn
-    # removed unsupported figures) or "blocked" (still unsupported, answer replaced).
+    # removed unsupported details) or "blocked" (still unsupported, answer replaced).
     grounding: str = "off"
-    flagged_numbers: list[str] = field(default_factory=list)  # what the guard objected to
+    flagged_numbers: list[str] = field(default_factory=list)  # figures in no source
+    flagged_names: list[str] = field(default_factory=list)  # names in no source
+    flagged_attributions: list[str] = field(default_factory=list)  # figure of another company
 
 
 def _as_text(content: Any) -> str:
@@ -89,13 +91,15 @@ def run_agent(
     """Answer one question. LLM errors (quota, network) propagate to the caller.
 
     With `grounding_guard`, a final answer is accepted only if every figure in it appears in
-    the question or in a tool result the model was shown. Otherwise the model gets one
-    correction turn (it may call tools); if the figures are still unsupported the answer is
+    the question or in a tool result the model was shown, every name it uses appears there
+    too, and no figure is given to a company other than the one the sources tie it to.
+    Otherwise the model gets one correction turn (it may call tools); if the answer is still
+    unsupported it is
     replaced by a plain "could not verify" message. This is enforced here, in code, because
     asking the model not to invent figures (a prompt rule) was measured to be unreliable.
     """
     messages = [Message(role="user", text=question)]
-    seen = [question]  # texts a figure may legitimately come from
+    evidence = Evidence(question, registry.companies)  # what a figure or name may come from
     corrected = False
     tools = registry.specs()
     result = AgentResult(answer="")
@@ -107,8 +111,15 @@ def run_agent(
         result.output_tokens += response.usage.output_tokens
         return response
 
-    def check(answer: str) -> list[str]:
-        return ungrounded_numbers(answer, seen) if grounding_guard else []
+    def check(answer: str) -> Issues:
+        return check_answer(answer, evidence) if grounding_guard else Issues()
+
+    def note(issues: Issues) -> None:
+        result.flagged_numbers = sorted(set(result.flagged_numbers) | set(issues.numbers))
+        result.flagged_names = sorted(set(result.flagged_names) | set(issues.names))
+        result.flagged_attributions = sorted(
+            set(result.flagged_attributions) | set(issues.attributions)
+        )
 
     if grounding_guard:
         result.grounding = "ok"
@@ -117,19 +128,19 @@ def run_agent(
         response = ask(with_tools=True)
         if not response.tool_calls:
             answer = response.text.strip() or EMPTY_ANSWER
-            flagged = check(answer)
-            if not flagged:
+            issues = check(answer)
+            if not issues:
                 result.answer = answer
                 return result
-            result.flagged_numbers = sorted(set(result.flagged_numbers) | set(flagged))
+            note(issues)
             if corrected:  # the correction did not help: do not show unsupported figures
                 result.answer, result.grounding = GROUNDING_FALLBACK, "blocked"
                 return result
             corrected, result.grounding = True, "corrected"
-            logger.info("Grounding guard: unsupported figures %s", flagged)
+            logger.info("Grounding guard: %s", issues.describe())
             messages.append(Message(role="assistant", text=response.text))
             messages.append(
-                Message(role="user", text=GROUNDING_NOTICE.format(numbers=", ".join(flagged)))
+                Message(role="user", text=GROUNDING_NOTICE.format(issues=issues.describe()))
             )
             continue
 
@@ -156,7 +167,7 @@ def run_agent(
             )
             shown = _limit(outcome.content, max_result_chars)
             if not outcome.is_error:
-                seen.append(_as_text(shown))  # only what the model was actually shown counts
+                evidence.add_result(shown)  # only what the model was actually shown counts
             tool_results.append(ToolResult(outcome.name, shown, outcome.is_error))
         # One "tool" message holds the results of every call from that assistant turn.
         messages.append(Message(role="tool", tool_results=tuple(tool_results)))
@@ -166,7 +177,7 @@ def run_agent(
     messages.append(Message(role="user", text=STEP_LIMIT_NOTICE))
     result.answer = ask(with_tools=False).text.strip() or EMPTY_ANSWER
     result.finished = False
-    if grounding_guard and (flagged := check(result.answer)):
-        result.flagged_numbers = sorted(set(result.flagged_numbers) | set(flagged))
+    if grounding_guard and (issues := check(result.answer)):
+        note(issues)
         result.answer, result.grounding = GROUNDING_FALLBACK, "blocked"
     return result

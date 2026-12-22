@@ -83,22 +83,35 @@ def _readings(token: str, tail: str) -> list[tuple[float, float]]:
     return out
 
 
+def checked_numbers(text: str) -> list[tuple[str, list[tuple[float, float]]]]:
+    """Numbers in `text` the guard looks at, each with its (value, tolerance) readings."""
+    out = []
+    for match in _NUMBER.finditer(text):
+        readings = _readings(match.group(), text[match.end() :])
+        if all(v.is_integer() and abs(v) < MIN_CHECKED for v, _ in readings):
+            continue
+        out.append((match.group(), readings))
+    return out
+
+
+def value_pool(texts: list[str]) -> set[float]:
+    """Every value any reading of any number in the texts can stand for."""
+    return {v for text in texts for cands in extract_numbers(text) for v in cands}
+
+
+def in_pool(readings: list[tuple[float, float]], pool: set[float]) -> bool:
+    """True if some reading matches a pool value to the precision it was written with."""
+    return any(abs(v - p) <= tol + 1e-9 for v, tol in readings for p in pool)
+
+
 def ungrounded_numbers(answer: str, sources: list[str]) -> list[str]:
     """Numbers the answer states that appear in none of the given texts.
 
     `sources` are the question and every tool output of the run. A number is grounded if
     some reading of it matches a source number to the precision it was written with. This
     catches invented figures that the expected-answer checks cannot see; it cannot tell
-    whether a grounded number is used correctly. Whole numbers up to 10 are skipped (list
-    markers), which is a known blind spot.
+    whether a grounded number is used correctly (see grounding.py for that). Whole numbers
+    up to 10 are skipped (list markers), which is a known blind spot.
     """
-    pool = {v for text in sources for cands in extract_numbers(text) for v in cands}
-    flagged = []
-    for match in _NUMBER.finditer(answer):
-        readings = _readings(match.group(), answer[match.end() :])
-        if all(v.is_integer() and abs(v) < MIN_CHECKED for v, _ in readings):
-            continue
-        if any(abs(v - p) <= tol + 1e-9 for v, tol in readings for p in pool):
-            continue
-        flagged.append(match.group())
-    return flagged
+    pool = value_pool(sources)
+    return [token for token, readings in checked_numbers(answer) if not in_pool(readings, pool)]

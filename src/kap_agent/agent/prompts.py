@@ -50,14 +50,15 @@ STEP_LIMIT_NOTICE = (
 )
 
 GROUNDING_NOTICE = (
-    "Some figures in your answer do not appear in the question or in any tool result you "
-    "received: {numbers}. Do not state figures you did not get from a tool. Rewrite the "
-    "answer without them, or call a tool to get them."
+    "Some details in your answer are not backed by the question or by any tool result you "
+    "received: {issues}. Do not state figures or names you did not get from a tool, and keep "
+    "each figure with the company it belongs to. Rewrite the answer without them, or call a "
+    "tool to get them."
 )
 
 GROUNDING_FALLBACK = (
-    "I could not produce an answer whose figures are all backed by the data, so I am not "
-    "giving one. Please rephrase, or ask for specific figures from the database.\n\n"
-    "Verilerle desteklenmeyen rakamlar içermeyen bir cevap üretemedim, bu yüzden cevap "
+    "I could not produce an answer whose figures and names are all backed by the data, so I "
+    "am not giving one. Please rephrase, or ask for specific figures from the database.\n\n"
+    "Verilerle desteklenmeyen rakam veya isim içermeyen bir cevap üretemedim, bu yüzden cevap "
     "vermiyorum. Lütfen soruyu yeniden ifade edin veya veritabanındaki belirli rakamları sorun."
 )

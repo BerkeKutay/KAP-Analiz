@@ -4,6 +4,7 @@ from __future__ import annotations
 
 from pathlib import Path
 
+from kap_agent.grounding import CompanyDirectory
 from kap_agent.rag.embedder import E5Embedder, Embedder
 from kap_agent.rag.index import count
 from kap_agent.rag.rerank import CrossEncoderReranker, Reranker
@@ -29,4 +30,4 @@ def build_registry(
                 index_dir, embedder or E5Embedder(), reranker or CrossEncoderReranker(), client
             )
         )
-    return ToolRegistry(tools)
+    return ToolRegistry(tools, CompanyDirectory.from_db(db_path))

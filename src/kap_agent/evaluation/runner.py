@@ -121,7 +121,11 @@ def score_question(
         language_ok=None if detected is None else detected == question["lang"],
         ungrounded=ungrounded,
         guard=result.grounding if result else "off",
-        guard_flagged=list(result.flagged_numbers) if result else [],
+        guard_flagged=(
+            [*result.flagged_numbers, *result.flagged_names, *result.flagged_attributions]
+            if result
+            else []
+        ),
         steps=len(result.steps) if result else 0,
         llm_calls=result.llm_calls if result else 0,
         input_tokens=result.input_tokens if result else 0,

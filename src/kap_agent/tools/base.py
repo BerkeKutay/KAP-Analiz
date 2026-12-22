@@ -10,9 +10,12 @@ from __future__ import annotations
 import logging
 from collections.abc import Callable
 from dataclasses import dataclass
-from typing import Any
+from typing import TYPE_CHECKING, Any
 
 from kap_agent.llm.base import ToolCall, ToolResult, ToolSpec
+
+if TYPE_CHECKING:
+    from kap_agent.grounding import CompanyDirectory
 
 logger = logging.getLogger(__name__)
 
@@ -61,8 +64,10 @@ def validate_args(schema: dict[str, Any], args: dict[str, Any]) -> dict[str, Any
 
 
 class ToolRegistry:
-    def __init__(self, tools: list[Tool]) -> None:
+    def __init__(self, tools: list[Tool], companies: CompanyDirectory | None = None) -> None:
         self._tools = {t.spec.name: t for t in tools}
+        # Known companies, so the agent's grounding guard can tell whose figure is whose.
+        self.companies = companies
 
     def specs(self) -> list[ToolSpec]:
         return [t.spec for t in self._tools.values()]
