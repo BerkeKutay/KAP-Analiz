@@ -378,7 +378,7 @@ def main() -> None:
     with OUT.open("w") as f:
         for q in Q:
             f.write(json.dumps(q, ensure_ascii=False) + "\n")
-    langs = {l: sum(q["lang"] == l for q in Q) for l in ("tr", "en")}
+    langs = {lg: sum(q["lang"] == lg for q in Q) for lg in ("tr", "en")}
     print(f"wrote {len(Q)} questions to {OUT.relative_to(ROOT)}  {langs}")
 
 
