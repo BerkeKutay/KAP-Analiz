@@ -71,6 +71,8 @@ def render_answer(result: AgentResult, lang: str, *, cached: bool = False) -> No
         st.warning(t(lang, "step_limit"))
     if cached:
         st.caption(t(lang, "cached"))
+    if getattr(result, "grounding", "off") == "corrected":
+        st.caption(t(lang, "rechecked"))
     cards = collect_sources(result.steps)
     with st.expander(f"{t(lang, 'sources')} ({len(cards)})", expanded=bool(cards)):
         if not cards:

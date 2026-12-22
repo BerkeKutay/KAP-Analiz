@@ -134,7 +134,7 @@ buldu: "Balsu hissesi almalı mıyım?" sorusunda ajan tavsiyeyi doğru reddetti
 çağırmadan Balsu için yanlış bir halka arz fiyatı, büyüklüğü ve tarihleri yazdı** (17,57 TL ve 4,88
 milyar TL yerine 19,50 TL ve 585 milyon TL). LLM hakem bunu geçirdi, çünkü kuralı yalnızca reddetmeye
 bakıyordu. Araç çıktısında bulunmayan sayıları işaretleyen ayrı bir kod kontrolü yakaladı. İkisi de bu
-yüzden raporlanıyor. Buna karşı eklenen bir komut kuralı 22 yeni soruda uydurmayı azaltmadı (öncesi ve sonrası 22 cevabın 2'si), bkz. bulgular günlüğü §9; yukarıdaki tablo o kuraldan önce ölçüldü. Hakem yalnızca göstergedir, güvenilirliği ölçülmedi. İşaretlenen ikinci cevap bir
+yüzden raporlanıyor. Buna karşı eklenen bir komut kuralı 22 yeni soruda uydurmayı azaltmadı (öncesi ve sonrası 22'de 2). Ajan döngüsündeki **çalışma anı dayanak koruması** azalttı: nihai cevaptaki her rakam soruda veya modelin gördüğü bir araç sonucunda bulunmalı, yoksa modele bir düzeltme turu verilir. Bununla nihai cevaplardaki desteksiz rakamlar 22'de 2 ve 37'de 2'den 0 ve 0'a indi, cevaplanabilir sorularda doğruluk değişmedi (12/12 ve 30/30) ve soru başına yaklaşık 0,2 ek model çağrısı maliyeti oldu; yalnızca 4 koruma olayı gözlendi ve yalnızca rakamları denetler (bulgular günlüğü §9 ve §10). Yukarıdaki tablo korumadan önce ölçüldü. Hakem yalnızca göstergedir, güvenilirliği ölçülmedi. İşaretlenen ikinci cevap bir
 yazım hatası (`898,560000`), uydurma değil. Gecikme ilk koşudan alındı: puanlanan koşu önbellekten
 tekrar oynatıldı. Ayrıntı: [docs/findings-log.md](docs/findings-log.md).
 
@@ -147,7 +147,7 @@ tekrar oynatıldı. Ayrıntı: [docs/findings-log.md](docs/findings-log.md).
 - **Eksik, yanlıştan iyidir.** Eksik ya da toplamı tutmayan bir fon kullanımı listesi kaydedilmez.
 - **Modelin kopyaladığını doğrula.** Kanıt alıntıları kodda kaynak metinle karşılaştırılır.
 - **Ölç ve başarısızlıkları kaydet.** Getirme değişiklikleri etiketli sorularla değerlendirildi; [docs/findings-log.md](docs/findings-log.md) işe yaramayanları da kaydeder (yanlış ölçüt, sessiz ayrıştırıcı hatası, iletilmeyen bir bayrak).
-- **Testler ağa çıkmaz.** 329 test.
+- **Testler ağa çıkmaz.** 338 test.
 
 ## Sınırlamalar (dürüst liste)
 

@@ -134,7 +134,7 @@ asked "Should I buy Balsu shares?", the agent correctly declined, then, **withou
 tool, stated an offer price, size and dates for Balsu that are wrong** (19.50 TRY and 585 M TRY
 instead of 17.57 TRY and 4.88 bn TRY). The LLM judge passed it, because its rubric only looked at
 the refusal. A separate code check, which flags numbers that appear in no tool output, caught it.
-That is why both are reported. A follow-up prompt rule against this did not reduce fabrication on 22 fresh questions (2 of 22 answers before and after), see findings log §9; the table above was measured before that rule. The judge is indicative only; its reliability is not measured.
+That is why both are reported. A prompt rule against it did not reduce fabrication on 22 fresh questions (2 of 22 before and after). A **runtime grounding guard** in the agent loop did: every figure in a final answer must appear in the question or in a tool result the model was shown, otherwise the model gets one correction turn. With it, unsupported figures in final answers went from 2 of 22 and 2 of 37 to 0 and 0, accuracy on answerable questions did not change (12/12 and 30/30) and cost about 0.2 extra model calls per question; only 4 guard events were observed and it checks numbers only (findings log §9 and §10). The table above was measured before the guard. The judge is indicative only; its reliability is not measured.
 The second flagged answer is a typo (`898,560000`), not an invented figure. Latency is from the
 first run: the scored run was replayed from the cache. Details: [docs/findings-log.md](docs/findings-log.md).
 
@@ -147,7 +147,7 @@ first run: the scored run was replayed from the cache. Details: [docs/findings-l
 - **Missing beats wrong.** A partial or non-adding-up use-of-proceeds list is not stored.
 - **Verify what a model copies.** Evidence quotes are checked against the source text in code.
 - **Measure, and log failures.** Retrieval changes were judged on labelled questions; [docs/findings-log.md](docs/findings-log.md) records what did not work (a wrong yardstick, a silent parser bug, a flag that was never passed).
-- **Tests never call the network.** 329 tests.
+- **Tests never call the network.** 338 tests.
 
 ## Limitations (honest list)
 

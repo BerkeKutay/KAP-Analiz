@@ -673,3 +673,40 @@ the guard is on, so that is a sanity check, not evidence. What counts:
 - (c) Cost: extra model calls per question.
 - (d) Judge verdict on the unanswerable questions must not get worse.
 
+### 10.3 Result: the guard works on the cases we have
+| | before (no guard) | with guard |
+|---|---|---|
+| 22 held-out: answers with an unsupported figure | 2 / 22 | 0 / 22 |
+| 22 held-out: unanswerable, correct and grounded | 8 / 10 | 10 / 10 |
+| 37 original: answers with an unsupported figure | 2 / 37 | 0 / 37 |
+| 37 original: unanswerable, correct and grounded | 6 / 7 | 7 / 7 |
+| Code-checked accuracy, answerable (held-out / original) | 12/12, 30/30 | 12/12, 30/30 |
+| Judge: unanswerable handled correctly | 10/10, 7/7 | 10/10, 7/7 |
+| Avg model calls per question (held-out / original) | 2.05, 2.59 | 2.27, 2.73 |
+| Guard fired / blocked | | 2 + 2 corrected, 0 blocked |
+
+- (a) **Met.** The four drafts that fabricated (trap-02, h-trap-01, h-trap-05, plus the typo in mix-02)
+  were each sent back once; in the three fabrication cases the model then called a tool and
+  replaced the invented values with the database values (e.g. Mopaş 35 TRY, 57,330,000 shares,
+  2,006,550,000 TRY, all equal to the database), which I checked against the database by hand.
+- (b) **One flag on an answerable question, and it was a genuine catch:** mix-02's draft contained
+  `898,560000` (missing comma); the correction turn wrote `898,560,000`. No answer was damaged;
+  accuracy unchanged.
+- (c) Cost: about +0.14 to +0.22 model calls per question, i.e. 2 extra calls per run of 22-37
+  questions; latency was not re-measured.
+- (d) Judge verdicts unchanged.
+
+**What this does and does not show.** The guard removes unsupported *figures* from final answers
+by construction; the measurement shows that this does not hurt correct answers on these 59
+questions and that the model usually repairs a flagged draft by calling a tool. Limits:
+- Only 4 guard events were observed; the "blocked" path (still unsupported after the correction)
+  was never triggered by a real model, only by unit tests.
+- It checks numbers only. A fabricated name, a fabricated claim, or a real number attached to the
+  wrong company passes.
+- The first model call of each question was replayed from the cache, so this is the same drafts
+  re-checked, not a fresh sample of how often a model fabricates under the guard. The
+  held-out set is no longer untouched: I have seen its failures.
+- Figures on the stored UI example answers (made before the guard) were re-checked offline: all
+  seven are clean.
+- The README results table is from the run before the guard.
+

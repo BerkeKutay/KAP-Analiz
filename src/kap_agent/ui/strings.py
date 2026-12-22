@@ -23,6 +23,10 @@ STRINGS: dict[str, dict[str, str]] = {
         "steps": "How did the agent think?",
         "no_steps": "The model answered without calling any tool.",
         "cached": "Pre-computed example answer",
+        "rechecked": (
+            "The first draft contained figures no tool had returned; the agent was "
+            "asked to redo it from tool results."
+        ),
         "page": "page",
         "reader_ocr": "OCR text, not verified",
         "reader_vision": "read by a vision model, not verified",
@@ -54,6 +58,10 @@ STRINGS: dict[str, dict[str, str]] = {
         "steps": "Ajan nasıl düşündü?",
         "no_steps": "Model hiçbir araç çağırmadan cevapladı.",
         "cached": "Önceden üretilmiş örnek cevap",
+        "rechecked": (
+            "İlk taslakta hiçbir aracın döndürmediği rakamlar vardı; ajandan cevabı "
+            "araç sonuçlarına dayanarak yeniden yazması istendi."
+        ),
         "page": "sayfa",
         "reader_ocr": "OCR metni, doğrulanmamış",
         "reader_vision": "görüntü modeliyle okundu, doğrulanmamış",
