@@ -83,6 +83,8 @@ def main() -> int:
     ap.add_argument("--no-mlflow", action="store_true")
     ap.add_argument("--no-write-latest", action="store_true", help="do not touch latest.json")
     ap.add_argument("--name", help="MLflow run name")
+    ap.add_argument("--system-prompt-file", type=Path, help="use this system prompt instead")
+    ap.add_argument("--out", type=Path, help="also write the report JSON here")
     args = ap.parse_args()
     logging.basicConfig(level=logging.ERROR)
 
@@ -115,7 +117,10 @@ def main() -> int:
         mark = "-" if s.code_correct is None else ("ok" if s.code_correct else "FAIL")
         print(f"{s.id:8} code={mark:4} judge={s.judge_correct} steps={s.steps} {s.latency_s}s")
 
-    scores = evaluate(questions, client, registry, None if args.no_judge else client, on_score)
+    system = args.system_prompt_file.read_text() if args.system_prompt_file else None
+    scores = evaluate(
+        questions, client, registry, None if args.no_judge else client, on_score, system=system
+    )
     summary = aggregate(scores)
     differ = disagreements(scores)
 
@@ -126,6 +131,8 @@ def main() -> int:
         "judge": not args.no_judge,
         "rerank_pool": 200,
         "evidence_extraction": True,
+        "system_prompt": str(args.system_prompt_file) if args.system_prompt_file else "current",
+        "questions_file": args.questions.name,
     }
     report = {
         "date": datetime.now(UTC).isoformat(timespec="seconds"),
@@ -142,7 +149,10 @@ def main() -> int:
         ),
     }
     (run_dir / "report.json").write_text(json.dumps(report, ensure_ascii=False, indent=1))
-    full = args.limit is None and not args.only
+    if args.out:
+        args.out.parent.mkdir(parents=True, exist_ok=True)
+        args.out.write_text(json.dumps(report, ensure_ascii=False, indent=1))
+    full = args.limit is None and not args.only and args.questions == QUESTIONS
     if full and not args.no_write_latest:
         LATEST.parent.mkdir(parents=True, exist_ok=True)
         LATEST.write_text(json.dumps(report, ensure_ascii=False, indent=1))

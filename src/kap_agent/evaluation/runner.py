@@ -135,6 +135,7 @@ def evaluate(
     judge_client: LLMClient | None = None,
     on_score: Callable[[QuestionScore], None] | None = None,
     clock: Callable[[], float] = time.perf_counter,
+    system: str | None = None,
 ) -> list[QuestionScore]:
     """Ask every question. An agent failure is recorded and the run continues."""
     scores = []
@@ -142,7 +143,8 @@ def evaluate(
         started = clock()
         result, error = None, ""
         try:
-            result = run_agent(q["question"], client, registry)
+            kwargs = {} if system is None else {"system": system}
+            result = run_agent(q["question"], client, registry, **kwargs)
         except Exception as exc:  # quota, network: one failure must not lose the whole run
             error = f"{type(exc).__name__}: {exc}"
             logger.warning("agent failed on %s: %s", q["id"], error)

@@ -595,3 +595,20 @@ and re-measuring on the same question set would be optimistic, so it needs fresh
 - Set limits: 37 questions, one run, one model (`gemini-3.5-flash-lite`); the judge's reliability is
   unmeasured; five document questions are the only ones that cannot be answered from the database.
 
+## 9. Testing the no-fabrication rule on fresh questions
+
+### 9.1 Set-up (written before any result was seen)
+- New rule 7 in the system prompt: when declining or unable to answer, do not fill the gap with
+  facts; every figure, date or name must come from a tool result of the same conversation. Written
+  for the failure class (decline, then add facts from memory), not for the single Balsu question.
+- 22 new held-out questions (`eval/questions_heldout.jsonl`): 10 unanswerable or advice-seeking,
+  10 answerable from the database, 2 that mix a data request with a request for an opinion.
+  Written after the rule, expected values computed from the database.
+- Same questions run with the old prompt (`eval/prompts/v1.txt`) and the new one. The old 37
+  questions are run again only as a regression check, not as evidence of improvement (the rule was
+  derived from one of them).
+- **Success criteria, fixed in advance:** (a) fewer answers with an ungrounded number on the
+  held-out set; (b) code-checked accuracy on its answerable questions not lower; (c) no new
+  answers that decline a question the data can answer. If (a) shows no difference, the rule does
+  not work and this section says so.
+
