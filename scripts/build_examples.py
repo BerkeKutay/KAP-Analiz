@@ -34,7 +34,7 @@ def main() -> int:
         if store.get(ex.id) and not args.force:
             print(f"skip {ex.id} (stored)")
             continue
-        result = run_agent(ex.question, client, registry)
+        result = run_agent(ex.question, client, registry, grounding_guard=True)
         store.put(ex.id, result)
         print(
             f"{ex.id}: {len(result.steps)} steps, {result.llm_calls} calls, "

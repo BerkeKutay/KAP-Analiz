@@ -27,7 +27,9 @@ class Runtime:
     client: object
 
     def ask(self, question: str) -> AgentResult:
-        return run_agent(question, self.client, self.registry)  # type: ignore[arg-type]
+        return run_agent(  # type: ignore[arg-type]
+            question, self.client, self.registry, grounding_guard=True
+        )
 
 
 def build_runtime() -> Runtime:

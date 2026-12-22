@@ -52,6 +52,7 @@ def main(argv: list[str] | None = None) -> int:
             client,
             build_registry(db_path, index_dir, client=None if args.raw_passages else client),
             max_steps=args.max_steps,
+            grounding_guard=True,
         )
     except Exception as exc:  # quota, network, auth: show a short message, not a traceback
         print(f"The model call failed ({type(exc).__name__}): {exc}", file=sys.stderr)

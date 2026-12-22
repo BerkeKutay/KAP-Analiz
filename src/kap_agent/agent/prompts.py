@@ -48,3 +48,16 @@ STEP_LIMIT_NOTICE = (
     "You have used all available tool steps. Answer now using ONLY what you have already "
     "retrieved, and state clearly what is still missing or uncertain."
 )
+
+GROUNDING_NOTICE = (
+    "Some figures in your answer do not appear in the question or in any tool result you "
+    "received: {numbers}. Do not state figures you did not get from a tool. Rewrite the "
+    "answer without them, or call a tool to get them."
+)
+
+GROUNDING_FALLBACK = (
+    "I could not produce an answer whose figures are all backed by the data, so I am not "
+    "giving one. Please rephrase, or ask for specific figures from the database.\n\n"
+    "Verilerle desteklenmeyen rakamlar içermeyen bir cevap üretemedim, bu yüzden cevap "
+    "vermiyorum. Lütfen soruyu yeniden ifade edin veya veritabanındaki belirli rakamları sorun."
+)

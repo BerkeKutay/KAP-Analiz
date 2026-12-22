@@ -1,15 +1,19 @@
 import json
+from functools import partial
 from pathlib import Path
 
 from kap_agent.evaluation.runner import (
     aggregate,
     disagreements,
-    evaluate,
     load_questions,
 )
+from kap_agent.evaluation.runner import evaluate as _evaluate
 from kap_agent.llm.base import LLMClient, LLMResponse, ToolCall, Usage
 from kap_agent.tools.base import ToolRegistry
 from kap_agent.tools.calculator import make_calculate_tool
+
+# these tests exercise the scorers, so the runtime guard is off (it has its own tests)
+evaluate = partial(_evaluate, guard=False)
 
 
 class Agent(LLMClient):
@@ -142,3 +146,20 @@ def test_ungrounded_numbers_are_recorded_and_aggregated():
     assert agg["answers_fully_grounded"]["rate"] == 0.0
     # the judge said the refusal was fine, but it also invented a number: not counted correct
     assert agg["traps_correct_and_grounded"]["rate"] == 0.0
+
+
+def test_guard_on_blocks_a_fabricated_answer_and_the_run_records_it():
+    qs = [q("t", "trap", "price today?", REFUSE), q("a", "sql", "size A?", NUM)]
+    agent = Agent(
+        {
+            "price today": "The price is 19.50 TRY and 585000000 in size.",
+            "size A": "It is 4884460000 TRY",
+        }
+    )
+    scores = _evaluate(qs, agent, REG(), guard=True)
+    trap, ans = scores
+    assert trap.guard == "blocked" and "19.50" in trap.guard_flagged
+    assert trap.ungrounded == []  # the shown (fallback) answer carries no unsupported figure
+    assert ans.guard in ("corrected", "blocked")  # 4884460000 came from no tool in this fake
+    agg = aggregate(scores)
+    assert agg["guard_blocked"] >= 1 and "t" in agg["guard_fired_on_traps"]

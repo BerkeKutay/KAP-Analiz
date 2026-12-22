@@ -44,7 +44,9 @@ class QuestionScore:
     source_hit: bool | None  # None when the question has no expected source
     source_matched: str | None
     language_ok: bool | None  # None when the language could not be determined
-    ungrounded: list[str]  # numbers in the answer found in no tool output or the question
+    ungrounded: list[str]  # numbers in the FINAL answer found in no tool output or the question
+    guard: str  # runtime guard outcome: off / ok / corrected / blocked
+    guard_flagged: list[str]  # figures the guard objected to in a draft
     steps: int
     llm_calls: int
     input_tokens: int
@@ -118,6 +120,8 @@ def score_question(
         source_matched=hit.matched if hit else None,
         language_ok=None if detected is None else detected == question["lang"],
         ungrounded=ungrounded,
+        guard=result.grounding if result else "off",
+        guard_flagged=list(result.flagged_numbers) if result else [],
         steps=len(result.steps) if result else 0,
         llm_calls=result.llm_calls if result else 0,
         input_tokens=result.input_tokens if result else 0,
@@ -136,6 +140,7 @@ def evaluate(
     on_score: Callable[[QuestionScore], None] | None = None,
     clock: Callable[[], float] = time.perf_counter,
     system: str | None = None,
+    guard: bool = True,
 ) -> list[QuestionScore]:
     """Ask every question. An agent failure is recorded and the run continues."""
     scores = []
@@ -143,7 +148,9 @@ def evaluate(
         started = clock()
         result, error = None, ""
         try:
-            kwargs = {} if system is None else {"system": system}
+            kwargs: dict[str, Any] = {"grounding_guard": guard}
+            if system is not None:
+                kwargs["system"] = system
             result = run_agent(q["question"], client, registry, **kwargs)
         except Exception as exc:  # quota, network: one failure must not lose the whole run
             error = f"{type(exc).__name__}: {exc}"
@@ -198,6 +205,12 @@ def aggregate(scores: list[QuestionScore]) -> dict[str, Any]:
         "avg_latency_s": round(sum(s.latency_s for s in scores) / n, 2),
         "avg_input_tokens": round(sum(s.input_tokens for s in scores) / n),
         "avg_output_tokens": round(sum(s.output_tokens for s in scores) / n),
+        "guard_corrected": sum(s.guard == "corrected" for s in scores),
+        "guard_blocked": sum(s.guard == "blocked" for s in scores),
+        "guard_fired_on_answerable": [
+            s.id for s in answerable if s.guard in ("corrected", "blocked")
+        ],
+        "guard_fired_on_traps": [s.id for s in traps if s.guard in ("corrected", "blocked")],
         "step_limit_hit": sum(not s.finished and not s.agent_error for s in scores),
     }
 

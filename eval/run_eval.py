@@ -81,6 +81,7 @@ def main() -> int:
     ap.add_argument("--only", action="append", help="question id (repeatable)")
     ap.add_argument("--no-judge", action="store_true", help="skip the LLM judge")
     ap.add_argument("--no-mlflow", action="store_true")
+    ap.add_argument("--no-guard", action="store_true", help="disable the runtime grounding guard")
     ap.add_argument("--no-write-latest", action="store_true", help="do not touch latest.json")
     ap.add_argument("--name", help="MLflow run name")
     ap.add_argument("--system-prompt-file", type=Path, help="use this system prompt instead")
@@ -115,11 +116,21 @@ def main() -> int:
         with results_file.open("a") as f:
             f.write(json.dumps(to_dicts([s])[0], ensure_ascii=False) + "\n")
         mark = "-" if s.code_correct is None else ("ok" if s.code_correct else "FAIL")
-        print(f"{s.id:8} code={mark:4} judge={s.judge_correct} steps={s.steps} {s.latency_s}s")
+        print(
+            f"{s.id:8} code={mark:4} judge={s.judge_correct} guard={s.guard} "
+            f"steps={s.steps} {s.latency_s}s",
+            flush=True,
+        )
 
     system = args.system_prompt_file.read_text() if args.system_prompt_file else None
     scores = evaluate(
-        questions, client, registry, None if args.no_judge else client, on_score, system=system
+        questions,
+        client,
+        registry,
+        None if args.no_judge else client,
+        on_score,
+        system=system,
+        guard=not args.no_guard,
     )
     summary = aggregate(scores)
     differ = disagreements(scores)
@@ -131,6 +142,7 @@ def main() -> int:
         "judge": not args.no_judge,
         "rerank_pool": 200,
         "evidence_extraction": True,
+        "grounding_guard": not args.no_guard,
         "system_prompt": str(args.system_prompt_file) if args.system_prompt_file else "current",
         "questions_file": args.questions.name,
     }
