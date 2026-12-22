@@ -527,3 +527,28 @@ message, so the exception is now also logged with its traceback.
   and calls `calculate` and `run_sql`. It was also checked by hand with
   `search_documents`. Not tested inside Claude Desktop itself.
 
+## 8. Stage 5: evaluation
+
+### 8.1 Question set and how expected answers were made
+37 questions (19 TR, 18 EN): 14 SQL, 6 mixed/calculation, 10 document, 7 traps with no
+answer in the data. Expected numbers for database questions are computed from the
+database when the set is built. Expected facts for document questions come from OCR
+pages read by hand (found by keyword search of the raw text, not by our retriever, so the
+retriever is not graded on its own picks). The 7 UI example questions are excluded.
+Known weakness: five of the ten document questions (fund-use percentages) are also
+answerable from the database, so only five truly require document search.
+
+### 8.2 Scorers are code, tested without a network
+Number matching accepts Turkish and English formats ("4.884.460.000", "4,884,460,000",
+"4,88 milyar", "4.88 billion"); an ambiguous token such as "2.006" is read both ways.
+Fact checks fold Turkish letters; plain numbers must match as whole numbers ("10" must not
+match "100"). Source hit checks the tool steps, with one page of slack.
+
+### 8.3 The language detector was wrong on real answers
+First version used Turkish letters as evidence, so English answers that mention
+"Çitlekçi Mağazacılık Gıda A.Ş." were labelled Turkish (2 of 7 stored example answers).
+Found only by running it on real answers, not by the unit tests I had written. Fix:
+only lowercase-initial words vote (proper names do not), and quoted terms, file names and
+parenthesised text are ignored. After the fix 6 of 7 are right and 1 is "unknown"; the
+detector returns "unknown" rather than guess, and unknown answers are reported separately.
+
