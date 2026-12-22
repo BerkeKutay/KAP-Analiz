@@ -373,6 +373,11 @@ def main() -> None:
         "company not in the database",
     )
 
+    # Only these cannot be answered from the database: they truly need document search.
+    needs_docs = {"rag-01", "rag-02", "rag-03", "rag-04", "rag-09"}
+    for q in Q:
+        q["needs_documents"] = q["id"] in needs_docs
+
     ids = [q["id"] for q in Q]
     assert len(ids) == len(set(ids))
     with OUT.open("w") as f:

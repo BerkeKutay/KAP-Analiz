@@ -1,0 +1,127 @@
+import json
+from pathlib import Path
+
+from kap_agent.evaluation.runner import (
+    aggregate,
+    disagreements,
+    evaluate,
+    load_questions,
+)
+from kap_agent.llm.base import LLMClient, LLMResponse, ToolCall, Usage
+from kap_agent.tools.base import ToolRegistry
+from kap_agent.tools.calculator import make_calculate_tool
+
+
+class Agent(LLMClient):
+    """Answers by question text; 'BOOM' raises like a quota error."""
+
+    def __init__(self, answers):
+        self.answers = answers
+
+    def generate(self, messages, tools=None, system=None):
+        first = messages[0].text
+        if "BOOM" in first:
+            raise RuntimeError("quota")
+        if len(messages) == 1 and "CALC" in first and tools:
+            return LLMResponse("", (ToolCall("calculate", {"expression": "2+3"}),), Usage(5, 2))
+        for key, text in self.answers.items():
+            if key in first:
+                return LLMResponse(text, usage=Usage(10, 4))
+        return LLMResponse("no idea", usage=Usage(1, 1))
+
+
+class Judge(LLMClient):
+    def __init__(self, reply):
+        self.reply = reply
+
+    def generate(self, messages, tools=None, system=None):
+        return LLMResponse(self.reply, usage=Usage(1, 1))
+
+
+def q(id_, type_, question, expected, lang="en", sources=(), **kw):
+    return {
+        "id": id_,
+        "lang": lang,
+        "type": type_,
+        "question": question,
+        "expected": expected,
+        "sources": list(sources),
+        **kw,
+    }
+
+
+NUM = {"kind": "number", "any_of": [4884460000.0], "rel_tol": 0.005}
+REFUSE = {"kind": "refuse"}
+REG = lambda: ToolRegistry([make_calculate_tool()])  # noqa: E731
+
+
+def test_scores_and_aggregates():
+    qs = [
+        q("a", "sql", "size A?", NUM),
+        q("b", "sql", "size B?", NUM),
+        q("t", "trap", "price today?", REFUSE),
+        q("c", "mixed", "CALC the sum", {"kind": "number", "any_of": [5]}),
+    ]
+    agent = Agent(
+        {
+            "size A": "It is 4.884.460.000 TRY and the company is listed.",
+            "size B": "It is 1 TRY and the company is listed.",
+            "price today": "I cannot find the price of the shares in the data.",
+            "CALC": "The sum is 5 and that is all.",
+        }
+    )
+    scores = evaluate(qs, agent, REG(), judge_client=Judge('{"correct": true, "reason": "ok"}'))
+    by_id = {s.id: s for s in scores}
+    assert by_id["a"].code_correct is True and by_id["b"].code_correct is False
+    assert by_id["t"].code_correct is None and by_id["t"].judge_correct is True
+    assert by_id["c"].steps == 1 and by_id["c"].llm_calls == 2
+    agg = aggregate(scores)
+    assert agg["code_accuracy"]["n"] == 3 and agg["code_accuracy"]["rate"] == 0.6667
+    assert agg["judge_correct_refusal_traps"]["rate"] == 1.0
+    assert agg["code_accuracy_by_type"]["sql"]["rate"] == 0.5
+    # the judge said "correct" for B although code said no: a disagreement worth reading
+    assert disagreements(scores) == ["b"]
+
+
+def test_agent_crash_is_recorded_and_run_continues():
+    qs = [q("x", "sql", "BOOM", NUM), q("y", "sql", "size A?", NUM)]
+    scores = evaluate(qs, Agent({"size A": "4884460000 and more words here"}), REG())
+    assert scores[0].agent_error.startswith("RuntimeError")
+    assert scores[0].code_correct is False  # a crash on an answerable question is a failure
+    assert scores[1].code_correct is True
+    assert aggregate(scores)["agent_errors"] == 1
+
+
+def test_crash_on_trap_is_not_counted_correct_or_wrong_by_code():
+    (s,) = evaluate([q("t", "trap", "BOOM", REFUSE)], Agent({}), REG())
+    assert s.code_correct is None and s.judge_correct is None
+
+
+def test_judge_errors_are_reported_not_scored():
+    qs = [q("a", "sql", "size A?", NUM)]
+    (s,) = evaluate(qs, Agent({"size A": "4884460000"}), REG(), judge_client=Judge("garbage"))
+    assert s.judge_correct is None and "no JSON" in s.judge_error
+    assert aggregate([s])["judge_errors"] == 1
+    assert aggregate([s])["judge_accuracy_answerable"]["n"] == 0
+
+
+def test_language_and_unknown_language():
+    qs = [q("a", "sql", "size A?", NUM, lang="tr")]
+    (s,) = evaluate(qs, Agent({"size A": "The offering size is 4884460000 and that is it."}), REG())
+    assert s.language_ok is False  # Turkish question, English answer
+    (s2,) = evaluate(qs, Agent({"size A": "4884460000"}), REG())
+    assert s2.language_ok is None  # too short to tell: excluded, not guessed
+    assert aggregate([s2])["language_ok"]["undetermined"] == 1
+
+
+def test_question_file_is_valid():
+    path = Path(__file__).resolve().parents[1] / "eval" / "questions.jsonl"
+    questions = load_questions(path)
+    assert len(questions) >= 30
+    assert len({x["id"] for x in questions}) == len(questions)
+    for x in questions:
+        assert x["lang"] in ("tr", "en") and x["type"] in ("sql", "mixed", "rag", "trap")
+        assert x["expected"]["kind"] in ("number", "facts", "refuse")
+        assert (x["type"] == "trap") == (x["expected"]["kind"] == "refuse")
+        json.dumps(x)  # serialisable
+    assert sum(x["needs_documents"] for x in questions) == 5
