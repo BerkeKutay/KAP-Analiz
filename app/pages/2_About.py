@@ -2,11 +2,16 @@
 
 from __future__ import annotations
 
+import json
+from pathlib import Path
+
+import pandas as pd
 import streamlit as st
 
 from kap_agent.ui.layout import disclaimer, setup_page
 from kap_agent.ui.strings import t
 
+ROOT = Path(__file__).resolve().parents[2]
 REPO = "https://github.com/BerkeKutay/KAP-Analiz"
 
 DIAGRAM = """
@@ -118,7 +123,45 @@ def main() -> None:
     st.subheader(x["limits"])
     for line in x["limit_rows"]:
         st.markdown(f"- {line}")
+    _evaluation(lang)
     st.markdown(f"[{x['code']}]({REPO})")
+
+
+def _evaluation(lang: str) -> None:
+    """Latest evaluation run, read from eval/results/latest.json (written by eval/run_eval.py)."""
+    path = ROOT / "eval" / "results" / "latest.json"
+    if not path.exists():
+        return
+    report = json.loads(path.read_text())
+    s = report["summary"]
+
+    def pct(m: dict) -> str:
+        return "n/a" if m["rate"] is None else f"{m['rate'] * 100:.0f}% (n={m['n']})"
+
+    title = "Evaluation (latest run)" if lang == "en" else "Değerlendirme (son koşu)"
+    st.subheader(title)
+    rows = {
+        "Answer correct, code-checked": pct(s["code_accuracy"]),
+        "Answer correct, LLM judge (indicative)": pct(s["judge_accuracy_answerable"]),
+        "Unanswerable questions handled, judge (indicative)": pct(s["judge_correct_refusal_traps"]),
+        "...also without invented numbers": pct(s["traps_correct_and_grounded"]),
+        "Source hit": pct(s["source_hit"]),
+        "Answer in the question's language": pct(s["language_ok"]),
+        "Answers with no ungrounded number": pct(s["answers_fully_grounded"]),
+        "Average tool steps": f"{s['avg_steps']}",
+        "Average latency (cold)": f"{s['avg_latency_s']} s",
+        "Average input / output tokens": f"{s['avg_input_tokens']} / {s['avg_output_tokens']}",
+    }
+    st.table(pd.DataFrame({"": list(rows), "Result": list(rows.values())}).set_index(""))
+    st.caption(
+        f"{s['n_questions']} questions, commit {report['params']['commit']}. A small, "
+        "fairly easy set: it does not separate good from very good systems, and it found "
+        "one real fabrication (see the findings log)."
+        if lang == "en"
+        else f"{s['n_questions']} soru, commit {report['params']['commit']}. Küçük ve "
+        "oldukça kolay bir set: iyi ile çok iyiyi ayırmaz; yine de gerçek bir uydurma "
+        "yakaladı (bulgular günlüğüne bakın)."
+    )
 
 
 def _dot() -> str:

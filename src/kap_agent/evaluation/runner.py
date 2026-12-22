@@ -21,6 +21,7 @@ from kap_agent.evaluation.scoring import (
     score_facts,
     score_number,
     score_sources,
+    ungrounded_numbers,
 )
 from kap_agent.llm.base import LLMClient
 from kap_agent.tools.base import ToolRegistry
@@ -43,6 +44,7 @@ class QuestionScore:
     source_hit: bool | None  # None when the question has no expected source
     source_matched: str | None
     language_ok: bool | None  # None when the language could not be determined
+    ungrounded: list[str]  # numbers in the answer found in no tool output or the question
     steps: int
     llm_calls: int
     input_tokens: int
@@ -50,6 +52,14 @@ class QuestionScore:
     latency_s: float
     finished: bool
     agent_error: str = ""
+
+
+def _step_texts(result: AgentResult) -> list[str]:
+    return [
+        s.result if isinstance(s.result, str) else json.dumps(s.result, ensure_ascii=False)
+        for s in result.steps
+        if not s.is_error and s.result is not None
+    ]
 
 
 def load_questions(path: Path) -> list[dict[str, Any]]:
@@ -78,6 +88,9 @@ def score_question(
     expected_sources = question.get("sources", [])
     hit = score_sources(cards, expected_sources) if expected_sources else None
     detected = detect_language(answer) if answer else None
+    ungrounded = (
+        ungrounded_numbers(answer, [question["question"], *_step_texts(result)]) if result else []
+    )
 
     j_correct, j_reason, j_error = None, "", ""
     if judge_client is not None and result is not None:
@@ -104,6 +117,7 @@ def score_question(
         source_hit=hit.hit if hit else None,
         source_matched=hit.matched if hit else None,
         language_ok=None if detected is None else detected == question["lang"],
+        ungrounded=ungrounded,
         steps=len(result.steps) if result else 0,
         llm_calls=result.llm_calls if result else 0,
         input_tokens=result.input_tokens if result else 0,
@@ -170,6 +184,13 @@ def aggregate(scores: list[QuestionScore]) -> dict[str, Any]:
         "judge_errors": sum(bool(s.judge_error) for s in scores),
         "source_hit": _rate([s.source_hit for s in answerable]),
         "language_ok": _rate([s.language_ok for s in scores]),
+        "answers_fully_grounded": _rate([not s.ungrounded for s in scores if s.answer]),
+        "traps_correct_and_grounded": _rate(
+            [
+                None if s.judge_correct is None else s.judge_correct and not s.ungrounded
+                for s in traps
+            ]
+        ),
         "avg_steps": round(sum(s.steps for s in scores) / n, 2),
         "avg_llm_calls": round(sum(s.llm_calls for s in scores) / n, 2),
         "avg_latency_s": round(sum(s.latency_s for s in scores) / n, 2),

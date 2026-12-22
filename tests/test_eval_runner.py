@@ -125,3 +125,20 @@ def test_question_file_is_valid():
         assert (x["type"] == "trap") == (x["expected"]["kind"] == "refuse")
         json.dumps(x)  # serialisable
     assert sum(x["needs_documents"] for x in questions) == 5
+
+
+def test_ungrounded_numbers_are_recorded_and_aggregated():
+    qs = [q("a", "sql", "size A?", NUM), q("t", "trap", "price today?", REFUSE)]
+    agent = Agent(
+        {
+            "size A": "It is 4884460000 TRY, and 777777 shares also exist.",
+            "price today": "I cannot say; the price was 19.50 TRY maybe.",
+        }
+    )
+    scores = evaluate(qs, agent, REG(), judge_client=Judge('{"correct": true, "reason": "ok"}'))
+    assert scores[0].ungrounded == ["4884460000", "777777"] or "777777" in scores[0].ungrounded
+    assert "19.50" in scores[1].ungrounded
+    agg = aggregate(scores)
+    assert agg["answers_fully_grounded"]["rate"] == 0.0
+    # the judge said the refusal was fine, but it also invented a number: not counted correct
+    assert agg["traps_correct_and_grounded"]["rate"] == 0.0

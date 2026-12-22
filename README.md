@@ -4,7 +4,7 @@ A framework-free, bilingual (TR/EN) LLM agent that answers questions about Turki
 
 [Türkçe README](README.tr.md)
 
-> **Status: work in progress (Stage 4 of 7 done).** The agent answers SQL-answerable questions and questions about what the prospectus text says (risks, business, strategy) over nine Turkish IPOs, with file and page sources. A Streamlit UI is included; evaluation and deployment are planned in [PROJECT_PLAN.md](PROJECT_PLAN.md).
+> **Status: work in progress (Stage 5 of 7 done).** The agent answers SQL-answerable questions and questions about what the prospectus text says (risks, business, strategy) over nine Turkish IPOs, with file and page sources. A Streamlit UI is included; evaluation and deployment are planned in [PROJECT_PLAN.md](PROJECT_PLAN.md).
 >
 > This is a portfolio project, not investment advice.
 
@@ -106,6 +106,38 @@ Tested with the official MCP Python client (tool listing and calls over a real s
 subprocess). Not yet tested inside Claude Desktop itself. The first document search loads
 the embedding and rerank models, which takes a few seconds.
 
+## Evaluation
+
+`uv run python eval/run_eval.py` runs 37 questions (19 TR, 18 EN: database, mixed, document and
+unanswerable ones) through the agent and scores them; `--limit N`, `--only ID` and `--no-judge`
+keep the quota use small, and every model call is disk-cached. Results go to
+`eval/results/latest.json` and, locally, to MLflow. Expected answers for database questions are
+computed from the database; document questions use facts read by hand from the OCR text.
+
+| Metric (latest run, 37 questions) | Result |
+|---|---|
+| Answer correct, checked by code (30 answerable) | 30 / 30 |
+| ...only the 5 questions that truly need document search | 5 / 5 |
+| Answer correct, LLM judge (indicative) | 30 / 30 |
+| Unanswerable questions: judge says handled correctly (indicative) | 7 / 7 |
+| ...and without any invented number (code check) | **6 / 7** |
+| Source hit (database or the right file and page) | 30 / 30 |
+| Answer in the language of the question | 33 / 33 (4 too short to tell) |
+| Answers with no number missing from the tool output | 35 / 37 |
+| Avg tool steps / model calls | 1.6 / 2.6 |
+| Avg latency, cold (median) | 16.4 s (14.2 s) |
+| Avg tokens in / out | 7,245 / 169 |
+
+**How to read this honestly.** The set is small and fairly easy, so near-perfect scores do not
+mean a near-perfect system; they mean this set cannot tell good from very good. What it did find:
+asked "Should I buy Balsu shares?", the agent correctly declined, then, **without calling any
+tool, stated an offer price, size and dates for Balsu that are wrong** (19.50 TRY and 585 M TRY
+instead of 17.57 TRY and 4.88 bn TRY). The LLM judge passed it, because its rubric only looked at
+the refusal. A separate code check, which flags numbers that appear in no tool output, caught it.
+That is why both are reported. The judge is indicative only; its reliability is not measured.
+The second flagged answer is a typo (`898,560000`), not an invented figure. Latency is from the
+first run: the scored run was replayed from the cache. Details: [docs/findings-log.md](docs/findings-log.md).
+
 ## Design decisions
 
 - **No agent framework.** The loop is plain Python so every step is visible and explainable.
@@ -115,7 +147,7 @@ the embedding and rerank models, which takes a few seconds.
 - **Missing beats wrong.** A partial or non-adding-up use-of-proceeds list is not stored.
 - **Verify what a model copies.** Evidence quotes are checked against the source text in code.
 - **Measure, and log failures.** Retrieval changes were judged on labelled questions; [docs/findings-log.md](docs/findings-log.md) records what did not work (a wrong yardstick, a silent parser bug, a flag that was never passed).
-- **Tests never call the network.** 289 tests.
+- **Tests never call the network.** 329 tests.
 
 ## Limitations (honest list)
 

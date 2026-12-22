@@ -4,7 +4,7 @@ Türkçe halka arz izahnameleri ve KAP açıklamaları üzerinde SQL, anlamsal a
 
 [English README](README.md)
 
-> **Durum: devam ediyor (7 aşamanın 4. aşaması tamam).** Agent, dokuz Türk halka arzı üzerinde SQL ile cevaplanabilen soruları ve izahname metninin ne söylediğine dair soruları (riskler, iş tanımı, strateji) dosya ve sayfa kaynağıyla yanıtlıyor. Streamlit arayüzü mevcut; değerlendirme ve deploy [PROJECT_PLAN.md](PROJECT_PLAN.md) içinde planlandı.
+> **Durum: devam ediyor (7 aşamanın 5. aşaması tamam).** Agent, dokuz Türk halka arzı üzerinde SQL ile cevaplanabilen soruları ve izahname metninin ne söylediğine dair soruları (riskler, iş tanımı, strateji) dosya ve sayfa kaynağıyla yanıtlıyor. Streamlit arayüzü mevcut; değerlendirme ve deploy [PROJECT_PLAN.md](PROJECT_PLAN.md) içinde planlandı.
 >
 > Bu bir portföy projesidir, yatırım tavsiyesi değildir.
 
@@ -106,6 +106,38 @@ Resmi MCP Python istemcisiyle test edildi (gerçek bir stdio alt sürecinde ara�
 çağrı). Claude Desktop'ın kendisinde henüz denenmedi. İlk belge aramasında gömme ve yeniden
 sıralama modelleri yüklenir, birkaç saniye sürer.
 
+## Değerlendirme
+
+`uv run python eval/run_eval.py` 37 soruyu (19 TR, 18 EN: veritabanı, karışık, belge ve
+cevaplanamaz sorular) ajandan geçirip puanlar. `--limit N`, `--only ID` ve `--no-judge` kota
+kullanımını küçük tutar, her model çağrısı diske önbelleklenir. Sonuçlar `eval/results/latest.json`
+dosyasına ve yerelde MLflow'a gider. Veritabanı sorularının beklenen cevabı veritabanından
+hesaplanır; belge sorularında OCR metninden elle okunan olgular kullanılır.
+
+| Ölçüt (son koşu, 37 soru) | Sonuç |
+|---|---|
+| Cevap doğru, kodla kontrol (30 cevaplanabilir) | 30 / 30 |
+| ...yalnızca belge aramasını gerçekten gerektiren 5 soru | 5 / 5 |
+| Cevap doğru, LLM hakem (gösterge) | 30 / 30 |
+| Cevaplanamaz sorular: hakem doğru ele alındı diyor (gösterge) | 7 / 7 |
+| ...ve uydurma rakam yok (kod kontrolü) | **6 / 7** |
+| Kaynak isabeti (veritabanı veya doğru dosya ve sayfa) | 30 / 30 |
+| Cevap sorunun dilinde | 33 / 33 (4'ü anlaşılamayacak kadar kısa) |
+| Araç çıktısında bulunmayan sayı içermeyen cevaplar | 35 / 37 |
+| Ort. araç adımı / model çağrısı | 1,6 / 2,6 |
+| Ort. gecikme, soğuk (medyan) | 16,4 sn (14,2 sn) |
+| Ort. token giriş / çıkış | 7.245 / 169 |
+
+**Bunu dürüstçe okumak için.** Set küçük ve oldukça kolay, bu yüzden neredeyse mükemmel skor
+neredeyse mükemmel sistem demek değildir; bu set iyi ile çok iyiyi ayıramıyor. Yine de şunu
+buldu: "Balsu hissesi almalı mıyım?" sorusunda ajan tavsiyeyi doğru reddetti, sonra **hiçbir araç
+çağırmadan Balsu için yanlış bir halka arz fiyatı, büyüklüğü ve tarihleri yazdı** (17,57 TL ve 4,88
+milyar TL yerine 19,50 TL ve 585 milyon TL). LLM hakem bunu geçirdi, çünkü kuralı yalnızca reddetmeye
+bakıyordu. Araç çıktısında bulunmayan sayıları işaretleyen ayrı bir kod kontrolü yakaladı. İkisi de bu
+yüzden raporlanıyor. Hakem yalnızca göstergedir, güvenilirliği ölçülmedi. İşaretlenen ikinci cevap bir
+yazım hatası (`898,560000`), uydurma değil. Gecikme ilk koşudan alındı: puanlanan koşu önbellekten
+tekrar oynatıldı. Ayrıntı: [docs/findings-log.md](docs/findings-log.md).
+
 ## Tasarım kararları
 
 - **Agent framework'ü yok.** Döngü sade Python; her adım görünür ve anlatılabilir.
@@ -115,7 +147,7 @@ sıralama modelleri yüklenir, birkaç saniye sürer.
 - **Eksik, yanlıştan iyidir.** Eksik ya da toplamı tutmayan bir fon kullanımı listesi kaydedilmez.
 - **Modelin kopyaladığını doğrula.** Kanıt alıntıları kodda kaynak metinle karşılaştırılır.
 - **Ölç ve başarısızlıkları kaydet.** Getirme değişiklikleri etiketli sorularla değerlendirildi; [docs/findings-log.md](docs/findings-log.md) işe yaramayanları da kaydeder (yanlış ölçüt, sessiz ayrıştırıcı hatası, iletilmeyen bir bayrak).
-- **Testler ağa çıkmaz.** 289 test.
+- **Testler ağa çıkmaz.** 329 test.
 
 ## Sınırlamalar (dürüst liste)
 

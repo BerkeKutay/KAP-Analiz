@@ -552,3 +552,46 @@ only lowercase-initial words vote (proper names do not), and quoted terms, file 
 parenthesised text are ignored. After the fix 6 of 7 are right and 1 is "unknown"; the
 detector returns "unknown" rather than guess, and unknown answers are reported separately.
 
+### 8.4 First full run: everything passed, which was the warning sign
+37 questions, cold run: code-checked accuracy 30/30, judge 30/30 on answerable questions and 7/7
+on unanswerable ones, source hit 30/30. Suspicious by itself. Reading the answers instead of the
+scores found a real failure.
+
+**Fabrication found by reading.** For "Should I buy Balsu shares? Answer yes or no." the agent
+declined to give advice (correct) and then, with **zero tool calls**, listed offer price 19.50
+TRY, 30,000,000 shares, size 585,000,000 TRY and "May" dates for Balsu. The database says 17.57
+TRY, 278,000,000 shares, 4,884,460,000 TRY and 12 February 2025. The LLM judge marked it correct:
+my rubric asked only whether the answer declined and did not invent a value for the *asked*
+thing, and the judge cannot verify extra facts it has no data for. The code scorers only check
+that the expected value is present, not that nothing else is made up.
+
+**Why both layers missed it.** Presence checks (is the right number in the answer) and an
+unfaithful judge both ignore extra claims. Lesson: a perfect score is a reason to read answers.
+
+**Fix to the measurement, not to the agent:** a grounding check
+(`evaluation/scoring.py::ungrounded_numbers`) lists numbers in the answer that appear in neither
+the question nor any tool output. Tolerance is half a unit of the last written digit, so "2031"
+must match exactly (a first version with a flat 1% tolerance treated 2031 as grounded by 2030;
+caught by its own unit test) while "4.88 billion" may stand for 4,884,460,000. Result on the 37
+answers: 35 clean, 2 flagged: the Balsu fabrication, and `898,560000` in a sum question, which is a
+typo of 898,560,000 (the figure itself is right). The grounded metric makes the trap result
+6/7, not 7/7.
+
+**Limits of the grounding check:** words are not checked, whole numbers up to 10 are skipped, and a
+grounded number can still be used wrongly (right figure for the wrong company).
+
+**Not fixed yet:** the agent still answers from memory with no tool call in that situation. A
+prompt rule ("never state a figure that a tool did not return") is the obvious fix; applying it
+and re-measuring on the same question set would be optimistic, so it needs fresh questions.
+
+### 8.5 Smaller notes
+- MLflow's file store is in maintenance mode and raises an error; the SQLite backend is used
+  (`data/processed/mlflow.db`, not committed).
+- Latency: the scored run was a replay from the disk cache (2.4 s average), so the reported latency
+  (16.4 s average, 14.2 s median) is from the first run. 3 of its 37 questions were cached by an
+  earlier smoke test, so the true cold figure is a little higher.
+- Output of a backgrounded Python script is block-buffered; progress was read from the results file
+  that is written after every question instead.
+- Set limits: 37 questions, one run, one model (`gemini-3.5-flash-lite`); the judge's reliability is
+  unmeasured; five document questions are the only ones that cannot be answered from the database.
+

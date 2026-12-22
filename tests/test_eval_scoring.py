@@ -103,3 +103,20 @@ def test_detect_language_ignores_company_names_and_quoted_terms():
         "will be used for *İşletme Sermayesinin Güçlendirilmesi* and the rest."
     )
     assert detect_language(text) == "en"
+
+
+from kap_agent.evaluation.scoring import ungrounded_numbers  # noqa: E402
+
+
+def test_grounding_flags_invented_numbers_only():
+    tool = '{"offer_price": 17.57, "offering_size_try": 4884460000.0, "free_float": 25.0}'
+    ok = "The price is 17,57 TRY, size 4.884.460.000 TRY (about 4.88 billion), float 25%."
+    assert ungrounded_numbers(ok, ["Q?", tool]) == []
+    bad = "Offer price 19.50 TRY, offering size 585,000,000 TRY, float 25%."
+    assert ungrounded_numbers(bad, ["Q?", tool]) == ["19.50", "585,000,000"]
+
+
+def test_grounding_skips_list_markers_and_uses_the_question():
+    assert ungrounded_numbers("1. first\n2. second", ["Q?"]) == []
+    assert ungrounded_numbers("You asked about 2030.", ["What happens in 2030?"]) == []
+    assert ungrounded_numbers("In 2031 it grew.", ["What happens in 2030?"]) == ["2031"]
