@@ -134,7 +134,7 @@ buldu: "Balsu hissesi almalı mıyım?" sorusunda ajan tavsiyeyi doğru reddetti
 çağırmadan Balsu için yanlış bir halka arz fiyatı, büyüklüğü ve tarihleri yazdı** (17,57 TL ve 4,88
 milyar TL yerine 19,50 TL ve 585 milyon TL). LLM hakem bunu geçirdi, çünkü kuralı yalnızca reddetmeye
 bakıyordu. Araç çıktısında bulunmayan sayıları işaretleyen ayrı bir kod kontrolü yakaladı. İkisi de bu
-yüzden raporlanıyor. Hakem yalnızca göstergedir, güvenilirliği ölçülmedi. İşaretlenen ikinci cevap bir
+yüzden raporlanıyor. Buna karşı eklenen bir komut kuralı 22 yeni soruda uydurmayı azaltmadı (öncesi ve sonrası 22 cevabın 2'si), bkz. bulgular günlüğü §9; yukarıdaki tablo o kuraldan önce ölçüldü. Hakem yalnızca göstergedir, güvenilirliği ölçülmedi. İşaretlenen ikinci cevap bir
 yazım hatası (`898,560000`), uydurma değil. Gecikme ilk koşudan alındı: puanlanan koşu önbellekten
 tekrar oynatıldı. Ayrıntı: [docs/findings-log.md](docs/findings-log.md).
 

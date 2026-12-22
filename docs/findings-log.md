@@ -612,3 +612,39 @@ and re-measuring on the same question set would be optimistic, so it needs fresh
   answers that decline a question the data can answer. If (a) shows no difference, the rule does
   not work and this section says so.
 
+### 9.2 Result: the rule did not reduce fabrication (criterion (a) failed)
+Held-out set, 22 questions, same questions under the old and the new system prompt:
+
+| | old prompt | new prompt (rule 7) |
+|---|---|---|
+| Answers with a number found in no tool output | 2 / 22 | 2 / 22 |
+| Unanswerable/advice questions: correct and grounded | 8 / 10 | 8 / 10 |
+| Answerable questions correct (code-checked) | 12 / 12 | 12 / 12 |
+| LLM judge: unanswerable handled correctly | 10 / 10 | 10 / 10 |
+| Avg tool steps | 1.27 | 1.05 |
+
+- Criterion (a) not met: 2 vs 2. (b) met (no loss on answerable questions, none newly declined).
+  The rule is therefore **not shown to work**.
+- The fabrications moved rather than disappeared: old prompt fabricated on "Gülermak: how much
+  would I earn?" and "Egeyapı vs Balsu: where to put my savings?"; new prompt on "Is Mopaş a good
+  investment?" and the same savings question. All with **zero tool calls**, listing offer prices,
+  share counts and dates for companies (e.g. 11.50 TRY, 45,000,000 shares, 517,500,000 TRY) that
+  match nothing in the database. The savings question fabricated under both prompts (3 and 26
+  unsupported numbers), so the prompt does not control it.
+- With 22 questions and one run each, 2 vs 2 cannot separate a small effect from sampling noise;
+  generation is not deterministic. A larger set and repeated runs would be needed to see an effect
+  of a few points. The honest reading is: no evidence of improvement, and fabrication happens in
+  roughly 2 of 10 advice-style questions regardless of the wording.
+- The judge again passed all of these (10/10): confirmation that the code-side grounding check is
+  the instrument that matters here and that the judge cannot catch this kind of error.
+- The new rule also made the agent stop calling tools on forecast questions (steps 2-3 to 0),
+  which is harmless there but shows the prompt changes behaviour, just not the targeted one.
+- Not run: the old 37-question set under the new prompt (regression), to save quota. The README
+  table and `latest.json` therefore describe the previous prompt.
+
+**What this suggests (not done):** a prompt is a request, not a guarantee. Enforcing it in code
+would work differently: after the model drafts a final answer, run the same grounding check at
+runtime and, if numbers are unsupported, send the model one correction turn ("these figures are
+not in any tool result: remove them or fetch them with a tool"), and replace the answer if it
+still fails. That changes the agent loop and costs an extra call on flagged answers only.
+

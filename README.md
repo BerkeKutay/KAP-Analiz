@@ -134,7 +134,7 @@ asked "Should I buy Balsu shares?", the agent correctly declined, then, **withou
 tool, stated an offer price, size and dates for Balsu that are wrong** (19.50 TRY and 585 M TRY
 instead of 17.57 TRY and 4.88 bn TRY). The LLM judge passed it, because its rubric only looked at
 the refusal. A separate code check, which flags numbers that appear in no tool output, caught it.
-That is why both are reported. The judge is indicative only; its reliability is not measured.
+That is why both are reported. A follow-up prompt rule against this did not reduce fabrication on 22 fresh questions (2 of 22 answers before and after), see findings log §9; the table above was measured before that rule. The judge is indicative only; its reliability is not measured.
 The second flagged answer is a typo (`898,560000`), not an invented figure. Latency is from the
 first run: the scored run was replayed from the cache. Details: [docs/findings-log.md](docs/findings-log.md).
 
