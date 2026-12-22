@@ -1830,6 +1830,7 @@ version = "0.1.0"
 source = { editable = "." }
 dependencies = [
     { name = "chromadb" },
+    { name = "fastapi" },
     { name = "google-genai" },
     { name = "mcp" },
     { name = "mlflow" },
@@ -1838,10 +1839,12 @@ dependencies = [
     { name = "python-dotenv" },
     { name = "sentence-transformers" },
     { name = "streamlit" },
+    { name = "uvicorn" },
 ]
 
 [package.dev-dependencies]
 dev = [
+    { name = "httpx" },
     { name = "pytest" },
     { name = "ruff" },
 ]
@@ -1849,6 +1852,7 @@ dev = [
 [package.metadata]
 requires-dist = [
     { name = "chromadb", specifier = ">=1.5.9" },
+    { name = "fastapi", specifier = ">=0.168.4" },
     { name = "google-genai" },
     { name = "mcp", specifier = ">=2.4.0" },
     { name = "mlflow", specifier = ">=3.19.0" },
@@ -1857,10 +1861,12 @@ requires-dist = [
     { name = "python-dotenv" },
     { name = "sentence-transformers", specifier = ">=6.3.0" },
     { name = "streamlit", specifier = ">=1.69.0" },
+    { name = "uvicorn", specifier = ">=0.58.0" },
 ]
 
 [package.metadata.requires-dev]
 dev = [
+    { name = "httpx", specifier = ">=0.29.0" },
     { name = "pytest" },
     { name = "ruff" },
 ]

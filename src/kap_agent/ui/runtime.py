@@ -16,6 +16,10 @@ DISCLAIMER = (
 )
 
 
+class NotConfigured(RuntimeError):
+    """The service cannot answer questions because the Gemini key is missing."""
+
+
 def resolve(path: str) -> Path:
     p = Path(path)
     return p if p.is_absolute() else ROOT / p
@@ -40,7 +44,7 @@ def build_runtime() -> Runtime:
 
     settings = load_settings()
     if not settings.gemini_api_key:
-        raise RuntimeError("GEMINI_API_KEY is not set")
+        raise NotConfigured("GEMINI_API_KEY is not set")
     client = GeminiClient(settings)
     registry = build_registry(
         resolve(settings.db_path),
