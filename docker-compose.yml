@@ -1,0 +1,38 @@
+# docker compose up --build
+#   API: http://localhost:8000  (docs at /docs)      UI: http://localhost:8501
+# Needs: data/processed/kap.db and data/processed/chroma built locally (see README), and a
+# .env with GEMINI_API_KEY (without it the UI example questions still work).
+x-common: &common
+  build: .
+  env_file:
+    - path: .env
+      required: false
+  volumes:
+    - ./data/processed:/app/data/processed        # database, search index, quota counters
+    - model-cache:/home/app/.cache                # embedding and rerank models (~1 GB, once)
+  restart: unless-stopped
+
+services:
+  api:
+    <<: *common
+    ports:
+      - "8000:8000"
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request as u; u.urlopen('http://localhost:8000/health')"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+
+  ui:
+    <<: *common
+    command: ["streamlit", "run", "app/Home.py", "--server.address", "0.0.0.0", "--server.port", "8501"]
+    ports:
+      - "8501:8501"
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request as u; u.urlopen('http://localhost:8501/_stcore/health')"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+
+volumes:
+  model-cache:

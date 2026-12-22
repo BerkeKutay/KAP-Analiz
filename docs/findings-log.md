@@ -710,3 +710,39 @@ questions and that the model usually repairs a flagged draft by calling a tool. 
   seven are clean.
 - The README results table is from the run before the guard.
 
+## 11. Stage 6: API, CI, Docker
+
+### 11.1 API
+- `POST /ask` and `GET /health` (`api.py`), sharing `Runtime.ask` and `collect_sources` with the UI.
+  Input limits (1-1000 characters), a daily limit (429), one question at a time (a lock), a missing
+  key is 503, a model failure 502 with a generic message (the cause is logged, not returned).
+  `/health` reports whether a key is set, never its value; tests assert the response keys.
+- Full tool output is not returned in `steps`, only the summary, to keep responses small and avoid
+  shipping raw database rows or passages unasked.
+- Verified with a real server process and one real question (correct answer, source, usage).
+
+### 11.2 CI
+- Before writing the workflow I ran its steps in a clean copy of the tracked files (no `.env`, no
+  `data/processed`, frozen install): 344 passed, 4 skipped. The skipped tests are the ones that need
+  the local database, by design.
+- First GitHub run: green, 70 seconds. GitHub's public API was used to read the result because the
+  `gh` CLI is not installed here.
+- Known cost: on Linux the lock file includes about 39 NVIDIA/CUDA packages through PyTorch. The run
+  was still fast thanks to the cache, but it is wasteful; a CPU-only torch would need a separate
+  index and a change to the lock.
+
+### 11.3 Docker (not built here)
+- Docker is not installed on the development machine, so `docker compose up` was **not** run. The
+  acceptance criterion cannot be claimed. What was done instead: every command of the Dockerfile and
+  compose file (two-step `uv sync --frozen --no-dev`, `uvicorn`, `streamlit run`, both health-check
+  URLs) was run outside Docker in a copy that contains only the files the Dockerfile copies. Result:
+  both servers start without data or key, health checks return 200, `/ask` returns 503 with a clear
+  message.
+- Caught while writing it: `chown -R app:app /app` after installing the environment would copy
+  the whole virtual environment (PyTorch included, gigabytes) into a new layer and double the image.
+  It was removed; the app only writes to the mounted `data/processed` and to its home directory.
+- Design choices: data is mounted, not baked in (not in the repository, keeps the image generic);
+  models are cached in a volume; the UI and API are separate processes, so with both running two
+  copies of the models load on first use (about 1 GB each) - tight on 8 GB.
+- `ghcr.io/astral-sh/uv:latest` is not pinned to a version.
+

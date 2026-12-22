@@ -4,7 +4,7 @@ Türkçe halka arz izahnameleri ve KAP açıklamaları üzerinde SQL, anlamsal a
 
 [English README](README.md)
 
-> **Durum: devam ediyor (7 aşamanın 5. aşaması tamam).** Agent, dokuz Türk halka arzı üzerinde SQL ile cevaplanabilen soruları ve izahname metninin ne söylediğine dair soruları (riskler, iş tanımı, strateji) dosya ve sayfa kaynağıyla yanıtlıyor. Streamlit arayüzü mevcut; değerlendirme ve deploy [PROJECT_PLAN.md](PROJECT_PLAN.md) içinde planlandı.
+> **Durum: devam ediyor (7 aşamanın 6. aşaması tamam).** Agent, dokuz Türk halka arzı üzerinde SQL ile cevaplanabilen soruları ve izahname metninin ne söylediğine dair soruları (riskler, iş tanımı, strateji) dosya ve sayfa kaynağıyla yanıtlıyor. Streamlit arayüzü mevcut; değerlendirme ve deploy [PROJECT_PLAN.md](PROJECT_PLAN.md) içinde planlandı.
 >
 > Bu bir portföy projesidir, yatırım tavsiyesi değildir.
 
@@ -138,6 +138,35 @@ yüzden raporlanıyor. Buna karşı eklenen bir komut kuralı 22 yeni soruda uyd
 yazım hatası (`898,560000`), uydurma değil. Gecikme ilk koşudan alındı: puanlanan koşu önbellekten
 tekrar oynatıldı. Ayrıntı: [docs/findings-log.md](docs/findings-log.md).
 
+## HTTP API ve Docker
+
+```bash
+uv run uvicorn kap_agent.api:app --port 8000      # etkileşimli dokümantasyon: http://localhost:8000/docs
+curl -s localhost:8000/ask -H 'content-type: application/json' \
+     -d '{"question": "Halka arz büyüklüğü en yüksek şirket hangisi?"}'
+```
+
+`POST /ask` cevabı, kaynak kartlarını, ajanın araç adımlarını, token kullanımını ve dayanak
+sonucunu döndürür; `GET /health` veritabanı, indeks ve anahtarın varlığını bildirir (anahtarın
+kendisini asla). Streamlit uygulamasıyla aynı kodu kullanır, günlük soru sınırı vardır (dolunca 429),
+boş veya çok uzun soruyu reddeder (422) ve modeller 8 GB makinede ağır olduğu için aynı anda tek soru
+cevaplar. Anahtar yoksa 503, model hatasında iç ayrıntı vermeden 502 döner.
+
+```bash
+docker compose up --build        # API :8000, arayüz :8501
+```
+
+Tek imaj, iki servis (`docker-compose.yml`). Veritabanı ve indeks imaja gömülmez, `data/processed`
+klasöründen **bağlanır** (repoda yoklar); gömme ve yeniden sıralama modelleri (yaklaşık 1 GB) bir
+volume'de önbelleklenir. **Dürüst durum: Dockerfile ve compose dosyası yazıldı ve içindeki her komut
+Docker dışında, temiz bir kopyada çalıştırıldı (geliştirme bağımlılığı, veri ve anahtar olmadan iki
+sunucu da açılıyor, iki sağlık kontrolü de cevap veriyor), ama Docker ile derlenmedi: geliştirme
+makinesinde Docker kurulu değil.** x86 Linux sunucuda kilit dosyası PyTorch'u CUDA kütüphaneleriyle
+çektiği için imaj orada büyük olur.
+
+CI (`.github/workflows/ci.yml`) her push'ta ruff ve testleri API anahtarı ve veri olmadan çalıştırır;
+bir koşu yaklaşık 70 saniye sürer.
+
 ## Tasarım kararları
 
 - **Agent framework'ü yok.** Döngü sade Python; her adım görünür ve anlatılabilir.
@@ -147,7 +176,7 @@ tekrar oynatıldı. Ayrıntı: [docs/findings-log.md](docs/findings-log.md).
 - **Eksik, yanlıştan iyidir.** Eksik ya da toplamı tutmayan bir fon kullanımı listesi kaydedilmez.
 - **Modelin kopyaladığını doğrula.** Kanıt alıntıları kodda kaynak metinle karşılaştırılır.
 - **Ölç ve başarısızlıkları kaydet.** Getirme değişiklikleri etiketli sorularla değerlendirildi; [docs/findings-log.md](docs/findings-log.md) işe yaramayanları da kaydeder (yanlış ölçüt, sessiz ayrıştırıcı hatası, iletilmeyen bir bayrak).
-- **Testler ağa çıkmaz.** 338 test.
+- **Testler ağa çıkmaz.** 348 test.
 
 ## Sınırlamalar (dürüst liste)
 

@@ -4,7 +4,7 @@ A framework-free, bilingual (TR/EN) LLM agent that answers questions about Turki
 
 [Türkçe README](README.tr.md)
 
-> **Status: work in progress (Stage 5 of 7 done).** The agent answers SQL-answerable questions and questions about what the prospectus text says (risks, business, strategy) over nine Turkish IPOs, with file and page sources. A Streamlit UI is included; evaluation and deployment are planned in [PROJECT_PLAN.md](PROJECT_PLAN.md).
+> **Status: work in progress (Stage 6 of 7 done).** The agent answers SQL-answerable questions and questions about what the prospectus text says (risks, business, strategy) over nine Turkish IPOs, with file and page sources. A Streamlit UI is included; evaluation and deployment are planned in [PROJECT_PLAN.md](PROJECT_PLAN.md).
 >
 > This is a portfolio project, not investment advice.
 
@@ -138,6 +138,35 @@ That is why both are reported. A prompt rule against it did not reduce fabricati
 The second flagged answer is a typo (`898,560000`), not an invented figure. Latency is from the
 first run: the scored run was replayed from the cache. Details: [docs/findings-log.md](docs/findings-log.md).
 
+## HTTP API and Docker
+
+```bash
+uv run uvicorn kap_agent.api:app --port 8000      # interactive docs at http://localhost:8000/docs
+curl -s localhost:8000/ask -H 'content-type: application/json' \
+     -d '{"question": "Which company has the largest offering size?"}'
+```
+
+`POST /ask` returns the answer, source cards, the agent's tool steps, token usage and the grounding
+outcome; `GET /health` reports whether the database, the index and a key are present (never the key).
+It shares its code with the Streamlit app, has a daily question limit (429 when reached), rejects
+empty or over-long questions (422), and answers one question at a time because the models are heavy
+on an 8 GB machine. A missing key gives 503, a model failure 502 without internal detail.
+
+```bash
+docker compose up --build        # API on :8000, UI on :8501
+```
+
+One image, two services (`docker-compose.yml`). The database and index are **mounted** from
+`data/processed` (not baked in: they are not in the repository), and the embedding and rerank models
+(about 1 GB) are cached in a volume. **Honest status: the Dockerfile and compose file were written
+and every command in them was run outside Docker in a clean copy (no dev dependencies, no data, no
+key: both servers start and both health checks answer), but they have not been built with Docker,
+which is not installed on the development machine.** On an x86 Linux host the lock file pulls PyTorch
+with CUDA libraries, so the image is large there.
+
+CI (`.github/workflows/ci.yml`) runs ruff and the tests on every push, with no API key and no data;
+a run takes about 70 seconds.
+
 ## Design decisions
 
 - **No agent framework.** The loop is plain Python so every step is visible and explainable.
@@ -147,7 +176,7 @@ first run: the scored run was replayed from the cache. Details: [docs/findings-l
 - **Missing beats wrong.** A partial or non-adding-up use-of-proceeds list is not stored.
 - **Verify what a model copies.** Evidence quotes are checked against the source text in code.
 - **Measure, and log failures.** Retrieval changes were judged on labelled questions; [docs/findings-log.md](docs/findings-log.md) records what did not work (a wrong yardstick, a silent parser bug, a flag that was never passed).
-- **Tests never call the network.** 338 tests.
+- **Tests never call the network.** 348 tests.
 
 ## Limitations (honest list)
 
