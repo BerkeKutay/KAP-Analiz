@@ -38,8 +38,8 @@ that step is unavailable, whole `results` passages. How to read them: `source` i
 citation you may use (file and page exactly as returned). `reader` says how the text was \
 read: "ocr" = Tesseract, "vision" = a vision model. Words in OCR text are about 93% \
 exact, but NUMBERS and especially percentages can be wrong (about 1 in 10 numbers; the \
-% sign is often misread). Never state a number from an "ocr" passage as fact: say it comes from OCR text and is unverified, or confirm it \
-through get_company_info / run_sql. `score` only orders the passages (higher is \
+% sign is often misread). Never state a number from an "ocr" passage as fact: say it \
+comes from OCR text and is unverified, or confirm it through get_company_info / run_sql. `score` only orders the passages (higher is \
 better); a low score or off-topic text means the prospectus may not cover the question."""
 
 
