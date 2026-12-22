@@ -35,6 +35,7 @@ class Step:
     duration_ms: float
     is_error: bool
     result_summary: str
+    result: Any = None  # the full structured tool output (for UI source cards and traces)
 
 
 @dataclass
@@ -110,6 +111,7 @@ def run_agent(
                     duration_ms=round(duration_ms, 1),
                     is_error=outcome.is_error,
                     result_summary=_summary(outcome.content),
+                    result=outcome.content,
                 )
             )
             tool_results.append(

@@ -4,7 +4,7 @@ A framework-free, bilingual (TR/EN) LLM agent that answers questions about Turki
 
 [Türkçe README](README.tr.md)
 
-> **Status: work in progress (Stage 2 of 7 done).** The agent answers SQL-answerable questions and questions about what the prospectus text says (risks, business, strategy) over nine Turkish IPOs, with file and page sources. A UI, evaluation and deployment are planned in [PROJECT_PLAN.md](PROJECT_PLAN.md).
+> **Status: work in progress (Stage 3 of 7 done).** The agent answers SQL-answerable questions and questions about what the prospectus text says (risks, business, strategy) over nine Turkish IPOs, with file and page sources. A Streamlit UI is included; evaluation and deployment are planned in [PROJECT_PLAN.md](PROJECT_PLAN.md).
 >
 > This is a portfolio project, not investment advice.
 
@@ -67,7 +67,14 @@ Requires [uv](https://docs.astral.sh/uv/) and a free [Google AI Studio](https://
 uv sync
 cp .env.example .env        # then put your key in .env (never in .env.example)
 uv run pytest
+uv run streamlit run app/Home.py     # chat, dashboard, about
 ```
+
+The chat page shows source cards for every answer and an expandable trace of the
+agent's tool calls (including the SQL it ran). The example questions in the sidebar
+are pre-computed (`scripts/build_examples.py`, stored in `data/examples/`), so they
+work without an API key. Live questions are limited per session and per day to
+protect the free quota. Screenshot and GIF instructions: [docs/screenshots.md](docs/screenshots.md).
 
 ## Design decisions
 
@@ -78,7 +85,7 @@ uv run pytest
 - **Missing beats wrong.** A partial or non-adding-up use-of-proceeds list is not stored.
 - **Verify what a model copies.** Evidence quotes are checked against the source text in code.
 - **Measure, and log failures.** Retrieval changes were judged on labelled questions; [docs/findings-log.md](docs/findings-log.md) records what did not work (a wrong yardstick, a silent parser bug, a flag that was never passed).
-- **Tests never call the network.** 268 tests.
+- **Tests never call the network.** 285 tests.
 
 ## Limitations (honest list)
 

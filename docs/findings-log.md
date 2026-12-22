@@ -476,3 +476,30 @@ If the model call fails the tool falls back to raw passages.
 - Open: answer-level evaluation (Stage 5), and whether quotes should be
   shown to the user as expandable sources in the UI (Stage 3).
 
+## 6. Stage 3: the UI
+
+### 6.1 The model answered an English question in Turkish
+The first pre-computed answer for "What currency risks does Gülermak describe?"
+came back in Turkish although the system prompt already said to reply in the
+language of the question. The retrieved prospectus text was Turkish and
+outweighed the instruction. Fix: the rule now says explicitly "even when the
+retrieved sources are Turkish". The answer was regenerated and came back in
+English. Found by reading the generated answers, not by a test.
+
+### 6.2 Smoke tests passed while the live path was broken
+The first live question failed with a `TypeError`: the app built `Embedder()`
+and `Reranker()`, which are typing Protocols, not classes. The AppTest smoke
+tests passed because they only render pages and use cached example answers.
+Lessons: (a) a render test is not an end-to-end test, so one real question was
+run through the app after the fix; (b) the UI hid the cause behind a polite
+message, so the exception is now also logged with its traceback.
+
+### 6.3 Design notes
+- The agent's `Step` now keeps the full structured tool output (`result`), so
+  source cards are built from what a tool actually returned (document, page,
+  verbatim quotes). Nothing on a card is inferred.
+- Example answers are computed once and stored, so the public demo needs no API
+  key for them; live questions are limited per session and per day.
+- Dashboard cells that are not in the database stay empty; unverified fund-use
+  rows are hatched in the chart.
+

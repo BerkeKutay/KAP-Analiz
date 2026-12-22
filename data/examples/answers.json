@@ -1,0 +1,588 @@
+{
+ "tr-companies": {
+  "answer": "Veritabanımızda halka arz bilgileri bulunan 9 şirket ve sektörleri şunlardır:\n\n1. **AKFIS** – Akfen İnşaat Turizm ve Ticaret A.Ş. (Sektör: İnşaat)\n2. **BALSU** – Balsu Gıda Sanayi ve Ticaret A.Ş. (Sektör: Gıda)\n3. **CITAS** – Çitlekçi Mağazacılık Gıda A.Ş. (Sektör: Perakende)\n4. **DSTKF** – Destek Finans Faktoring A.Ş. (Sektör: Finans)\n5. **EGEGY** – Egeyapı Avrupa Gayrimenkul Yatırım Ortaklığı A.Ş. (Sektör: GYO / Gayrimenkul)\n6. **GLRMK** – Gülermak Ağır Sanayi İnşaat ve Taahhüt A.Ş. (Sektör: Ağır sanayi / inşaat)\n7. **KLYPV** – Kalyon Güneş Teknolojileri Üretim A.Ş. (Sektör: Enerji)\n8. **MOPAS** – Mopaş Marketcilik Gıda Sanayi ve Ticaret A.Ş. (Sektör: Perakende)\n9. **VSNMD** – Vişne Madencilik Üretim Sanayi ve Ticaret A.Ş. (Sektör: Madencilik)",
+  "steps": [
+   {
+    "index": 1,
+    "tool": "run_sql",
+    "args": {
+     "query": "SELECT ticker, name, sector FROM companies ORDER BY ticker"
+    },
+    "duration_ms": 0.9,
+    "is_error": false,
+    "result_summary": "{\"columns\": [\"ticker\", \"name\", \"sector\"], \"rows\": [[\"AKFIS\", \"Akfen İnşaat Turizm ve Ticaret A.Ş.\", \"construction\"], [\"BALSU\", \"Balsu Gıda S...",
+    "result": {
+     "columns": [
+      "ticker",
+      "name",
+      "sector"
+     ],
+     "rows": [
+      [
+       "AKFIS",
+       "Akfen İnşaat Turizm ve Ticaret A.Ş.",
+       "construction"
+      ],
+      [
+       "BALSU",
+       "Balsu Gıda Sanayi ve Ticaret A.Ş.",
+       "food"
+      ],
+      [
+       "CITAS",
+       "Çitlekçi Mağazacılık Gıda A.Ş.",
+       "retail"
+      ],
+      [
+       "DSTKF",
+       "Destek Finans Faktoring A.Ş.",
+       "finance"
+      ],
+      [
+       "EGEGY",
+       "Egeyapı Avrupa Gayrimenkul Yatırım Ortaklığı A.Ş.",
+       "real estate (REIT)"
+      ],
+      [
+       "GLRMK",
+       "Gülermak Ağır Sanayi İnşaat ve Taahhüt A.Ş.",
+       "heavy industry / construction"
+      ],
+      [
+       "KLYPV",
+       "Kalyon Güneş Teknolojileri Üretim A.Ş.",
+       "energy"
+      ],
+      [
+       "MOPAS",
+       "Mopaş Marketcilik Gıda Sanayi ve Ticaret A.Ş.",
+       "retail"
+      ],
+      [
+       "VSNMD",
+       "Vişne Madencilik Üretim Sanayi ve Ticaret A.Ş.",
+       "mining"
+      ]
+     ],
+     "truncated": false
+    }
+   }
+  ],
+  "llm_calls": 2,
+  "input_tokens": 5332,
+  "output_tokens": 343,
+  "finished": true
+ },
+ "tr-balsu-fund": {
+  "answer": "Balsu Gıda Sanayi ve Ticaret A.Ş. (BALSU) halka arz gelirinin kullanım yerlerini izahnamede (sayfa 42, `prospectuses/BALSU_prospectus.pdf`) aşağıdaki oranlarda planlamıştır:\n\n* **%40:** Halen devam etmekte olan yurt içi ve yurt dışı yatırımlarına ek kaynak ve yurt içi yeni yatırımlara kaynak sağlamak.\n* **%30:** Yapılacak yatırımların etkisiyle ortaya çıkacak işletme sermayesi ihtiyacını karşılamak için işletme sermayesinin güçlendirilmesini sağlamak.\n* **%30:** Banka kredilerinin ödenmesi yoluyla finansman giderlerinin azaltılmasını ve karlılığın artırılmasını sağlamak.\n\n*(Not: Bu kullanım oranları bağımsız olarak doğrulanmıştır / verified = 1).*",
+  "steps": [
+   {
+    "index": 1,
+    "tool": "get_company_info",
+    "args": {
+     "company": "BALSU"
+    },
+    "duration_ms": 2.0,
+    "is_error": false,
+    "result_summary": "{\"ticker\": \"BALSU\", \"name\": \"Balsu Gıda Sanayi ve Ticaret A.Ş.\", \"sector\": \"food\", \"ipo\": {\"offer_price\": 17.57, \"total_shares_offered\": 278...",
+    "result": {
+     "ticker": "BALSU",
+     "name": "Balsu Gıda Sanayi ve Ticaret A.Ş.",
+     "sector": "food",
+     "ipo": {
+      "offer_price": 17.57,
+      "total_shares_offered": 278000000.0,
+      "offering_size_try": 4884460000.0,
+      "free_float_ratio": 25.0,
+      "offering_start": "2025-02-12",
+      "offering_end": "2025-02-14",
+      "intermediary": null
+     },
+     "fund_usage": [
+      {
+       "category": "Halen devam etmekte olan yurt içi ve yurt dışı yatırımlarına ek kaynak ve yurt içi yeni yatırımlara kaynak sağlamak",
+       "category_en": "Domestic and international investments and new domestic investments",
+       "pct_min": 40.0,
+       "pct_max": 40.0,
+       "verified": 1,
+       "source_file": "prospectuses/BALSU_prospectus.pdf",
+       "source_page": 42
+      },
+      {
+       "category": "Yapılacak yatırımların etkisiyle ortaya çıkacak işletme sermayesi ihtiyacını karşılamak için işletme sermayesinin güçlendirilmesini sağlamak",
+       "category_en": "Strengthening working capital",
+       "pct_min": 30.0,
+       "pct_max": 30.0,
+       "verified": 1,
+       "source_file": "prospectuses/BALSU_prospectus.pdf",
+       "source_page": 42
+      },
+      {
+       "category": "Banka kredilerinin ödenmesi yoluyla finansman giderlerinin azaltılmasını ve karlılığın artırılmasını sağlamak",
+       "category_en": "Repayment of bank loans",
+       "pct_min": 30.0,
+       "pct_max": 30.0,
+       "verified": 1,
+       "source_file": "prospectuses/BALSU_prospectus.pdf",
+       "source_page": 42
+      }
+     ],
+     "documents": [
+      {
+       "source_type": "prospectus",
+       "file_path": "prospectuses/BALSU_prospectus.pdf",
+       "page_count": 360
+      },
+      {
+       "source_type": "broker_summary",
+       "file_path": "disclosures/BALSU_broker_summary.pdf",
+       "page_count": 3
+      }
+     ],
+     "ipo_source": "disclosures/BALSU_broker_summary.pdf",
+     "ipo_missing_fields": [
+      "intermediary"
+     ]
+    }
+   }
+  ],
+  "llm_calls": 2,
+  "input_tokens": 5553,
+  "output_tokens": 210,
+  "finished": true
+ },
+ "tr-mopas-stores": {
+  "answer": "Mopaş'ın izahnamesinde yer alan bilgilere göre:\n\n* **Mağaza Sayısı:** Şirketin 127 adet satış mağazası bulunmaktadır *(MOPAS_prospectus.pdf, s. 93, 113 - OCR okuması, doğrulanmadı)*.\n* **Faaliyet Gösterdiği Yerler:** Şirketin tüm fiziki satış mağazaları **İstanbul** ve **Kocaeli** illerinin ilçelerinde hizmet vermektedir *(MOPAS_prospectus.pdf, s. 93, 113 - OCR okuması, doğrulanmadı)*. Mağazalar büyüklükleri ve ürün çeşitliliklerine göre 250 m² ile 2.000 m² arasında değişen 4 farklı konseptte faaliyet göstermektedir *(MOPAS_prospectus.pdf, s. 93 - OCR okuması, doğrulanmadı)*. \n\n*(Not: Sayısal ifadeler OCR okumasından elde edildiği için tek bir makine okumasına dayanmaktadır.)*",
+  "steps": [
+   {
+    "index": 1,
+    "tool": "search_documents",
+    "args": {
+     "company": "MOPAS",
+     "query": "mağaza sayısı nerede faaliyet gösteriyor şube sayısı",
+     "top_k": 5
+    },
+    "duration_ms": 26783.4,
+    "is_error": false,
+    "result_summary": "{\"evidence\": [{\"source\": \"MOPAS_prospectus.pdf, p.113\", \"section\": \"7. FAALİYETLER HAKKINDA GENEL BİLGİLER\", \"reader\": \"ocr\", \"quotes\": [\"Şi...",
+    "result": {
+     "evidence": [
+      {
+       "source": "MOPAS_prospectus.pdf, p.113",
+       "section": "7. FAALİYETLER HAKKINDA GENEL BİLGİLER",
+       "reader": "ocr",
+       "quotes": [
+        "Şirket, bu doğrultuda işbu İzahname tarihi itibarıyla İstanbul ve Kocaeli illerinde bulunan 127\nadet perakende mağazaları ile Marmara bölgesi içerisinde yerel perakende zinciri olarak\ntanımlanabilir."
+       ]
+      },
+      {
+       "source": "MOPAS_prospectus.pdf, p.93",
+       "section": "7. FAALİYETLER HAKKINDA GENEL BİLGİLER",
+       "reader": "ocr",
+       "quotes": [
+        "Şirket'in işbu İzahname tarihi itibarıyla, farklı boyutlarda market konseptine sahip 250 m?’den\n2.000 m”ye kadar fiziki alan büyüklüğü ve ürün çeşitliliğine bağlı olarak 4 farklı mağaza\nkonseptiyle 127 adet satış mağazası bulunmaktadır.",
+        "Şirket'in tüm fiziki satış mağazaları İstanbul ve\nKocaeli'nin ilçelerinde hizmet vermektedir."
+       ]
+      }
+     ],
+     "note": "2 of 8 retrieved passages contain sentences that help; quotes are verbatim from the text. "
+    }
+   }
+  ],
+  "llm_calls": 2,
+  "input_tokens": 5363,
+  "output_tokens": 277,
+  "finished": true
+ },
+ "tr-compare": {
+  "answer": "Balsu Gıda ve Mopaş Marketcilik'in halka arz büyüklükleri ve ilgili bilgileri (kaynak: broker özetleri):\n\n* **Balsu Gıda Sanayi ve Ticaret A.Ş. (BALSU):**\n  * **Halka Arz Büyüklüğü:** 4.884.460.000 TRY\n  * **Hisse Başına Fiyat:** 17,57 TRY\n  * **Sunulan Pay Miktarı:** 278.000.000 adet\n  * **Halka Açıklık Oranı:** %25\n  * *Kaynak:* `disclosures/BALSU_broker_summary.pdf`\n\n* **Mopaş Marketcilik Gıda Sanayi ve Ticaret A.Ş. (MOPAS):**\n  * **Halka Arz Büyüklüğü:** 2.006.550.000 TRY\n  * **Hisse Başına Fiyat:** 35,00 TRY\n  * **Sunulan Pay Miktarı:** 57.330.000 adet\n  * **Halka Açıklık Oranı:** %21\n  * *Kaynak:* `disclosures/MOPAS_broker_summary.pdf`\n\n**Karşılaştırma:**\nBalsu'nun halka arz büyüklüğü (4.884.460.000 TRY), Mopaş'ın halka arz büyüklüğünden (2.006.550.000 TRY) yaklaşık 2,88 milyar TRY daha fazladır. Balsu'nun halka arz büyüklüğü, Mopaş'ın yaklaşık 2,43 katıdır.",
+  "steps": [
+   {
+    "index": 1,
+    "tool": "run_sql",
+    "args": {
+     "query": "SELECT c.ticker, c.name, i.offering_size_try, i.offer_price, i.total_shares_offered, i.free_float_ratio, i.terms_source FROM companies c JOIN ipos i ON c.id = i.company_id WHERE c.ticker IN ('BALSU', 'MOPAS')"
+    },
+    "duration_ms": 7.6,
+    "is_error": false,
+    "result_summary": "{\"columns\": [\"ticker\", \"name\", \"offering_size_try\", \"offer_price\", \"total_shares_offered\", \"free_float_ratio\", \"terms_source\"], \"rows\": [[\"B...",
+    "result": {
+     "columns": [
+      "ticker",
+      "name",
+      "offering_size_try",
+      "offer_price",
+      "total_shares_offered",
+      "free_float_ratio",
+      "terms_source"
+     ],
+     "rows": [
+      [
+       "BALSU",
+       "Balsu Gıda Sanayi ve Ticaret A.Ş.",
+       4884460000.0,
+       17.57,
+       278000000.0,
+       25.0,
+       "disclosures/BALSU_broker_summary.pdf"
+      ],
+      [
+       "MOPAS",
+       "Mopaş Marketcilik Gıda Sanayi ve Ticaret A.Ş.",
+       2006550000.0,
+       35.0,
+       57330000.0,
+       21.0,
+       "disclosures/MOPAS_broker_summary.pdf"
+      ]
+     ],
+     "truncated": false
+    }
+   },
+   {
+    "index": 2,
+    "tool": "calculate",
+    "args": {
+     "expression": "4884460000 - 2006550000"
+    },
+    "duration_ms": 1.8,
+    "is_error": false,
+    "result_summary": "{\"expression\": \"4884460000 - 2006550000\", \"result\": 2877910000}",
+    "result": {
+     "expression": "4884460000 - 2006550000",
+     "result": 2877910000
+    }
+   },
+   {
+    "index": 3,
+    "tool": "calculate",
+    "args": {
+     "expression": "4884460000 / 2006550000"
+    },
+    "duration_ms": 0.2,
+    "is_error": false,
+    "result_summary": "{\"expression\": \"4884460000 / 2006550000\", \"result\": 2.4342578057}",
+    "result": {
+     "expression": "4884460000 / 2006550000",
+     "result": 2.4342578057
+    }
+   }
+  ],
+  "llm_calls": 4,
+  "input_tokens": 11177,
+  "output_tokens": 556,
+  "finished": true
+ },
+ "en-companies": {
+  "answer": "The database contains the following 9 IPOs, along with their offering dates where available:\n\n1. **Akfen İnşaat Turizm ve Ticaret A.Ş.** (`AKFIS`) – Offering dates: Not known (NULL)\n2. **Çitlekçi Mağazacılık Gıda A.Ş.** (`CITAS`) – Offering dates: Not known (NULL)\n3. **Gülermak Ağır Sanayi İnşaat ve Taahhüt A.Ş.** (`GLRMK`) – Offering dates: Not known (NULL)\n4. **Egeyapı Avrupa Gayrimenkul Yatırım Ortaklığı A.Ş.** (`EGEGY`) – Offering dates: 2025-01-06 to 2025-01-08 (Source: `disclosures/EGEGY_broker_summary.pdf`)\n5. **Mopaş Marketcilik Gıda Sanayi ve Ticaret A.Ş.** (`MOPAS`) – Offering dates: 2025-01-21 to 2025-01-23 (Source: `disclosures/MOPAS_broker_summary.pdf`)\n6. **Destek Finans Faktoring A.Ş.** (`DSTKF`) – Offering dates: 2025-01-29 to 2025-01-31 (Source: `disclosures/DSTKF_broker_summary.pdf`)\n7. **Vişne Madencilik Üretim Sanayi ve Ticaret A.Ş.** (`VSNMD`) – Offering dates: 2025-02-03 to 2025-02-05 (Source: `disclosures/VSNMD_broker_summary.pdf`)\n8. **Kalyon Güneş Teknolojileri Üretim A.Ş.** (`KLYPV`) – Offering dates: 2025-02-05 to 2025-02-07 (Source: `disclosures/KLYPV_broker_summary.pdf`)\n9. **Balsu Gıda Sanayi ve Ticaret A.Ş.** (`BALSU`) – Offering dates: 2025-02-12 to 2025-02-14 (Source: `disclosures/BALSU_broker_summary.pdf`)",
+  "steps": [
+   {
+    "index": 1,
+    "tool": "run_sql",
+    "args": {
+     "query": "SELECT c.ticker, c.name, i.offering_start, i.offering_end, i.terms_source FROM companies c JOIN ipos i ON c.id = i.company_id ORDER BY i.offering_start"
+    },
+    "duration_ms": 10.3,
+    "is_error": false,
+    "result_summary": "{\"columns\": [\"ticker\", \"name\", \"offering_start\", \"offering_end\", \"terms_source\"], \"rows\": [[\"AKFIS\", \"Akfen İnşaat Turizm ve Ticaret A.Ş.\", ...",
+    "result": {
+     "columns": [
+      "ticker",
+      "name",
+      "offering_start",
+      "offering_end",
+      "terms_source"
+     ],
+     "rows": [
+      [
+       "AKFIS",
+       "Akfen İnşaat Turizm ve Ticaret A.Ş.",
+       null,
+       null,
+       null
+      ],
+      [
+       "CITAS",
+       "Çitlekçi Mağazacılık Gıda A.Ş.",
+       null,
+       null,
+       null
+      ],
+      [
+       "GLRMK",
+       "Gülermak Ağır Sanayi İnşaat ve Taahhüt A.Ş.",
+       null,
+       null,
+       null
+      ],
+      [
+       "EGEGY",
+       "Egeyapı Avrupa Gayrimenkul Yatırım Ortaklığı A.Ş.",
+       "2025-01-06",
+       "2025-01-08",
+       "disclosures/EGEGY_broker_summary.pdf"
+      ],
+      [
+       "MOPAS",
+       "Mopaş Marketcilik Gıda Sanayi ve Ticaret A.Ş.",
+       "2025-01-21",
+       "2025-01-23",
+       "disclosures/MOPAS_broker_summary.pdf"
+      ],
+      [
+       "DSTKF",
+       "Destek Finans Faktoring A.Ş.",
+       "2025-01-29",
+       "2025-01-31",
+       "disclosures/DSTKF_broker_summary.pdf"
+      ],
+      [
+       "VSNMD",
+       "Vişne Madencilik Üretim Sanayi ve Ticaret A.Ş.",
+       "2025-02-03",
+       "2025-02-05",
+       "disclosures/VSNMD_broker_summary.pdf"
+      ],
+      [
+       "KLYPV",
+       "Kalyon Güneş Teknolojileri Üretim A.Ş.",
+       "2025-02-05",
+       "2025-02-07",
+       "disclosures/KLYPV_broker_summary.pdf"
+      ],
+      [
+       "BALSU",
+       "Balsu Gıda Sanayi ve Ticaret A.Ş.",
+       "2025-02-12",
+       "2025-02-14",
+       "disclosures/BALSU_broker_summary.pdf"
+      ]
+     ],
+     "truncated": false
+    }
+   }
+  ],
+  "llm_calls": 2,
+  "input_tokens": 5590,
+  "output_tokens": 591,
+  "finished": true
+ },
+ "en-gulermak-risk": {
+  "answer": "According to Gülermak's prospectus, the Group is exposed to currency risks (döviz kuru riskleri) and describes the following factors:\n\n* **Translation and Conversion Risk:** The Group is exposed to translation risk arising from the conversion of foreign currency-denominated assets and liabilities into Turkish Lira, as well as translation risks from subsidiaries or joint ventures that keep their accounts in currencies other than the Turkish Lira (*GLRMK_prospectus.pdf, pp. 46, 160*).\n* **Impact of International Operations:** Because the Group operates internationally, fluctuations in the currencies of the countries where it operates against foreign currencies affect its operating results (*GLRMK_prospectus.pdf, p. 46*).\n* **Project Budgets and Cash Flows:** Exchange rate fluctuations can cause increases in the costs of imported materials, leading to project budget pressures and cash flow difficulties (*GLRMK_prospectus.pdf, p. 127*).\n* **Profitability and Financing Expenses:** Increases in foreign exchange rates can lead to higher foreign currency debt or increased financing costs due to rising expenses, which can negatively impact the Group's profitability and reduce cash flows (*GLRMK_prospectus.pdf, p. 28*).\n* **Supply Chain and International Trade:** Global supply chain dependencies, international shipping cost increases, and exchange rate fluctuations together pose risks to operations (*GLRMK_prospectus.pdf, p. 57, 128*).\n* **Risk Management and Mitigation:** Although the Group implements policies to manage currency risks—such as including protection index clauses in contracts and drafting dual-currency agreements—unforeseen fluctuations can still occur, potentially reducing the value of the Group's foreign assets and revenues when converted to Turkish Lira or reported (*GLRMK_prospectus.pdf, p. 47*). \n\n*(Note: The prospectus text passages retrieved above are from OCR processing).*",
+  "steps": [
+   {
+    "index": 1,
+    "tool": "search_documents",
+    "args": {
+     "query": "döviz kuru riskleri kur riski yabancı para",
+     "top_k": 5,
+     "company": "GLRMK"
+    },
+    "duration_ms": 21151.6,
+    "is_error": false,
+    "result_summary": "{\"evidence\": [{\"source\": \"GLRMK_prospectus.pdf, p.160\", \"section\": \"9. MADDİ VE MADDİ OLMAYAN DURAN VARLIKLAR HAKKINDA\", \"reader\": \"ocr\", \"q...",
+    "result": {
+     "evidence": [
+      {
+       "source": "GLRMK_prospectus.pdf, p.160",
+       "section": "9. MADDİ VE MADDİ OLMAYAN DURAN VARLIKLAR HAKKINDA",
+       "reader": "ocr",
+       "quotes": [
+        "Grup, yabancı para cinsinden varlık ve yükümlülüklerin TL’ ye çevriminden kaynaklanan kur",
+        "riskine maruz kalmaktadır."
+       ]
+      },
+      {
+       "source": "GLRMK_prospectus.pdf, p.47",
+       "section": "5. RİSK FAKTÖRLERİ",
+       "reader": "ocr",
+       "quotes": [
+        "Grup, döviz kuru risklerini yönetmek için, sözleşmelere koruma endeksi hükmü koymak ve çift para birimli"
+       ]
+      },
+      {
+       "source": "GLRMK_prospectus.pdf, p.46",
+       "section": "5. RİSK FAKTÖRLERİ",
+       "reader": "ocr",
+       "quotes": [
+        "Hesaplarını Türk Lirası dışındaki para birimlerinde tutan bazı bağlı ortaklıklar veya iş birlikleri",
+        "bulunan Grup ayrıca döviz kuru çevrim riskine maruz kalmaktadır."
+       ]
+      },
+      {
+       "source": "GLRMK_prospectus.pdf, p.46",
+       "section": "5. RİSK FAKTÖRLERİ",
+       "reader": "ocr",
+       "quotes": [
+        "bulunan Grup ayrıca döviz kuru çevrim riskine maruz kalmaktadır."
+       ]
+      }
+     ],
+     "note": "4 of 8 retrieved passages contain sentences that help; quotes are verbatim from the text. "
+    }
+   },
+   {
+    "index": 2,
+    "tool": "search_documents",
+    "args": {
+     "top_k": 5,
+     "company": "GLRMK",
+     "query": "döviz kuru risk faktörleri kur dalgalanmaları"
+    },
+    "duration_ms": 11558.1,
+    "is_error": false,
+    "result_summary": "{\"evidence\": [{\"source\": \"GLRMK_prospectus.pdf, p.127\", \"section\": \"7. FAALİYETLER HAKKINDA GENEL BİLGİLER\", \"reader\": \"ocr\", \"quotes\": [\"Ku...",
+    "result": {
+     "evidence": [
+      {
+       "source": "GLRMK_prospectus.pdf, p.127",
+       "section": "7. FAALİYETLER HAKKINDA GENEL BİLGİLER",
+       "reader": "ocr",
+       "quotes": [
+        "Kur dalgalanmaları, ithal edilen malzemelerin maliyetlerinde artışa yol açarak projelerin bütçelerini ve Grup'un nakit akışı sıkıntılarına sebep olmaktadır."
+       ]
+      },
+      {
+       "source": "GLRMK_prospectus.pdf, p.47",
+       "section": "5. RİSK FAKTÖRLERİ",
+       "reader": "ocr",
+       "quotes": [
+        "Grup, döviz kuru risklerini yönetmek için, sözleşmelere koruma endeksi hükmü koymak ve çift para birimli sözleşmeler hazırlamak gibi belirli politikalar benimsemiş olmasına karşın döviz kurlarında öngörülemeyen dalgalanmalar meydana gelebilir ve Grup'un yabancı varlıklarının ve gelirlerinin değeri düşürebilir ve Türk Lirasına çevrildiğinde ve raporlandığında Grup'un"
+       ]
+      },
+      {
+       "source": "GLRMK_prospectus.pdf, p.46",
+       "section": "5. RİSK FAKTÖRLERİ",
+       "reader": "ocr",
+       "quotes": [
+        "Bu nedenle faaliyet gösterilen ülkelerin para birimlerinde döviz karşısında meydana gelen dalgalanmalar Grup'un faaliyet sonuçlarını etkilemektedir."
+       ]
+      },
+      {
+       "source": "GLRMK_prospectus.pdf, p.57",
+       "section": "5. RİSK FAKTÖRLERİ",
+       "reader": "ocr",
+       "quotes": [
+        "Uluslararası ticaretin doğası gereği, şirket, döviz kuru dalgalanmaları, siyasi istikrarsızlık, farklı ülkelerin ticaret politikalarındaki değişiklikler ve küresel ekonomik koşullardaki dalgalanmalar gibi faktörlerin getirdiği risklere maruz kalır."
+       ]
+      },
+      {
+       "source": "GLRMK_prospectus.pdf, p.128",
+       "section": "7. FAALİYETLER HAKKINDA GENEL BİLGİLER",
+       "reader": "ocr",
+       "quotes": [
+        "Bu bağımlılık, global tedarik zinciri kesintileri, döviz kuru dalgalanmaları ve uluslararası nakliye maliyetlerindeki artış gibi faktörlerden dolayı önemli riskler barındırmaktadır."
+       ]
+      },
+      {
+       "source": "GLRMK_prospectus.pdf, p.28",
+       "section": "33. İHRAÇÇI VEYA HALKA ARZ EDEN PAY SAHİPLERİ TARAFINDAN VERİLEN",
+       "reader": "ocr",
+       "quotes": [
+        "Döviz kurlarındaki artış sebebiyle Grup'un finansal tablo dönemleri itibarıyla döviz cinsinden borçları veya artan maliyetler dolayısıyla finansman giderlerinin artması, nakit akımların azalması sebebiyle Grup'un kârlılığı olumsuz etkilenebilir."
+       ]
+      }
+     ],
+     "note": "6 of 8 retrieved passages contain sentences that help; quotes are verbatim from the text. "
+    }
+   }
+  ],
+  "llm_calls": 3,
+  "input_tokens": 9114,
+  "output_tokens": 498,
+  "finished": true
+ },
+ "en-citas-fund": {
+  "answer": "According to the Çitlekçi (Çitlekçi Mağazacılık Gıda A.Ş.) prospectus (`prospectuses/CITAS_part2.pdf`, page 114), the IPO proceeds will be used as follows:\n\n* **30% – 40%**: Strengthening working capital (*İşletme Sermayesinin Güçlendirilmesi*)\n* **30% – 40%**: Domestic new branch investments and evaluation of other alternative investment opportunities (*Yurt İçi Yeni Şube Yatırımları ile Diğer Alternatif Yatırım Fırsatlarının Değerlendirilmesi*)\n* **10% – 20%**: Domestic new warehouse investments (*Yurt İçi Yeni Depo Yatırımları*)\n* **10% – 20%**: Solar power plant (GES) investments (*GES Yatırımı*)\n\n*(Note: These figures are verified by independent checks).*",
+  "steps": [
+   {
+    "index": 1,
+    "tool": "get_company_info",
+    "args": {
+     "company": "CITAS"
+    },
+    "duration_ms": 10.8,
+    "is_error": false,
+    "result_summary": "{\"ticker\": \"CITAS\", \"name\": \"Çitlekçi Mağazacılık Gıda A.Ş.\", \"sector\": \"retail\", \"ipo\": {\"offer_price\": null, \"total_shares_offered\": null,...",
+    "result": {
+     "ticker": "CITAS",
+     "name": "Çitlekçi Mağazacılık Gıda A.Ş.",
+     "sector": "retail",
+     "ipo": {
+      "offer_price": null,
+      "total_shares_offered": null,
+      "offering_size_try": null,
+      "free_float_ratio": null,
+      "offering_start": null,
+      "offering_end": null,
+      "intermediary": null
+     },
+     "fund_usage": [
+      {
+       "category": "İşletme Sermayesinin Güçlendirilmesi",
+       "category_en": "Strengthening Working Capital",
+       "pct_min": 30.0,
+       "pct_max": 40.0,
+       "verified": 1,
+       "source_file": "prospectuses/CITAS_part2.pdf",
+       "source_page": 114
+      },
+      {
+       "category": "Yurt İçi Yeni Şube Yatırımları ile Diğer Alternatif Yatırım Fırsatlarının Değerlendirilmesi",
+       "category_en": "Domestic New Branch Investments and Evaluation of Other Alternative Investment Opportunities",
+       "pct_min": 30.0,
+       "pct_max": 40.0,
+       "verified": 1,
+       "source_file": "prospectuses/CITAS_part2.pdf",
+       "source_page": 114
+      },
+      {
+       "category": "Yurt İçi Yeni Depo Yatırımları",
+       "category_en": "Domestic New Warehouse Investments",
+       "pct_min": 10.0,
+       "pct_max": 20.0,
+       "verified": 1,
+       "source_file": "prospectuses/CITAS_part2.pdf",
+       "source_page": 114
+      },
+      {
+       "category": "GES Yatırımı",
+       "category_en": "GES (Solar Power Plant) Investment",
+       "pct_min": 10.0,
+       "pct_max": 20.0,
+       "verified": 1,
+       "source_file": "prospectuses/CITAS_part2.pdf",
+       "source_page": 114
+      }
+     ],
+     "documents": [
+      {
+       "source_type": "prospectus",
+       "file_path": "prospectuses/CITAS_part1.pdf",
+       "page_count": 120
+      },
+      {
+       "source_type": "prospectus",
+       "file_path": "prospectuses/CITAS_part2.pdf",
+       "page_count": 128
+      }
+     ],
+     "ipo_source": null,
+     "ipo_missing_fields": [
+      "offer_price",
+      "total_shares_offered",
+      "offering_size_try",
+      "free_float_ratio",
+      "offering_start",
+      "offering_end",
+      "intermediary"
+     ]
+    }
+   }
+  ],
+  "llm_calls": 2,
+  "input_tokens": 5519,
+  "output_tokens": 217,
+  "finished": true
+ }
+}

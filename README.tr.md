@@ -4,7 +4,7 @@ Türkçe halka arz izahnameleri ve KAP açıklamaları üzerinde SQL, anlamsal a
 
 [English README](README.md)
 
-> **Durum: devam ediyor (7 aşamanın 2. aşaması tamam).** Agent, dokuz Türk halka arzı üzerinde SQL ile cevaplanabilen soruları ve izahname metninin ne söylediğine dair soruları (riskler, iş tanımı, strateji) dosya ve sayfa kaynağıyla yanıtlıyor. Arayüz, değerlendirme ve deploy [PROJECT_PLAN.md](PROJECT_PLAN.md) içinde planlandı.
+> **Durum: devam ediyor (7 aşamanın 3. aşaması tamam).** Agent, dokuz Türk halka arzı üzerinde SQL ile cevaplanabilen soruları ve izahname metninin ne söylediğine dair soruları (riskler, iş tanımı, strateji) dosya ve sayfa kaynağıyla yanıtlıyor. Streamlit arayüzü mevcut; değerlendirme ve deploy [PROJECT_PLAN.md](PROJECT_PLAN.md) içinde planlandı.
 >
 > Bu bir portföy projesidir, yatırım tavsiyesi değildir.
 
@@ -67,7 +67,14 @@ Ayrıntı ve ölçümler: [docs/ocr-verification.md](docs/ocr-verification.md).
 uv sync
 cp .env.example .env        # anahtarı .env'e yaz (asla .env.example'a değil)
 uv run pytest
+uv run streamlit run app/Home.py     # sohbet, pano, hakkında
 ```
+
+Sohbet sayfası her cevap için kaynak kartlarını ve ajanın araç çağrılarının (çalıştırdığı SQL
+dahil) açılır iznini gösterir. Kenar çubuğundaki örnek sorular önceden üretilmiştir
+(`scripts/build_examples.py`, `data/examples/` içinde), bu yüzden API anahtarı olmadan çalışır.
+Canlı sorular ücretsiz kotayı korumak için oturum ve gün başına sınırlıdır.
+Ekran görüntüsü ve GIF talimatı: [docs/screenshots.md](docs/screenshots.md).
 
 ## Tasarım kararları
 
@@ -78,7 +85,7 @@ uv run pytest
 - **Eksik, yanlıştan iyidir.** Eksik ya da toplamı tutmayan bir fon kullanımı listesi kaydedilmez.
 - **Modelin kopyaladığını doğrula.** Kanıt alıntıları kodda kaynak metinle karşılaştırılır.
 - **Ölç ve başarısızlıkları kaydet.** Getirme değişiklikleri etiketli sorularla değerlendirildi; [docs/findings-log.md](docs/findings-log.md) işe yaramayanları da kaydeder (yanlış ölçüt, sessiz ayrıştırıcı hatası, iletilmeyen bir bayrak).
-- **Testler ağa çıkmaz.** 268 test.
+- **Testler ağa çıkmaz.** 285 test.
 
 ## Sınırlamalar (dürüst liste)
 
