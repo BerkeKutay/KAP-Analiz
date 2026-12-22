@@ -1,0 +1,38 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: astral-sh/setup-uv@v6
+        with:
+          enable-cache: true
+
+      # The lock file pins every dependency. Installing it pulls PyTorch with its CUDA
+      # packages on Linux (large, but it works); the tests never use a GPU.
+      - name: Install
+        run: uv sync --frozen --python 3.13
+
+      - name: Lint
+        run: uv run --frozen ruff check .
+
+      - name: Format check
+        run: uv run --frozen ruff format --check .
+
+      # No API key and no data directory exist here on purpose: every test uses fakes, and
+      # tests that need the local database are skipped.
+      - name: Test
+        run: uv run --frozen pytest -q
+        env:
+          GEMINI_API_KEY: ""
