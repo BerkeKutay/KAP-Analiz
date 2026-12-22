@@ -404,3 +404,42 @@ list (`rag/rerank.py`). Hit@5 and MRR on the 20-query check:
   needs queries and labels that were not used for tuning (risk factors,
   business description).
 
+### 5.7 Independent check: 12 risk and business questions, judged by Gemini
+`scripts/retrieval_labels.py`. Twelve information needs over eight companies
+(supply risk, FX risk, store network, licences, rental income, customer
+concentration, credit risk, leases, exports, strengths, backlog, capacity),
+each written in Turkish and in English. Candidates = top 10 of five systems
+(union of 30-56 passages per need). Gemini saw question + OCR text only (no
+images), passages in page order without any system's rank, and marked the
+ones that directly help answer the need. Labels: `data/review/retrieval_labels.json`
+(ids and pages only, no text).
+
+| system | TR hit@5 | TR prec@5 | TR nDCG@5 | EN hit@5 | EN prec@5 | EN nDCG@5 |
+|---|---|---|---|---|---|---|
+| dense | 9/12 | 0.37 | 0.43 | 9/12 | 0.32 | 0.42 |
+| keywords | 10/12 | 0.37 | 0.44 | 1/12 | 0.05 | 0.04 |
+| hybrid | 11/12 | 0.40 | 0.49 | 8/12 | 0.23 | 0.25 |
+| rerank, pool 40 | 11/12 | 0.55 | 0.63 | 9/12 | 0.42 | 0.47 |
+| **rerank, pool 200** | 11/12 | **0.57** | **0.64** | **12/12** | **0.48** | **0.54** |
+
+- Reranking with a pool of 200 is the best system in both languages and
+  confirms the gain on questions that were not used for tuning. English
+  queries now find a relevant passage for 12 of 12 needs.
+- Keyword search collapses on English (1/12), as expected for Turkish text;
+  fusing it with dense search *hurt* English (hybrid 8/12 vs dense 9/12),
+  so fusion alone is not a free win. Reranking repairs it.
+- About half of the top 5 are relevant (precision 0.48-0.57); the rest are
+  topical but not specific. Good enough to answer with citations, not good
+  enough to trust a single passage.
+- **Caveats:** (1) labels are a model's opinion, not a human's; I checked
+  five of them by reading the cited pages for the topic words and found no
+  contradiction, but that is a spot check; (2) pooling bias: a passage that
+  no system returned was never judged and counts as not relevant; the
+  judge was also strict (for CITAS leases it marked one page although 58
+  pages mention "kira"), so recall is understated and precision is, if
+  anything, pessimistic; (3) 12 needs is a small set and one judge call
+  per need; (4) one need had no relevant passage and would be skipped.
+- The judge's own errors are the weakest link of this measurement. A human
+  pass over a sample of labels (about 30 passages) would tell how much to
+  trust it.
+
