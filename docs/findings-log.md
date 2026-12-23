@@ -844,3 +844,31 @@ is a second variable.
   accuracy for these runs. Result files: `eval/results/{original,heldout}_guard_v2.json` (a) and
   `*_guard_v2_v1prompt.json` (b). Per-run details are in `data/processed/eval/` (untracked).
 
+
+## 13. A harder document question set (written, not yet run)
+
+The first two sets are easy: 30 of 37 questions are answered from the database, and the five
+document questions each have one clear passage. A 100 % score on them says little about the weak
+part of the system (document search, §5 of the retrieval notes: hit@5 12/20). `eval/questions_docs_hard.jsonl`
+(22 questions, built by `eval/build_docs_hard.py`) targets that part. Every answer needs the prospectus
+text; none is in the database.
+
+- **Method.** Topics were chosen by text search over the OCR pages (headcounts, auditors, dividend
+  policy), then every expected value was read by hand on the cited page, not taken from the agent or
+  retriever. Each question carries the quoted source line in its `note`. A review sheet for a human spot
+  check is written to the untracked `data/processed/review/`.
+- **What makes them hard:** one passage with several near-identical figures (Egeyapı: 80 at the end of
+  2023, 30 at 30.09.2024, 18 at the prospectus date); company vs group totals (Akfen 198 vs 242, Destek
+  Finans 51 / 74 / 21 / group 146); a figure in a noisy OCR table (Balsu Sakarya 340, Mopaş 2022 "3102");
+  distractor figures next to the right one (Mopaş sales area 75.367 m² vs storage 32.500 m²); three
+  documents for one answer (Eren Bağımsız Denetim audits Balsu, Egeyapı and Gülermak); a comparison
+  across two prospectuses (dividend floors 20 % vs 15 %); calculations on two retrieved figures; English
+  questions over Turkish text; three questions whose answer is not in the documents.
+- **Found while writing:** the Mopaş auditor could not be found in the OCR text, so that company is left out
+  of the Eren question (an answer that names it is not penalised); the OCR text has digit noise
+  ("%517i" for 51 %, "m?" for m²), which is why every value was checked against the passage.
+- **Known weaknesses of the set.** 22 questions is small. The `number` scorer only checks that the right
+  figure appears, so an answer listing 80, 30 and 18 would pass dh-01. The figures are OCR text I read
+  myself, so a misread digit is possible. dh-22 (absence) rests on a text search, which cannot prove absence.
+- **Status:** not yet run against the agent. Running it sends questions, retrieved passages and answers
+  to Gemini and needs its own approval.

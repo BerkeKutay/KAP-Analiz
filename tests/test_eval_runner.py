@@ -131,6 +131,20 @@ def test_question_file_is_valid():
     assert sum(x["needs_documents"] for x in questions) == 5
 
 
+def test_hard_document_question_file_is_valid():
+    path = Path(__file__).resolve().parents[1] / "eval" / "questions_docs_hard.jsonl"
+    questions = load_questions(path)
+    assert len(questions) == 22
+    assert len({x["id"] for x in questions}) == len(questions)
+    for x in questions:
+        assert x["lang"] in ("tr", "en") and x["type"] in ("rag", "trap")
+        assert (x["type"] == "trap") == (x["expected"]["kind"] == "refuse")
+        assert x["needs_documents"] is True and x["note"]  # every answer is quoted in a note
+        if x["expected"]["kind"] != "refuse":
+            assert x["sources"] and all(s["file"].endswith(".pdf") for s in x["sources"])
+    assert {x["lang"] for x in questions} == {"tr", "en"}
+
+
 def test_ungrounded_numbers_are_recorded_and_aggregated():
     qs = [q("a", "sql", "size A?", NUM), q("t", "trap", "price today?", REFUSE)]
     agent = Agent(
