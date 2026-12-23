@@ -1008,3 +1008,9 @@ to the model (quota and noise). It is a real but modest signal, not a measured i
 
 **Decision:** nothing implemented. If done, restrict neighbours to the same page and company and add them after
 reranking, only for the best 1-2 hits to keep the added text small.
+
+### 15.1 CI broke on the commit that added the script (my mistake)
+`scripts/eval_neighbors.py` had one line over 100 characters; the CI lint step failed on `fb03202` and `ef7cb77`
+(`91e2b00` and earlier were green). I had believed ruff was clean because my check filtered the output with `grep` and
+hid the error. Fixed by splitting the line. Lesson: run the exact CI commands (`ruff check .`, `ruff format --check .`,
+`pytest -q`) and read their last line, not a filtered view.

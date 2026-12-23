@@ -107,9 +107,9 @@ def main() -> None:
     print(f"\n{n} questions with the figure on a cited page")
     print(f"figure in top-{args.k} text:            {sum(r[1] for r in rows)}/{n}")
     print(f"extra, only via neighbours (+-{args.window}):  {sum(r[2] for r in rows)}/{n}")
-    print(
-        f"avg text shown: {sum(r[3] for r in rows) / n:.0f} chars; neighbours add {sum(r[4] for r in rows) / n:.0f}"
-    )
+    shown = sum(r[3] for r in rows) / n
+    added = sum(r[4] for r in rows) / n
+    print(f"avg text shown: {shown:.0f} chars; neighbours add {added:.0f}")
 
 
 if __name__ == "__main__":
