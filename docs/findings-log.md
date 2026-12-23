@@ -978,3 +978,33 @@ either.** Keeping 800.
 - Answer quality (does the agent answer better) was not measured; that needs Gemini calls.
 
 **Code change for the experiment:** `iter_chunks` and `scripts/build_index.py` take a chunk size (`--chunk-chars`); defaults unchanged.
+
+## 15. Would neighbour expansion help? (local measurement, nothing sent to Gemini)
+
+**Idea:** when retrieval returns chunk 2 of a paragraph, also show chunks 1 and 3 of the same page. Nothing like it exists
+in the code (only the 120-character overlap). **Measurement** (`scripts/eval_neighbors.py`): for the hard document questions
+with a single expected figure that is printed on a cited page, search with the production setting (hybrid + reranker, pool
+200, filtered to the cited company, the *question text* as the query) and check whether the figure is in the text of the
+top-5 chunks, and if not, whether it is in a +-1 neighbour of one of them (same company and page).
+
+| result | questions |
+|---|---|
+| questions measured (figure printed on a cited page) | 10 |
+| figure already in the top-5 text | 6 |
+| figure only in a neighbour chunk | 2 (dh-04, dh-10) |
+| in neither | 2 (dh-02, dh-19) |
+| text shown per question | ~3,640 chars; neighbours would add ~3,920 (more than double) |
+
+**Reading:** on this sample neighbours would have rescued 2 of 10 questions, at the cost of roughly doubling the text sent
+to the model (quota and noise). It is a real but modest signal, not a measured improvement of answers.
+
+**Limits, stated plainly:**
+- Only 10 questions qualify, so 2 of 10 could easily be 0 or 4 on another sample.
+- The query is the question text; the agent writes its own queries (often better), so real misses may be fewer.
+- "The figure is in the text" is a weak test: a small number such as 18 occurs in many chunks, and the 0.5 % tolerance can
+  match unrelated figures (dh-19's computed 46.21 % was accepted as "printed on a page" by a coincidental near value, so
+  that row says nothing). dh-02 and dh-06 had the cited page missing from the top 5 (dh-06 matched a figure elsewhere).
+- It shows potential gain only; whether the answer gets better, or worse from noise, needs Gemini calls.
+
+**Decision:** nothing implemented. If done, restrict neighbours to the same page and company and add them after
+reranking, only for the best 1-2 hits to keep the added text small.
