@@ -89,7 +89,8 @@ def test_ordinary_capitalised_words_labels_and_tables_are_not_flagged():
     answer = (
         "| Halka Arz Fiyatı | Kaynak |\n"
         "The offering closed in March in Türkiye, priced in TL under SPK rules.\n"
-        "**Yeşil enerji yatırımları**: 5%. Offering Terms: NULL."
+        "**Yeşil enerji yatırımları**: 5%. Offering Terms: NULL.\n"
+        "- **Company Name:** Mopaş. Şirket Adı: Mopaş."
     )
     assert unsupported_names(answer, ev) == []
 

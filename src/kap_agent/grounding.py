@@ -31,7 +31,7 @@ _ALLOWED = {
     for w in (
         "Türkiye Turkey Turkish Türk Turk Borsa İstanbul Istanbul Inc Ltd Corp "
         "TL TRY USD EUR IPO SPK KAP SQL RAG OCR PDF BIST MKK GYO GDR ADR NYSE TMSF BDDK NULL NONE "
-        "TRUE FALSE JSON Yatırım "
+        "TRUE FALSE JSON Yatırım Name Names Information Details Type Ad Adı Unvan "
         "Ocak Şubat Mart Nisan Mayıs Haziran Temmuz Ağustos Eylül Ekim Kasım Aralık "
         "January February March April May June July August September October November December "
         "Monday Tuesday Wednesday Thursday Friday Saturday Sunday "

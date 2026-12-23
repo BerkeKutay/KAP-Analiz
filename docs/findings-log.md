@@ -804,3 +804,43 @@ that answer (the correction prompt is new, so it is not cached).
 - Whole-name heuristics are language-specific (Turkish/English word lists).
 - 20 new unit tests (tests/test_grounding_names.py); 368 tests in total.
 
+### 12.5 Live run (approved: questions, tool results and answers sent to Gemini; no judge, no images)
+Two things were run on both question sets, the guard now checking numbers, names and company pairing:
+(a) with the current system prompt, (b) with the v1 prompt that the earlier eval runs used. The
+comparison against the earlier runs is only clean for (b); the current prompt differs (rule 7), which
+is a second variable.
+
+| | 37 original | 22 held-out |
+|---|---|---|
+| (b) v1 prompt + new guard: code accuracy | 30/30 | 12/12 |
+| (b) source hit / language | 30/30, 33/33 | 12/12, 20/20 |
+| (b) answers fully grounded | 37/37 | 22/22 |
+| (b) guard corrected / blocked | 3 / 0 | 2 / 0 |
+| (b) avg model calls per question | 2.76 (old guard: 2.73) | 2.50 |
+| (a) current prompt + new guard: code accuracy | 29/30 | 12/12 |
+| (a) guard corrected / blocked | 1 / 0 | 1 / 1 |
+
+- **The guard did not lower accuracy.** With the same prompt as before (b), nothing got worse.
+- In (a), three questions got worse (rag-01 source hit, rag-06 language, rag-09 expected facts). The
+  guard did not fire on any of them: they are fresh model generations under the current prompt, not a
+  guard effect. It also shows how unstable a 37-question set is. Rule 7 (still unproven, §9) is the
+  other variable; this run does not separate prompt effect from model variance.
+- Guard events that were real: an invented intermediary name on the no-tool-call answers (Alnus,
+  Ahlatcı, İnfo Yatırım Menkul Değerler A.Ş.), a malformed number ("898,560000"), invented dates.
+  trap-03 (Ford Otosan) was corrected once because the model wrote the company's official name from
+  memory: harmless, one extra model call.
+- h-trap-05 was **blocked** in (a): after the correction turn the model again wrote dates
+  (06.01.2025, 08.01.2025, 12.02.2025) that no source contains, so the user got the fallback text
+  instead of a refusal of investment advice. The guard was right; the result is still a worse
+  answer than a clean refusal.
+- **Two false alarms of mine were found by this run, both fixed:** the cue word "company" made the
+  label "Company Name:" flag "Name" (h-trap-01 was blocked until fixed); and I had put "Info" on the
+  allow list, which hid the invented "İnfo Yatırım" broker (caught when the replay of h-trap-01 stopped
+  reporting it). After both fixes the stored conversations replay as: h-trap-01 corrected, h-trap-05
+  blocked.
+- The wrong-company check again never fired on real answers (0 in all four runs); it is still
+  evidenced only by unit tests.
+- Not measured: the judge was not run (reference answers were not sent), so there is no judged
+  accuracy for these runs. Result files: `eval/results/{original,heldout}_guard_v2.json` (a) and
+  `*_guard_v2_v1prompt.json` (b). Per-run details are in `data/processed/eval/` (untracked).
+
