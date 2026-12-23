@@ -870,5 +870,39 @@ text; none is in the database.
 - **Known weaknesses of the set.** 22 questions is small. The `number` scorer only checks that the right
   figure appears, so an answer listing 80, 30 and 18 would pass dh-01. The figures are OCR text I read
   myself, so a misread digit is possible. dh-22 (absence) rests on a text search, which cannot prove absence.
-- **Status:** not yet run against the agent. Running it sends questions, retrieved passages and answers
-  to Gemini and needs its own approval.
+- **Status:** first run in §13.1.
+
+### 13.1 First run (approved: questions, retrieved passages and answers sent to Gemini; no judge)
+`eval/results/docs_hard.json`, scored against the expected values as first written (before the fixes below).
+
+**The run is incomplete.** The last five questions (dh-18 to dh-22: two calculations and all three
+refusal traps) failed with `429 RESOURCE_EXHAUSTED`: the free-tier quota was used up by the earlier
+runs of the same day. They are agent errors in the file, not agent failures; the headline numbers
+in the JSON (code accuracy 15/19) wrongly count dh-18 and dh-19 as wrong. **Refusal on missing
+document facts and the calculation questions are therefore still unmeasured.**
+
+Of the 17 questions that were answered, read by hand (not just by the scorers):
+- **14 correct**, with the right figure and a right source page (dh-01, 02, 03, 04, 07, 08, 09, 10,
+  11, 12, 13, 14, 15, 17). That includes the headcount trap (dh-01: 80 / 30 / 18, answered 18) and the
+  three-document auditor question (dh-14).
+- **1 scorer pass that is not an answer (dh-05).** The agent printed the right table row
+  ("Sakarya 327 335 257 340") but then said the exact Sakarya figure "cannot be verified". The number
+  scorer passed it because 340 appears in the text. By hand it is a failure to commit. The scorers
+  cannot see hedging; a judge or a human has to.
+- **2 questions that were mine to fix (dh-06, dh-16).** Mopaş has two headcount series: Şirket alone
+  (p14, p108: 3.255 at 30.09.2024) and Şirket + subsidiaries (p186-187: 3.319). The agent used the
+  second, cited its page and said OCR was unverified; the first wording of my questions did not say
+  which one. For dh-16 the consolidated figure is the like-for-like one with Balsu's 455 (which includes
+  subsidiaries), so the agent's 7.29 was arguably better than my expected 7.15. dh-06 now asks for
+  the Şirket-alone figure; dh-16 and dh-18 accept both series. dh-07 also lacked two valid source
+  pages (p19, p212), added.
+- Guard: corrected twice (dh-08, dh-10) because the answer wrote "30 September 2024" and the date's
+  numbers were in no retrieved text; harmless, one extra call each. No answer was blocked.
+- Not caused by retrieval: in 14 of 17 the right page was among the cited sources, which is better than
+  the 12/20 hit@5 measured earlier, but the questions name the company and the topic explicitly and the
+  set is small, so this is not a retrieval benchmark.
+- Lesson for question writing: check for a second table before calling a value "the" answer.
+
+**Next:** re-run dh-05, dh-06 and dh-18 to dh-22 once the daily quota has reset (dh-16 and dh-18 are
+cached and only need re-scoring with the new expected values).
+

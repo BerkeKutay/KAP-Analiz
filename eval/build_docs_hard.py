@@ -110,11 +110,13 @@ add(
     "dh-06",
     "tr",
     "rag",
-    "Mopaş'ın 2022 yıl sonu çalışan sayısı kaçtı?",
+    "Mopaş'ın bağlı ortaklıkları hariç, Şirket'in kendi 2022 yıl sonu çalışan sayısı kaçtı?",
     num(3102),
     [doc("MOPAS_prospectus.pdf", 108)],
-    "p108 table: '2021 2.905 / 2022 3102 %6,8 / 2023 3.225 %4,0 / 2024/09 3,255' (OCR drops the "
-    "thousands dot in 2022).",
+    "p108 table (Şirket alone): '2021 2.905 / 2022 3102 %6,8 / 2023 3.225 %4,0 / 2024/09 "
+    "3,255' (OCR drops the thousands dot in 2022). A second table on p186-187 is 'Şirket ve "
+    "bağlı ortaklıkları' (2.972 / 3.169 / 3.292 / 3.319): the first run answered 3.169 to the "
+    "original wording, which did not say which one. The wording now does.",
 )
 add(
     "dh-07",
@@ -122,7 +124,7 @@ add(
     "rag",
     "Akfen İnşaat'ın kendi çalışan sayısı ile proje şirketleri dahil grup çalışan sayısı nedir?",
     facts(["198"], ["242"]),
-    [doc("AKFIS_prospectus.pdf", 106)],
+    [doc("AKFIS_prospectus.pdf", 106, 19, 212)],
     "p106: 'Şirket'in 198 adet çalışanı ... Proje Şirketleri ... dahil Akfen İnşaat Grubu'nun "
     "çalışan sayısı ise 242'dir.' (p111 has an unrelated 1.742 for hospital services.)",
 )
@@ -217,9 +219,11 @@ add(
     "en",
     "rag",
     "How many times more employees does Mopaş have than Balsu, both as of 30 September 2024?",
-    num(7.15, tol=0.01),
-    [doc("MOPAS_prospectus.pdf", 14), doc("BALSU_prospectus.pdf", 19)],
-    "3.255 (Mopaş p14) / 455 (Balsu p19) = 7.15.",
+    num(7.15, 7.29, tol=0.005),
+    [doc("MOPAS_prospectus.pdf", 14, 187), doc("BALSU_prospectus.pdf", 19)],
+    "Balsu's 455 includes subsidiaries (p19). Mopaş has two series: Şirket alone 3.255 (p14) -> "
+    "7.15, and Şirket + subsidiaries 3.319 (p187) -> 7.29. Both are defensible; the consolidated "
+    "one is the like-for-like comparison with Balsu. The first run answered 7.29.",
 )
 add(
     "dh-17",
@@ -235,9 +239,10 @@ add(
     "en",
     "rag",
     "By what percentage did Mopaş's headcount grow between 2021 and September 2024?",
-    num(12.05, tol=0.01),
-    [doc("MOPAS_prospectus.pdf", 108)],
-    "3.255 / 2.905 = 1.1205, i.e. 12.05 %.",
+    num(12.05, 11.68, tol=0.005),
+    [doc("MOPAS_prospectus.pdf", 108, 187)],
+    "Şirket alone: 3.255 / 2.905 = 12.05 %; Şirket + subsidiaries: 3.319 / 2.972 = 11.68 %. "
+    "Both series are in the prospectus (p108, p187), so both are accepted.",
 )
 add(
     "dh-19",
