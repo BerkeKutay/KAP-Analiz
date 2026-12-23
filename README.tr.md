@@ -176,7 +176,7 @@ bir koşu yaklaşık 70 saniye sürer.
 - **Eksik, yanlıştan iyidir.** Eksik ya da toplamı tutmayan bir fon kullanımı listesi kaydedilmez.
 - **Modelin kopyaladığını doğrula.** Kanıt alıntıları kodda kaynak metinle karşılaştırılır.
 - **Ölç ve başarısızlıkları kaydet.** Getirme değişiklikleri etiketli sorularla değerlendirildi; [docs/findings-log.md](docs/findings-log.md) işe yaramayanları da kaydeder (yanlış ölçüt, sessiz ayrıştırıcı hatası, iletilmeyen bir bayrak).
-- **Testler ağa çıkmaz.** 368 test.
+- **Testler ağa çıkmaz.** 369 test.
 
 ## Sınırlamalar (dürüst liste)
 

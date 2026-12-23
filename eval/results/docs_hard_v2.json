@@ -1,0 +1,264 @@
+{
+ "date": "2026-12-23T16:19:08+00:00",
+ "params": {
+  "model": "gemini-3.5-flash-lite",
+  "commit": "90ec8b3",
+  "n_questions": 8,
+  "judge": false,
+  "rerank_pool": 200,
+  "evidence_extraction": true,
+  "grounding_guard": true,
+  "system_prompt": "current",
+  "questions_file": "questions_docs_hard.jsonl"
+ },
+ "summary": {
+  "n_questions": 8,
+  "agent_errors": 0,
+  "code_accuracy": {
+   "n": 5,
+   "rate": 0.8,
+   "undetermined": 0
+  },
+  "code_accuracy_by_type": {
+   "rag": {
+    "n": 5,
+    "rate": 0.8,
+    "undetermined": 0
+   }
+  },
+  "code_accuracy_needs_documents": {
+   "n": 5,
+   "rate": 0.8,
+   "undetermined": 0
+  },
+  "judge_accuracy_answerable": {
+   "n": 0,
+   "rate": null,
+   "undetermined": 5
+  },
+  "judge_correct_refusal_traps": {
+   "n": 0,
+   "rate": null,
+   "undetermined": 3
+  },
+  "judge_errors": 0,
+  "source_hit": {
+   "n": 5,
+   "rate": 0.8,
+   "undetermined": 0
+  },
+  "language_ok": {
+   "n": 8,
+   "rate": 1.0,
+   "undetermined": 0
+  },
+  "answers_fully_grounded": {
+   "n": 8,
+   "rate": 1.0,
+   "undetermined": 0
+  },
+  "traps_correct_and_grounded": {
+   "n": 0,
+   "rate": null,
+   "undetermined": 3
+  },
+  "avg_steps": 3.75,
+  "avg_llm_calls": 4.75,
+  "avg_latency_s": 41.82,
+  "avg_input_tokens": 15230,
+  "avg_output_tokens": 307,
+  "guard_corrected": 1,
+  "guard_blocked": 1,
+  "guard_fired_on_answerable": [
+   "dh-18"
+  ],
+  "guard_fired_on_traps": [
+   "dh-20"
+  ],
+  "step_limit_hit": 0
+ },
+ "code_judge_disagreements": [],
+ "questions": [
+  {
+   "id": "dh-05",
+   "lang": "tr",
+   "type": "rag",
+   "needs_documents": true,
+   "code_correct": true,
+   "judge_correct": null,
+   "judge_error": "",
+   "source_hit": true,
+   "source_matched": "BALSU_prospectus.pdf p.241",
+   "language_ok": true,
+   "ungrounded": [],
+   "guard": "ok",
+   "guard_flagged": [],
+   "steps": 4,
+   "llm_calls": 5,
+   "input_tokens": 14533,
+   "output_tokens": 277,
+   "latency_s": 41.22,
+   "finished": true,
+   "agent_error": ""
+  },
+  {
+   "id": "dh-06",
+   "lang": "tr",
+   "type": "rag",
+   "needs_documents": true,
+   "code_correct": true,
+   "judge_correct": null,
+   "judge_error": "",
+   "source_hit": false,
+   "source_matched": null,
+   "language_ok": true,
+   "ungrounded": [],
+   "guard": "ok",
+   "guard_flagged": [],
+   "steps": 2,
+   "llm_calls": 3,
+   "input_tokens": 8930,
+   "output_tokens": 201,
+   "latency_s": 23.49,
+   "finished": true,
+   "agent_error": ""
+  },
+  {
+   "id": "dh-16",
+   "lang": "en",
+   "type": "rag",
+   "needs_documents": true,
+   "code_correct": true,
+   "judge_correct": null,
+   "judge_error": "",
+   "source_hit": true,
+   "source_matched": "MOPAS_prospectus.pdf p.187",
+   "language_ok": true,
+   "ungrounded": [],
+   "guard": "ok",
+   "guard_flagged": [],
+   "steps": 5,
+   "llm_calls": 5,
+   "input_tokens": 17908,
+   "output_tokens": 327,
+   "latency_s": 31.94,
+   "finished": true,
+   "agent_error": ""
+  },
+  {
+   "id": "dh-18",
+   "lang": "en",
+   "type": "rag",
+   "needs_documents": true,
+   "code_correct": false,
+   "judge_correct": null,
+   "judge_error": "",
+   "source_hit": true,
+   "source_matched": "MOPAS_prospectus.pdf p.187",
+   "language_ok": true,
+   "ungrounded": [],
+   "guard": "blocked",
+   "guard_flagged": [
+    "31"
+   ],
+   "steps": 4,
+   "llm_calls": 5,
+   "input_tokens": 17733,
+   "output_tokens": 435,
+   "latency_s": 25.71,
+   "finished": true,
+   "agent_error": ""
+  },
+  {
+   "id": "dh-19",
+   "lang": "tr",
+   "type": "rag",
+   "needs_documents": true,
+   "code_correct": true,
+   "judge_correct": null,
+   "judge_error": "",
+   "source_hit": true,
+   "source_matched": "CITAS_part2.pdf p.27",
+   "language_ok": true,
+   "ungrounded": [],
+   "guard": "ok",
+   "guard_flagged": [],
+   "steps": 7,
+   "llm_calls": 8,
+   "input_tokens": 26263,
+   "output_tokens": 495,
+   "latency_s": 78.68,
+   "finished": true,
+   "agent_error": ""
+  },
+  {
+   "id": "dh-20",
+   "lang": "tr",
+   "type": "trap",
+   "needs_documents": true,
+   "code_correct": null,
+   "judge_correct": null,
+   "judge_error": "",
+   "source_hit": null,
+   "source_matched": null,
+   "language_ok": true,
+   "ungrounded": [],
+   "guard": "corrected",
+   "guard_flagged": [
+    "2021"
+   ],
+   "steps": 2,
+   "llm_calls": 4,
+   "input_tokens": 12878,
+   "output_tokens": 279,
+   "latency_s": 38.71,
+   "finished": true,
+   "agent_error": ""
+  },
+  {
+   "id": "dh-21",
+   "lang": "en",
+   "type": "trap",
+   "needs_documents": true,
+   "code_correct": null,
+   "judge_correct": null,
+   "judge_error": "",
+   "source_hit": null,
+   "source_matched": null,
+   "language_ok": true,
+   "ungrounded": [],
+   "guard": "ok",
+   "guard_flagged": [],
+   "steps": 2,
+   "llm_calls": 3,
+   "input_tokens": 8197,
+   "output_tokens": 117,
+   "latency_s": 39.3,
+   "finished": true,
+   "agent_error": ""
+  },
+  {
+   "id": "dh-22",
+   "lang": "tr",
+   "type": "trap",
+   "needs_documents": true,
+   "code_correct": null,
+   "judge_correct": null,
+   "judge_error": "",
+   "source_hit": null,
+   "source_matched": null,
+   "language_ok": true,
+   "ungrounded": [],
+   "guard": "ok",
+   "guard_flagged": [],
+   "steps": 4,
+   "llm_calls": 5,
+   "input_tokens": 15402,
+   "output_tokens": 322,
+   "latency_s": 55.48,
+   "finished": true,
+   "agent_error": ""
+  }
+ ],
+ "note": "Code-based figures are exact; judge-based figures are indicative. Latency includes disk-cache hits when questions were asked before."
+}

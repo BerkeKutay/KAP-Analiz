@@ -903,6 +903,28 @@ Of the 17 questions that were answered, read by hand (not just by the scorers):
   set is small, so this is not a retrieval benchmark.
 - Lesson for question writing: check for a second table before calling a value "the" answer.
 
-**Next:** re-run dh-05, dh-06 and dh-18 to dh-22 once the daily quota has reset (dh-16 and dh-18 are
-cached and only need re-scoring with the new expected values).
+**Next:** re-run dh-05, dh-06 and dh-18 to dh-22 once the daily quota has reset (done in 13.2).
 
+### 13.2 Second run (approved: questions, retrieved passages and answers sent to Gemini; no judge, no images)
+`eval/results/docs_hard_v2.json`: dh-05, dh-06, dh-16, dh-18 to dh-22 (8 questions, no quota errors this time).
+Judged by reading the answers, not by the scorers.
+- **dh-05 (Balsu, Sakarya): failed again.** Same hedge: it shows "Sakarya 327 335 257 340" and then says the exact figure
+  "cannot be verified". Reproducible, so it is not run-to-run noise. A scorer pass would again be wrong.
+- **dh-06: correct** (3.102, Sirket alone). It cites p186-187, while the Sirket-alone table is on p14/p108; I did not
+  check how the source-page scorer treated this.
+- **dh-16: acceptable** (3.319 / 455 = 7.29, both consolidated, both accepted).
+- **dh-19: correct** (792 -> 1.158 = 46.21 %).
+- **Refusal traps: 3 of 3 correct** (dh-20 Mopas 2019 headcount, dh-21 Balsu 2025 dividend per share, dh-22 Visne
+  education breakdown). dh-20 needed one guard correction turn (the number "2021"), final answer clean. This is a
+  small set of three, not a general refusal rate.
+- **dh-18: the guard blocked a correct answer (false alarm).** Replayed from the disk cache (no network): the model's
+  answer was right (2.972 -> 3.319 = 11.68 %, and it mentioned the other series, 12.05 %). The only flagged figure was
+  **"31"**, from "December 31, 2021". The retrieved text has the date as "31.12.2021", which the number extractor
+  reads as 31, 12, 2021 or as a date token; the English wording "December 31" produced a bare "31" that was
+  not matched. After the correction turn the model wrote the date the same way again, so the user got the
+  fallback text instead of a correct answer. Cost: 5 LLM calls and no answer.
+  Same class as dh-08/dh-10 and the Balsu 2025 dates (h-trap-05): dates reformatted between Turkish and English.
+  Not fixed yet; an idea (not tried) is to treat day/month/year parts of a date that is in the sources as backed.
+- Overall, by hand, over both runs: 20 of 22 correct or acceptable (14 from the first run, dh-06, dh-16, dh-19 and
+  the three refusal traps; 14 + 6 = 20). The two failures: dh-05 (hedged non-answer) and dh-18 (correct answer blocked by
+  the guard). Small self-written set with explicit questions; not a retrieval benchmark.
