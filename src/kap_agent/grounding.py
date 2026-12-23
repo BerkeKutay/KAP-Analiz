@@ -18,7 +18,13 @@ from pathlib import Path
 from typing import Any
 
 from kap_agent.ingestion.pages import fold
-from kap_agent.numbers import checked_numbers, extract_numbers, in_pool, ungrounded_numbers
+from kap_agent.numbers import (
+    checked_numbers,
+    date_parts,
+    extract_numbers,
+    in_pool,
+    ungrounded_numbers,
+)
 
 _WORD = re.compile(r"[^\W\d_]+")  # letters only: "Balsu'nun" -> "Balsu", "nun"
 _SENTENCE_SPLIT = re.compile(r"(?<=[.!?;])\s+|\n+")
@@ -151,7 +157,7 @@ class Evidence:
 
     def _add(self, text: str, companies: frozenset[str]) -> None:
         self._tokens.update(fold(w) for w in _WORD.findall(text))
-        values = {v for cands in extract_numbers(text) for v in cands}
+        values = {v for cands in extract_numbers(text) for v in cands} | date_parts(text)
         if companies:
             for c in companies:
                 self._by_company.setdefault(c, set()).update(values)

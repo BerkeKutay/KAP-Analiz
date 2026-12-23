@@ -10,6 +10,7 @@ from kap_agent.grounding import (
     unsupported_names,
 )
 from kap_agent.llm.base import LLMClient, LLMResponse, ToolCall, ToolSpec, Usage
+from kap_agent.numbers import ungrounded_numbers
 from kap_agent.tools.base import Tool, ToolRegistry
 
 COMPANIES = [
@@ -211,3 +212,25 @@ def test_loop_without_a_directory_still_checks_numbers_and_names():
     client = Scripted([call_tool(), say("It was 4.884.460.000 TL.")])
     out = run_agent("sizes?", client, registry, grounding_guard=True)
     assert out.grounding == "ok"
+
+
+def test_date_written_in_words_is_backed_by_numeric_date_in_source():
+    # dh-18: the source says 31.12.2021, the answer says "December 31, 2021" (live run: blocked)
+    source = "Toplam 2.972 (31.12.2021) 3.319 (30.09.2024)"
+    answer = "It grew from 2,972 on December 31, 2021 to 3,319 on September 30, 2024."
+    assert ungrounded_numbers(answer, [source]) == []
+    ev = Evidence("Mopaş headcount growth?")
+    ev.add_result({"text": source})
+    assert not check_answer(answer, ev)
+
+
+def test_date_parts_do_not_back_a_date_that_is_not_in_the_source():
+    source = "Toplam 2.972 (31.12.2021)"
+    assert ungrounded_numbers("Reported on 15 March 2021.", [source]) == ["15"]
+
+
+def test_date_parts_ignore_impossible_dates():
+    from kap_agent.numbers import date_parts
+
+    assert date_parts("1.234.2021") == set()
+    assert date_parts("31.12.2021 and 2024-09-30") == {31.0, 12.0, 2021.0, 2024.0, 9.0, 30.0}

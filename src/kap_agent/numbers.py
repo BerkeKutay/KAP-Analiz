@@ -94,9 +94,31 @@ def checked_numbers(text: str) -> list[tuple[str, list[tuple[float, float]]]]:
     return out
 
 
+_DATE = re.compile(r"\b(\d{1,2})[./-](\d{1,2})[./-](\d{4})\b|\b(\d{4})-(\d{2})-(\d{2})\b")
+
+
+def date_parts(text: str) -> set[float]:
+    """Day, month and year of every numeric date in the text ("31.12.2021" -> 31, 12, 2021).
+
+    A date token is read as one big number by `extract_numbers`, so an answer that writes the
+    same date in words ("December 31, 2021") would look unbacked. Only dates with a real
+    day (1-31) and month (1-12) count, so "1.234.2021"-like figures add nothing.
+    """
+    out: set[float] = set()
+    for m in _DATE.finditer(text):
+        g = m.groups()
+        day, month, year = (g[0], g[1], g[2]) if g[0] else (g[5], g[4], g[3])
+        if 1 <= int(day) <= 31 and 1 <= int(month) <= 12:
+            out.update((float(day), float(month), float(year)))
+    return out
+
+
 def value_pool(texts: list[str]) -> set[float]:
-    """Every value any reading of any number in the texts can stand for."""
-    return {v for text in texts for cands in extract_numbers(text) for v in cands}
+    """Every value any reading of any number (or part of a date) in the texts can stand for."""
+    pool = {v for text in texts for cands in extract_numbers(text) for v in cands}
+    for text in texts:
+        pool |= date_parts(text)
+    return pool
 
 
 def in_pool(readings: list[tuple[float, float]], pool: set[float]) -> bool:

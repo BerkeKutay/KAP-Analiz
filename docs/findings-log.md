@@ -928,3 +928,22 @@ Judged by reading the answers, not by the scorers.
 - Overall, by hand, over both runs: 20 of 22 correct or acceptable (14 from the first run, dh-06, dh-16, dh-19 and
   the three refusal traps; 14 + 6 = 20). The two failures: dh-05 (hedged non-answer) and dh-18 (correct answer blocked by
   the guard). Small self-written set with explicit questions; not a retrieval benchmark.
+
+### 13.3 Fix: dates written in words no longer trip the number guard
+**Cause (confirmed by cache replay):** `extract_numbers` reads the source token "31.12.2021" as one number
+(31122021), so day, month and year were never in the pool of backed values. An answer that wrote the same date in
+words ("December 31, 2021") had an unbacked "31" and the guard blocked dh-18, a correct answer.
+
+**Fix:** `numbers.date_parts` adds day, month and year of every numeric date (dd.mm.yyyy, dd/mm/yyyy, dd-mm-yyyy,
+yyyy-mm-dd; day 1-31 and month 1-12 only) to the value pool (`value_pool` and `Evidence._add`). The scorers'
+`extract_numbers` is unchanged. Three unit tests: the dh-18 case, a date not in the source is still flagged,
+impossible dates add nothing. 372 tests pass.
+
+**Check:** offline replay of dh-18 from the disk cache (no network, nothing sent to Gemini): grounding "ok" at the first
+attempt instead of "blocked". This is a replay of the one failing case, **not** a new live evaluation; no other
+question set was re-run with the fix.
+
+**Side effect (known loosening):** day, month and year numbers are now backed by any numeric date in the sources. If an
+answer invents a date whose day number matches a day in some source date (e.g. "30 June" when the sources contain
+30.09.2024), the guard no longer notices. Full dates that are wholly absent are still caught only through their
+other parts (usually the year or the day), so this is a trade of some recall for fewer false blocks on correct answers.
