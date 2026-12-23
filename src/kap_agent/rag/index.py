@@ -8,7 +8,13 @@ from pathlib import Path
 
 import chromadb
 
-from kap_agent.rag.chunking import Chunk, chunk_page, clean_vision_text
+from kap_agent.rag.chunking import (
+    CHUNK_CHARS,
+    OVERLAP_CHARS,
+    Chunk,
+    chunk_page,
+    clean_vision_text,
+)
 from kap_agent.rag.embedder import Embedder
 from kap_agent.rag.lexical import BM25
 from kap_agent.rag.rerank import Reranker
@@ -22,7 +28,12 @@ def _collection(index_dir: Path):
     return client.get_or_create_collection(COLLECTION, metadata={"hnsw:space": "cosine"})
 
 
-def iter_chunks(text_dir: Path, vision_dir: Path | None = None) -> Iterator[Chunk]:
+def iter_chunks(
+    text_dir: Path,
+    vision_dir: Path | None = None,
+    size: int = CHUNK_CHARS,
+    overlap: int = OVERLAP_CHARS,
+) -> Iterator[Chunk]:
     """Chunks of every page. A vision transcript replaces the OCR text of its page."""
     for company_dir in sorted(p for p in text_dir.iterdir() if p.is_dir()):
         stem = company_dir.name
@@ -44,6 +55,8 @@ def iter_chunks(text_dir: Path, vision_dir: Path | None = None) -> Iterator[Chun
                 page=page,
                 reader=reader,
                 section=section,
+                size=size,
+                overlap=overlap,
             )
             yield from chunks
 

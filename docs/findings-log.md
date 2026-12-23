@@ -947,3 +947,34 @@ question set was re-run with the fix.
 answer invents a date whose day number matches a day in some source date (e.g. "30 June" when the sources contain
 30.09.2024), the guard no longer notices. Full dates that are wholly absent are still caught only through their
 other parts (usually the year or the day), so this is a trade of some recall for fewer false blocks on correct answers.
+
+## 14. Chunk size experiment (local, nothing sent to Gemini)
+
+**Question:** was the 800-character chunk size a good choice? It had been picked as a common starting value and never
+tested. **Setup:** same OCR/vision text, three indexes (chunk size 400 / 800 / 1200 characters, overlap 15 % of the size,
+never across a page), evaluated with `scripts/eval_retrieval.py` (20 page-level cases: fund-use and ownership pages,
+TR and EN). Production setting = mmarco reranker, candidate pool 200. The 800 index is the existing one; the 400 and
+1200 indexes were built in `data/processed/chroma_exp_*` (git-ignored).
+
+| chunk size | chunks | build time | hit@5, no rerank | hit@5, rerank pool 200 | MRR, rerank pool 200 |
+|---|---|---|---|---|---|
+| 400 | 18,132 | 305 s | 7/20 | 12/20 | 0.42 |
+| **800 (current)** | 9,750 | n/a (built earlier) | 6/20 | 12/20 | **0.51** |
+| 1200 | 6,695 | 2,007 s | 8/20 | 12/20 | 0.42 |
+
+**Reading:** with the production setting all three sizes find the right page in the same 12 of 20 cases. The only
+difference is MRR (0.51 vs 0.42), which moves with a single query changing rank, on 20 queries. Without the reranker the
+spread is 6-8 of 20, also one or two queries. **No evidence that another size is better; no evidence that 800 is better
+either.** Keeping 800.
+
+**Limits (important):**
+- 20 cases, 3 ownership questions only; page-level hit (is the right *page* in the top 5), so it does not measure
+  whether a small chunk loses context inside the page, which is the actual worry about small chunks.
+- The candidate pool of 200 had been chosen on these same queries (see 5.6), so the 800 index is slightly favoured.
+- The hit rate stays at 12 of 20 whatever the size, so chunk size is not what limits retrieval here. The English
+  ownership queries find nothing at any size (0 of 3), and English fund-use is 3-4 of 7.
+- Build time of the 1200 index was 6.5x the 400 one although it holds fewer chunks; probably longer texts per embedding
+  batch plus memory pressure on 8 GB (not investigated).
+- Answer quality (does the agent answer better) was not measured; that needs Gemini calls.
+
+**Code change for the experiment:** `iter_chunks` and `scripts/build_index.py` take a chunk size (`--chunk-chars`); defaults unchanged.
