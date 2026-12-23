@@ -34,6 +34,22 @@ Hangi aracın çağrılacağına model karar verir; araçları sade Python çal�
 
 Altında: Gemini function calling, rate limit, retry ve disk cache'li provider'dan bağımsız LLM katmanı (`src/kap_agent/llm/`) ve veri hattı (`src/kap_agent/ingestion/`).
 
+## Nerede ne çalışıyor: bizim kodumuz ve Gemini
+
+Gemini (`gemini-3.5-flash-lite`, ücretsiz katman) dil modelidir. Etrafındaki her şey bu depodaki koddur ve bir cevaba güvenilip güvenilemeyeceğini belirleyen işin çoğu yerelde çalışır.
+
+| | Yerelde çalışır (ağa çıkmaz) | Gemini yapar (metin Google'a gider) |
+|---|---|---|
+| **PDF'leri okuma** | Tesseract ile OCR; sayfa ve parça işleme | Tek seferlik: fon kullanımı ve tablo sayfalarının görüntüleri ikinci kez okundu (`scripts/extract_fund_use.py`, `scripts/read_tables.py`) |
+| **Arama** | Parçalama, embedding (`multilingual-e5-small`), ChromaDB, BM25, sıra birleştirme, cross-encoder rerank | hiçbiri |
+| **Veri** | SQLite veritabanı, SQL aracı, hesap aracı, şirket araması | hiçbiri |
+| **Ajan** | Döngü, araç kaydı, adım sınırı, hata yönetimi, önbellek, hız sınırı | Hangi aracın çağrılacağına karar verme ve nihai cevabı yazma (soru, getirilen pasajlar ve SQL satırları gider) |
+| **Kanıt** | Alıntı kontrolü: alıntı pasajda harfi harfine geçmeli (`verify_quote`) | Soruyu cevaplayan cümleleri seçme |
+| **Güven kontrolleri** | Dayanak koruması (rakam, isim, yanlış şirket rakamı, tarih), değerlendirme puanlayıcıları | Değerlendirmedeki LLM hakem (isteğe bağlı, yalnızca gösterge) |
+| **Arayüzler** | Streamlit arayüzü, FastAPI, MCP sunucusu, MLflow takibi | hiçbiri |
+
+Kısaca: Gemini soruyu okur, hangi aracı çağıracağına karar verir ve cevabı kelimelere döker. Arama, veritabanı işi, doğrulama ve güvenlik kontrollerini bizim kodumuz yapar; "kaynağı olmayan rakam yok" kuralını da o uygular. Modeli değiştirmek yalnızca `src/kap_agent/llm/gemini.py` dosyasına dokunur; embedding ve rerank zaten yerel açık modellerdir.
+
 ## Veri hattı
 
 İzahnameler repoda yok. PDF'leri `data/raw/prospectuses/`, tek sayfalık aracı kurum özetlerini `data/raw/disclosures/` altına koy (ikisi de git'e girmez), sonra:
@@ -177,6 +193,12 @@ bir koşu yaklaşık 70 saniye sürer.
 - **Modelin kopyaladığını doğrula.** Kanıt alıntıları kodda kaynak metinle karşılaştırılır.
 - **Ölç ve başarısızlıkları kaydet.** Getirme değişiklikleri etiketli sorularla değerlendirildi; [docs/findings-log.md](docs/findings-log.md) işe yaramayanları da kaydeder (yanlış ölçüt, sessiz ayrıştırıcı hatası, iletilmeyen bir bayrak).
 - **Testler ağa çıkmaz.** 369 test.
+
+## Bu proje nasıl yapıldı (yapay zekâ desteği)
+
+Bu depodaki kodun, testlerin ve dokümantasyonun büyük bölümünü Claude (Anthropic'in kodlama asistanı, Claude Code üzerinden) yazdı; commit'lerde `Co-Authored-By` satırı bunu gösterir. Proje sahibi hedefi ve kuralları belirledi (ajan çerçevesi yok, sıfır maliyet, İngilizce depo, sınırların dürüstçe yazılması), her aşamayı seçip onayladı, veriyi sağlayıp kontrol etti (OCR ve çıkarılan rakamlardan örnekleri elle kontrol etme, sonuçları inceleme) ve neyin kalıp neyin atılacağına karar verdi. Plan, aşama raporları, ölçümler ve hata günlüğü (`docs/findings-log.md`) da aynı şekilde üretildi; ölçümler bu makinede çalıştırıldı.
+
+Depoyu okurken bunun anlamı şu: burada her satırı elle yazılmış bir kod değil, insan yönlendirmesi ve incelemesiyle yürüyen yapay zekâ destekli bir çalışma düzeni var. Değerlendirme bölümlerindeki her iddia `docs/findings-log.md` içinde kayıtlı bir koşudan gelir; doğrulanmayan şey de öyle yazılır.
 
 ## Sınırlamalar (dürüst liste)
 

@@ -34,6 +34,22 @@ Measured on 12 risk and business questions (labels by an LLM judge, so indicativ
 
 Layers underneath: a provider-agnostic LLM layer with Gemini function calling, rate limiting, retry and a disk cache (`src/kap_agent/llm/`), and an ingestion pipeline (`src/kap_agent/ingestion/`).
 
+## What runs where: our code vs Gemini
+
+Gemini (`gemini-3.5-flash-lite`, free tier) is the language model. Everything around it is code in this repository, and most of the work that decides whether an answer can be trusted runs locally.
+
+| | Runs locally (no network) | Done by Gemini (text sent to Google) |
+|---|---|---|
+| **Reading the PDFs** | OCR with Tesseract; page and chunk handling | One-off: page images of fund-use and table pages read a second time (`scripts/extract_fund_use.py`, `scripts/read_tables.py`) |
+| **Search** | Chunking, embeddings (`multilingual-e5-small`), ChromaDB, BM25, rank fusion, cross-encoder reranking | nothing |
+| **Data** | SQLite database, SQL tool, calculation tool, company lookup | nothing |
+| **The agent** | The loop, tool registry, step limit, error handling, caching, rate limiting | Choosing which tool to call and writing the final answer (the question, retrieved passages and SQL rows are sent) |
+| **Evidence** | Quote check: a quote must occur verbatim in its passage (`verify_quote`) | Picking the sentences that answer the question |
+| **Trust checks** | Grounding guard (figures, names, wrong-company figures, dates), evaluation scorers | The LLM judge in the evaluation (optional, indicative only) |
+| **Interfaces** | Streamlit UI, FastAPI, MCP server, MLflow tracking | nothing |
+
+In short: Gemini reads the question, decides which tool to call and phrases the answer. Our code does the retrieval, the database work, the verification and the safety checks, and it is what enforces "no figure without a source". Swapping the model only touches `src/kap_agent/llm/gemini.py`; embeddings and reranking are already local open models.
+
 ## Data pipeline
 
 The prospectuses are not in this repository. Put the PDFs in `data/raw/prospectuses/` and one-page broker summaries in `data/raw/disclosures/` (both git-ignored), then:
@@ -177,6 +193,12 @@ a run takes about 70 seconds.
 - **Verify what a model copies.** Evidence quotes are checked against the source text in code.
 - **Measure, and log failures.** Retrieval changes were judged on labelled questions; [docs/findings-log.md](docs/findings-log.md) records what did not work (a wrong yardstick, a silent parser bug, a flag that was never passed).
 - **Tests never call the network.** 369 tests.
+
+## How this project was built (AI assistance)
+
+Most of the code, tests and documentation in this repository were written by Claude (Anthropic's coding assistant, through Claude Code; the commits carry a `Co-Authored-By` line). The project owner set the goal and the rules (no agent framework, zero cost, English repo, honest reporting of limits), chose and approved each stage, supplied and checked the data (hand-checking samples of the OCR and the extracted figures, reviewing results) and decided what to keep or drop. The plan, the stage-by-stage reports, the measurements and the error log (`docs/findings-log.md`) were produced the same way, with the measurements run on this machine.
+
+This matters for how to read the repository: it shows an AI-assisted workflow with human direction and review, not code written line by line by hand. Every claim in the evaluation sections comes from a run that is logged in `docs/findings-log.md`, and what was not verified is said so.
 
 ## Limitations (honest list)
 
