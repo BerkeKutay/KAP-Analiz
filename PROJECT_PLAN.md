@@ -12,7 +12,7 @@ Türk sermaye piyasası verisi (KAP açıklamaları ve halka arz izahnameleri) �
 - "XYZ izahnamesindeki en önemli 3 risk faktörü ne?"
 - "Bu iki halka arzı fiyat, halka açıklık oranı ve fon kullanımı açısından karşılaştır."
 
-**Asıl hedef portföy.** Bu proje GitHub'da sergilenecek ve CV'mde şu alanları kanıtlayacak: LLM agents, tool/function calling, MCP, RAG, SQL, LLM evaluation, FastAPI, Docker, MLflow, CI/CD, deployment. Bu yüzden:
+**Asıl hedef portföy.** Bu proje GitHub'da sergilenecek ve CV'mde şu alanları kanıtlayacak: LLM agents, tool/function calling, MCP, RAG, SQL, LLM evaluation, FastAPI, Docker, MLflow, CI/CD, yeniden üretilebilir çalıştırma (deployment yerine, bkz. Aşama 7). Bu yüzden:
 - Kod temiz, modüler ve okunabilir olmalı. Bir mülakatta satır satır anlatabilmeliyim.
 - **Agent döngüsü LangChain/LangGraph gibi framework'ler kullanılmadan, sade Python ile yazılacak.** Mantığın görünür olması önemli.
 - Repodaki her şey **İngilizce** olacak: kod, yorumlar, commit mesajları, README.
@@ -62,7 +62,7 @@ Bu projede **hiçbir şey için para ödenmeyecek**. Her tasarım kararı buna u
   - **yanıt cache'i** (aynı prompt + model için diske kaydedilen cevap)
   - günlük kullanılan istek ve token sayısının loglanması
 - **Embedding modeli lokal çalışacak.** Embedding için Gemini kullanma, kota LLM çağrılarına kalsın.
-- **Diğer servisler:** SQLite, ChromaDB, MLflow, Docker lokal ve ücretsiz. GitHub Actions public repoda ücretsiz. Demo, Hugging Face Spaces'in **ücretsiz CPU** donanımında çalışacak.
+- **Diğer servisler:** SQLite, ChromaDB, MLflow, Docker lokal ve ücretsiz. GitHub Actions public repoda ücretsiz. Canlı bir barındırma (deploy) **yapılmayacak**: sahibinin Gemini anahtarı başkalarına kullandırılmayacak (bkz. Aşama 7).
 - **Ücretli hiçbir servis, kütüphane veya donanım önerme.** Bir adım ücretsiz yapılamıyorsa dur ve bana sor.
 
 ## 5. Veri Kapsamı ve Kurallar
@@ -214,15 +214,18 @@ Her aşama ayrı commit(ler) ile bitecek. Her aşamada testler geçecek ve READM
 - GitHub Actions: ruff + pytest (Gemini testlerde mock'lanmalı, CI'da API anahtarı gerekmesin)
 - **Kabul kriteri:** `docker compose up` ile API ve arayüz ayağa kalkıyor, CI yeşil.
 
-### Aşama 7: Deploy
-- Hugging Face Spaces'e (ücretsiz CPU) Streamlit uygulamasının deploy'u. Gemini anahtarı Spaces "Secrets" içinde.
-- Gerekli veri ve ChromaDB indeksi Space'e dahil edilecek ya da başlangıçta oluşturulacak (hangisi daha hafifse).
-- **Kabul kriteri:** Canlı demo linki README'de duruyor.
+### Aşama 7: Yayına hazırlık (deploy YOK) — karar 2026-12-24
+**Karar:** Hugging Face Spaces'e deploy edilmeyecek. Sebep: sahibin Gemini anahtarı başkalarına kullandırılmayacak; anahtarsız canlı demo ise yalnızca hazır örnek cevapları gösterir ki bunu video ve ekran görüntüleri de gösterir. Gerekirse sonra yeniden değerlendirilir.
+- Anahtar `.env` içinde boş bırakılır; uygulama anahtar yokken yalnızca önceden üretilmiş örnek soruları gösterir. Kullanmak isteyen kendi anahtarını girer (README'de adımlar).
+- Çalışmayı **video/GIF ve ekran görüntüleriyle** göstermek (`docs/screenshots.md`; çekimi sahibi yapar).
+- README'ye "kendi anahtarınla çalıştır" ve "veriyi kendin hazırla" bölümleri. Temiz bir klonda neyin çalıştığı test edilir.
+- **Veri paylaşımı (karar bekliyor):** izahname PDF'lerinin, OCR metninin ve ChromaDB indeksinin (izahname metnini birebir içerir) repoda yayınlanıp yayınlanmayacağı. Araştırmada ne açık bir lisans/yasak ne de başka sitelerin (aracı kurumlar izahnamelerini kendi sitelerinde yayınlıyor) sorun yaşadığına dair bir kayıt bulundu; bu hukuki görüş değildir. Varsayılan: yalnızca kendi çıkardığımız yapısal veri, eval setleri ve kod paylaşılır.
+- **Kabul kriteri:** README'de video/ekran görüntüleri ve "kendi anahtarınla çalıştır" adımları var; temiz klonda örnek sorular ve testler çalışıyor.
 
 ## 11. README Beklentisi
 
 İki README olacak: `README.md` (İngilizce, ana) ve `README.tr.md` (Türkçe). İkisi de birbirine link versin. İçerik:
-- Tek cümlelik özet + demo GIF + canlı demo linki
+- Tek cümlelik özet + demo GIF/video ve ekran görüntüleri (canlı demo linki yok, bkz. Aşama 7)
 - Mimari diyagram (Mermaid)
 - Özellikler listesi
 - Kurulum ve çalıştırma (3–4 komut)
@@ -270,7 +273,7 @@ Bu projeyi sadece portföy için değil, **öğrenmek için** de yapıyorum. Bit
 
 **KAP Analyst Agent** | Python, Gemini API, LLM Function Calling, MCP, RAG, ChromaDB, SQL, Streamlit, FastAPI, Docker, MLflow, GitHub Actions
 - Built a framework-free, bilingual (TR/EN) LLM agent that answers natural-language questions on Turkish IPO prospectuses and KAP disclosures using SQL, semantic search and calculation tools, with cited sources.
-- Developed a Streamlit app with chat, source citations, an agent-trace view and an interactive IPO dashboard; deployed on Hugging Face Spaces.
+- Developed a Streamlit app with chat, source citations, an agent-trace view and an interactive IPO dashboard.
 - Exposed the toolset as an MCP server usable from MCP-compatible clients.
 - Designed a [N]-question evaluation suite tracked in MLflow; reached [X]% answer accuracy and [Y]% source accuracy.
 - Containerized with Docker, CI with GitHub Actions; runs entirely on free-tier resources.
