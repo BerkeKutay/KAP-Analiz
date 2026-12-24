@@ -18,6 +18,7 @@ from kap_agent.agent.loop import AgentResult, run_agent
 from kap_agent.evaluation.judge import JudgeError, judge
 from kap_agent.evaluation.scoring import (
     detect_language,
+    is_hedged,
     score_facts,
     score_number,
     score_sources,
@@ -54,6 +55,7 @@ class QuestionScore:
     latency_s: float
     finished: bool
     agent_error: str = ""
+    hedged: bool = False  # answerable question answered with "cannot be verified" (non-answer)
 
 
 def _step_texts(result: AgentResult) -> list[str]:
@@ -133,6 +135,7 @@ def score_question(
         latency_s=round(latency_s, 2),
         finished=result.finished if result else False,
         agent_error=agent_error,
+        hedged=bool(answer) and question["expected"]["kind"] != "refuse" and is_hedged(answer),
     )
 
 
@@ -215,6 +218,7 @@ def aggregate(scores: list[QuestionScore]) -> dict[str, Any]:
             s.id for s in answerable if s.guard in ("corrected", "blocked")
         ],
         "guard_fired_on_traps": [s.id for s in traps if s.guard in ("corrected", "blocked")],
+        "hedged_answerable": [s.id for s in answerable if s.hedged],
         "step_limit_hit": sum(not s.finished and not s.agent_error for s in scores),
     }
 

@@ -1041,3 +1041,24 @@ fits with the ordering being hard for these ownership and English cases).
 (ownership) tolerance, which is lenient; a page in the pool says nothing about the *chunk* that carries the figure; the
 queries are our own fixed phrasings, not what the agent writes (it writes its own Turkish queries, usually better).
 Nothing was changed in the code.
+
+## 17. Scorer fix: answers that find the figure but decline to commit (hedges)
+
+**Problem (13.1, 13.2):** the `number` scorer only checks that the expected figure appears in the answer, so dh-05 passed
+although the answer ended with "the exact figure cannot be verified".
+
+**Change:** `scoring.is_hedged(answer)` looks for phrases that say a figure cannot be verified or determined (Turkish and
+English; folded text). The ordinary OCR disclaimer ("doğrulanmadı", "unverified") is deliberately not a hedge, since
+those answers do state the figure. `QuestionScore.hedged` is set for questions that have an answer (not refusal traps),
+and `aggregate()` lists them as `hedged_answerable`. `code_correct` is unchanged, so earlier runs stay comparable;
+a question can be code-correct and hedged at the same time and then needs a human look.
+
+**Check on stored data:** applied to the 149 distinct answers stored under `data/processed/eval/*/results.jsonl`
+(all runs so far): exactly 1 flagged, dh-05, and that one is a true hedge. None of the ordinary disclaimers and none of the
+refusals were flagged. 3 new tests (positives from the real dh-05 text, negatives from real disclaimers, and the runner
+flag including the "not on traps" rule). 375 tests pass.
+
+**Limits:** a phrase list, so another wording ("I was unable to find a firm number") is missed, and the check says
+nothing about *wrong* answers. Recall is unknown: I only know that nothing else in the 149 answers contained these phrases,
+not that no other hedge exists. It measures that dh-05 type failures are now visible in the scorecard; it does not make the
+agent commit to the figure (that needs a prompt or model change and a Gemini run, not done).

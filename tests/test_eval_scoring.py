@@ -120,3 +120,25 @@ def test_grounding_skips_list_markers_and_uses_the_question():
     assert ungrounded_numbers("1. first\n2. second", ["Q?"]) == []
     assert ungrounded_numbers("You asked about 2030.", ["What happens in 2030?"]) == []
     assert ungrounded_numbers("In 2031 it grew.", ["What happens in 2030?"]) == ["2031"]
+
+
+def test_is_hedged_catches_declining_to_commit_in_both_languages():
+    from kap_agent.evaluation.scoring import is_hedged
+
+    # the real dh-05 answer (Turkish): figure shown, then "cannot be verified"
+    assert is_hedged(
+        "Sakarya 327 335 257 340 ... kesin personel sayısı net olarak doğrulanamamaktadır."
+    )
+    assert is_hedged("The exact number cannot be verified from the OCR text.")
+    assert is_hedged("It is not possible to determine the figure.")
+
+
+def test_is_hedged_ignores_the_ordinary_ocr_disclaimer_and_plain_answers():
+    from kap_agent.evaluation.scoring import is_hedged
+
+    assert not is_hedged(
+        "3.102 (bu sayılara OCR okumasıyla ulaşıldığından rakamlar doğrulanmamıştır)."
+    )
+    assert not is_hedged("It is 3,319 employees (OCR text, unverified).")
+    assert not is_hedged("Rakam 340'tır (OCR okuması, doğrulanmadı).")
+    assert not is_hedged("I do not know the dividend per share Balsu will pay for 2025.")

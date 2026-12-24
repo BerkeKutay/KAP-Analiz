@@ -177,3 +177,26 @@ def test_guard_on_blocks_a_fabricated_answer_and_the_run_records_it():
     assert ans.guard in ("corrected", "blocked")  # 4884460000 came from no tool in this fake
     agg = aggregate(scores)
     assert agg["guard_blocked"] >= 1 and "t" in agg["guard_fired_on_traps"]
+
+
+def test_hedged_answer_is_flagged_on_answerable_but_not_on_refusal_traps():
+    qs = [
+        q("h", "rag", "hedge size?", NUM),
+        q("f", "rag", "firm size?", NUM),
+        q("t", "trap", "price today?", REFUSE),
+    ]
+    agent = Agent(
+        {
+            # the number is printed, but the answer declines to commit (dh-05 pattern)
+            "hedge size": "Row says 4.884.460.000 but the exact figure cannot be verified.",
+            "firm size": "It is 4.884.460.000 TRY (OCR text, unverified).",
+            "price today": "That figure cannot be determined from the documents.",
+        }
+    )
+    scores = evaluate(qs, agent, REG())
+    by_id = {s.id: s for s in scores}
+    assert by_id["h"].code_correct is True  # the number scorer alone cannot see the hedge
+    assert by_id["h"].hedged is True
+    assert by_id["f"].hedged is False  # the ordinary OCR disclaimer is not a hedge
+    assert by_id["t"].hedged is False  # a refusal on a trap is the right answer
+    assert aggregate(scores)["hedged_answerable"] == ["h"]

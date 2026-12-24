@@ -62,6 +62,43 @@ def score_facts(answer: str, all_of: list[list[str]]) -> bool:
     return True
 
 
+# Phrases of an answer that finds the figure but declines to commit to it ("cannot be verified").
+# They are matched on folded text. The ordinary OCR disclaimer ("doğrulanmadı", "unverified",
+# "not verified") is NOT a hedge: the answer still states the figure.
+_HEDGES = (
+    "dogrulanamam",  # doğrulanamamaktadır / doğrulanamamıştır
+    "dogrulanamiyor",
+    "dogrulanamaz",
+    "dogrulanamad",
+    "belirlenemem",
+    "belirlenemiyor",
+    "tespit edilemem",
+    "tespit edilemiyor",
+    "net olarak okunamam",
+    "kesin olarak bilinmiyor",
+    "cannot be verified",
+    "can't be verified",
+    "cannot be determined",
+    "could not be determined",
+    "cannot be confirmed",
+    "unable to determine",
+    "unable to verify",
+    "unable to confirm",
+    "not possible to determine",
+    "not possible to verify",
+)
+
+
+def is_hedged(answer: str) -> bool:
+    """True if the answer says the figure cannot be verified/determined (a non-answer).
+
+    Meant for questions that DO have an answer: a refusal on a trap question is correct and must
+    not be judged with this. A phrase list is a heuristic: it misses other wordings.
+    """
+    folded = fold(answer)
+    return any(h in folded for h in _HEDGES)
+
+
 @dataclass(frozen=True)
 class SourceHit:
     hit: bool
