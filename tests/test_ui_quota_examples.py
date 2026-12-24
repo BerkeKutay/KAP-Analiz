@@ -49,3 +49,14 @@ def test_example_ids_unique_and_bilingual():
     ids = [e.id for e in EXAMPLES]
     assert len(ids) == len(set(ids))
     assert {e.lang for e in EXAMPLES} == {"tr", "en"}
+
+
+def test_record_is_thread_safe_and_leaves_no_temp_file(tmp_path):
+    import threading
+
+    q = DailyQuota(tmp_path / "q.json", per_day=10**6)
+    threads = [threading.Thread(target=lambda: [q.record() for _ in range(20)]) for _ in range(8)]
+    [t.start() for t in threads]
+    [t.join() for t in threads]
+    assert q._used_today() == 160
+    assert [p.name for p in tmp_path.iterdir()] == ["q.json"]

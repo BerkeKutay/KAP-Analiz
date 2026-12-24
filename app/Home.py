@@ -18,6 +18,7 @@ from kap_agent.ui.layout import demo_banner, disclaimer, footer, setup_page
 from kap_agent.ui.mode import is_demo
 from kap_agent.ui.paths import ROOT
 from kap_agent.ui.quota import DailyQuota
+from kap_agent.ui.sanitize import safe_markdown
 from kap_agent.ui.sources import SourceCard, collect_sources
 from kap_agent.ui.strings import t
 
@@ -45,7 +46,7 @@ def render_source(card: SourceCard, lang: str) -> None:
         if card.reader:
             st.caption(t(lang, f"reader_{card.reader}"))
         for quote in card.quotes:
-            st.markdown(f"> {quote}")
+            st.markdown(f"> {safe_markdown(quote)}")
 
 
 def render_steps(result: AgentResult, lang: str) -> None:
@@ -71,7 +72,7 @@ def render_steps(result: AgentResult, lang: str) -> None:
 
 
 def render_answer(result: AgentResult, lang: str, *, cached: bool = False) -> None:
-    st.markdown(result.answer)
+    st.markdown(safe_markdown(result.answer))
     if not result.finished:
         st.warning(t(lang, "step_limit"))
     if cached:
@@ -151,7 +152,7 @@ def main() -> None:
     for msg in st.session_state["messages"]:
         with st.chat_message(msg["role"]):
             if msg["role"] == "user":
-                st.markdown(msg["content"])
+                st.markdown(safe_markdown(msg["content"]))
             elif msg.get("result"):
                 render_answer(msg["result"], lang, cached=msg.get("cached", False))
             else:

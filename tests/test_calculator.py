@@ -83,3 +83,9 @@ def test_works_through_the_registry():
     assert ok.content == {"expression": "4884460000 * 25 / 100", "result": 1221115000}
     bad = registry.execute(ToolCall("calculate", {"expression": "__import__('os')"}))
     assert bad.is_error
+
+
+@pytest.mark.parametrize("expression", ["1e999", "0*1e999", "1e999 - 1e999", "abs(1e999)"])
+def test_non_finite_numbers_are_rejected(expression):
+    with pytest.raises(ToolError):
+        evaluate(expression)

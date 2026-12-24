@@ -1,5 +1,7 @@
 # docker compose up --build
 #   API: http://localhost:8000  (docs at /docs)      UI: http://localhost:8501
+# Ports are published on 127.0.0.1 only: the API has no authentication, so it must not
+# be reachable from other machines (it can spend the Gemini quota).
 # Needs: data/processed/kap.db and data/processed/chroma built locally (see README), and a
 # .env with GEMINI_API_KEY (without it the UI example questions still work).
 x-common: &common
@@ -16,7 +18,7 @@ services:
   api:
     <<: *common
     ports:
-      - "8000:8000"
+      - "127.0.0.1:8000:8000"
     healthcheck:
       test: ["CMD", "python", "-c", "import urllib.request as u; u.urlopen('http://localhost:8000/health')"]
       interval: 30s
@@ -27,7 +29,7 @@ services:
     <<: *common
     command: ["streamlit", "run", "app/Home.py", "--server.address", "0.0.0.0", "--server.port", "8501"]
     ports:
-      - "8501:8501"
+      - "127.0.0.1:8501:8501"
     healthcheck:
       test: ["CMD", "python", "-c", "import urllib.request as u; u.urlopen('http://localhost:8501/_stcore/health')"]
       interval: 30s

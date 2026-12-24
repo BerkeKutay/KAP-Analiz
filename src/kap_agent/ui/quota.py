@@ -7,6 +7,8 @@ Two limits: per browser session (passed in by the caller) and per day across all
 from __future__ import annotations
 
 import json
+import os
+import threading
 from collections.abc import Callable
 from dataclasses import dataclass
 from datetime import date
@@ -32,6 +34,7 @@ class DailyQuota:
         self.per_session = per_session
         self.per_day = per_day
         self._today = today
+        self._lock = threading.Lock()
 
     def _used_today(self) -> int:
         try:
@@ -45,7 +48,7 @@ class DailyQuota:
             return Decision(
                 False,
                 f"This session has reached its limit of {self.per_session} questions. "
-                "The example questions in the sidebar still work.",
+                "The example questions still work.",
             )
         if self._used_today() >= self.per_day:
             return Decision(
@@ -59,4 +62,7 @@ class DailyQuota:
         """Count one question. Only today's entry is kept, so the file never grows."""
         key = self._today().isoformat()
         self.path.parent.mkdir(parents=True, exist_ok=True)
-        self.path.write_text(json.dumps({key: self._used_today() + 1}))
+        with self._lock:  # no lost updates between threads
+            tmp = self.path.with_suffix(".tmp")
+            tmp.write_text(json.dumps({key: self._used_today() + 1}))
+            os.replace(tmp, self.path)  # a crash never leaves a half-written counter

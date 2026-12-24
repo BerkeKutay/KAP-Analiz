@@ -6,6 +6,7 @@ There is deliberately no eval(): names, attributes, imports and unknown calls ar
 from __future__ import annotations
 
 import ast
+import math
 import operator
 from typing import Any
 
@@ -36,6 +37,8 @@ def _eval(node: ast.AST) -> Number:
         # bool is a subclass of int, so exclude it explicitly (True would become 1).
         if isinstance(node.value, bool) or not isinstance(node.value, int | float):
             raise ToolError("Only numbers are allowed in the expression.")
+        if isinstance(node.value, float) and not math.isfinite(node.value):
+            raise ToolError("Number is too large.")  # e.g. 1e999 parses to inf
         return node.value
 
     if isinstance(node, ast.UnaryOp) and type(node.op) in _UNARY:
@@ -52,6 +55,8 @@ def _eval(node: ast.AST) -> Number:
         except OverflowError:
             raise ToolError("Result too large.") from None
         if isinstance(result, complex) or abs(result) > MAX_ABS_RESULT:
+            raise ToolError("Result is not a normal number or is too large.")
+        if isinstance(result, float) and not math.isfinite(result):
             raise ToolError("Result is not a normal number or is too large.")
         return result
 

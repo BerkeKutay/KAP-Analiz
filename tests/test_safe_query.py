@@ -119,3 +119,25 @@ def test_connection_is_reusable_after_a_rejected_query(ro):
     with pytest.raises(QueryError):
         run_select(ro, "PRAGMA table_info(companies)")
     assert run_select(ro, "SELECT count(*) FROM companies").rows == [[3]]
+
+
+@pytest.mark.parametrize(
+    "sql",
+    [
+        "SELECT length(hex(zeroblob(300000000)))",
+        "SELECT hex(randomblob(50000000))",
+        "SELECT replace(hex(zeroblob(1000000)), '0', 'abcdefgh')",
+    ],
+)
+def test_huge_values_are_refused_instead_of_allocated(ro, sql):
+    from kap_agent.db.safe_query import QueryError, run_select
+
+    with pytest.raises(QueryError, match="too large"):
+        run_select(ro, sql)
+
+
+def test_oversized_statement_is_refused(ro):
+    from kap_agent.db.safe_query import QueryError, run_select
+
+    with pytest.raises(QueryError):
+        run_select(ro, "SELECT 1 WHERE 1 IN (" + ",".join(["1"] * 8000) + ")")

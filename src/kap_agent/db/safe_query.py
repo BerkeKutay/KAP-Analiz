@@ -17,6 +17,11 @@ from typing import Any
 
 DEFAULT_MAX_ROWS = 50
 DEFAULT_TIMEOUT_S = 5.0
+# One value (string/blob) may not exceed this many bytes. Without it a single call such as
+# zeroblob(300000000) or printf('%.*c', 200000000, 'a') allocates hundreds of MB in one step,
+# which the time limit cannot interrupt.
+MAX_VALUE_BYTES = 1_000_000
+MAX_SQL_BYTES = 10_000
 
 # Operations a pure read query needs. Everything else is denied.
 _ALLOWED_ACTIONS = {
@@ -66,6 +71,8 @@ def run_select(
     timeout_s: float = DEFAULT_TIMEOUT_S,
 ) -> QueryResult:
     _check_starts_with_select(sql)
+    conn.setlimit(sqlite3.SQLITE_LIMIT_LENGTH, MAX_VALUE_BYTES)
+    conn.setlimit(sqlite3.SQLITE_LIMIT_SQL_LENGTH, MAX_SQL_BYTES)
 
     deadline = time.monotonic() + timeout_s
     conn.set_authorizer(_authorizer)
@@ -82,6 +89,8 @@ def run_select(
             raise QueryError("This operation is not permitted: the database is read-only.") from exc
         if "interrupted" in str(exc):
             raise QueryError(f"Query took longer than {timeout_s:g}s and was stopped.") from exc
+        if "too big" in str(exc):
+            raise QueryError("A value in this query is too large.") from exc
         raise QueryError(f"SQL error: {exc}") from exc  # e.g. no such column: lets the model retry
     finally:
         conn.set_authorizer(None)
