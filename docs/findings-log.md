@@ -1014,3 +1014,30 @@ reranking, only for the best 1-2 hits to keep the added text small.
 (`91e2b00` and earlier were green). I had believed ruff was clean because my check filtered the output with `grep` and
 hid the error. Fixed by splitting the line. Lesson: run the exact CI commands (`ruff check .`, `ruff format --check .`,
 `pytest -q`) and read their last line, not a filtered view.
+
+## 16. Where retrieval misses happen (local, nothing sent to Gemini)
+
+`scripts/analyze_retrieval_misses.py` re-runs the 20 page-level cases of `scripts/eval_retrieval.py` (production search:
+hybrid, mmarco reranker, pool 200) and records the rank of the first expected page before and after reranking.
+
+| outcome | cases |
+|---|---|
+| expected page in the top 5 after reranking | 12/20 |
+| in the 200 candidates, but ranked 6-200 after reranking | 8/20 |
+| **not among the 200 candidates** | **0/20** |
+
+All 8 misses are candidate-but-ranked-low (after-rerank ranks 6, 6, 7, 7, 19, 67, 68, 90); 6 of them are English queries;
+the other 2 are Turkish ownership queries (AKFIS rank 7, VSNMD rank 6, just outside the top 5). Reranking, counted from the table: moved the expected page up in 13 of 20 cases (for example BALSU EN 73 -> 1, MOPAS
+owners TR 30 -> 1, MOPAS owners EN 124 -> 6), left it unchanged in 5 (all already at rank 1) and moved it down in 2
+(AKFIS owners TR 3 -> 7, DSTKF fund use EN 61 -> 68).
+
+**This corrects an earlier guess.** I had suggested (marked as a guess) that OCR quality or the first stage limits
+retrieval, and that a reranker "cannot rescue" a page that is not a candidate. On these 20 cases the first stage always
+finds the page within 200; what fails is the ordering. So a better reranker or a better query is the lever here, not more
+candidates (earlier sections: a larger reranker gave the same ranking as the small one on a 20-query check, 5.6, which
+fits with the ordering being hard for these ownership and English cases).
+
+**Limits:** 20 cases, 3 ownership questions only; expected pages are counted with a +-1 page (fund use) or +-2 page
+(ownership) tolerance, which is lenient; a page in the pool says nothing about the *chunk* that carries the figure; the
+queries are our own fixed phrasings, not what the agent writes (it writes its own Turkish queries, usually better).
+Nothing was changed in the code.
