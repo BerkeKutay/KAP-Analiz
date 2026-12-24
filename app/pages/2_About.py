@@ -5,6 +5,7 @@ from __future__ import annotations
 import json
 from pathlib import Path
 
+import _bootstrap  # noqa: F401  (must run before kap_agent imports)
 import pandas as pd
 import streamlit as st
 

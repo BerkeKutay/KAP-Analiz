@@ -1,0 +1,6 @@
+# Light dependency set for the demo (example answers + dashboard + about).
+# The agent, retrieval and Gemini client are NOT needed: free-form questions are off.
+streamlit>=1.69.0
+plotly>=7.2.0
+pandas
+python-dotenv

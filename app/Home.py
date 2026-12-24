@@ -8,6 +8,7 @@ from __future__ import annotations
 import json
 import logging
 
+import _bootstrap  # noqa: F401  (must run before kap_agent imports)
 import streamlit as st
 
 from kap_agent.agent.loop import AgentResult
@@ -15,8 +16,8 @@ from kap_agent.config import load_settings
 from kap_agent.ui.examples import EXAMPLES, ExampleStore
 from kap_agent.ui.layout import demo_banner, disclaimer, footer, setup_page
 from kap_agent.ui.mode import is_demo
+from kap_agent.ui.paths import ROOT
 from kap_agent.ui.quota import DailyQuota
-from kap_agent.ui.runtime import ROOT, Runtime, build_runtime
 from kap_agent.ui.sources import SourceCard, collect_sources
 from kap_agent.ui.strings import t
 
@@ -25,7 +26,10 @@ QUOTA = DailyQuota(ROOT / "data" / "processed" / "quota.json")
 
 
 @st.cache_resource(show_spinner="Loading models...")
-def get_runtime() -> Runtime:
+def get_runtime():
+    # Imported here so the demo (no key) never loads chromadb, torch or the Gemini client.
+    from kap_agent.ui.runtime import build_runtime
+
     return build_runtime()
 
 

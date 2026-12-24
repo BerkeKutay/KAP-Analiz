@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import _bootstrap  # noqa: F401  (must run before kap_agent imports)
 import pandas as pd
 import plotly.express as px
 import streamlit as st
@@ -9,7 +10,7 @@ import streamlit as st
 from kap_agent.config import load_settings
 from kap_agent.ui.dashboard_data import load_fund_usage, load_ipos
 from kap_agent.ui.layout import disclaimer, setup_page
-from kap_agent.ui.runtime import resolve
+from kap_agent.ui.paths import resolve
 from kap_agent.ui.strings import t
 
 NOTE = {

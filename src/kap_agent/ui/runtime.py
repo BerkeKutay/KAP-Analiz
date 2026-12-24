@@ -3,14 +3,13 @@
 from __future__ import annotations
 
 from dataclasses import dataclass
-from pathlib import Path
 
 from kap_agent.agent.loop import AgentResult, run_agent
 from kap_agent.config import load_settings
 from kap_agent.tools.base import ToolRegistry
 from kap_agent.tools.default import build_registry
+from kap_agent.ui.paths import ROOT, resolve  # noqa: F401  (re-exported)
 
-ROOT = Path(__file__).resolve().parents[3]
 DISCLAIMER = (
     "Portfolio project. Not investment advice. Figures from scanned PDFs may contain OCR errors."
 )
@@ -18,11 +17,6 @@ DISCLAIMER = (
 
 class NotConfigured(RuntimeError):
     """The service cannot answer questions because the Gemini key is missing."""
-
-
-def resolve(path: str) -> Path:
-    p = Path(path)
-    return p if p.is_absolute() else ROOT / p
 
 
 @dataclass
