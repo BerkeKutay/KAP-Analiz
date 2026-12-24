@@ -1,0 +1,77 @@
+Konum Proje Adı Oda Sayısı
+
+N i Novotel 208
+Zeytinburnu İstanbul İbis Otel 228
+Eskişehir İbis Otel İnşaatı 108
+KKTC Merit Park Otel 286
+Rayeati Novotel 96
+Ibis Otel 160
+Trabzon Novotel İnşaat 200
+Gaziantep N wate) 22
+İbis Otel 177
+Bursa İbis Otel İnşaatı 200
+Adana İbis Otel İnşaatı 165
+Esenyurt İbis Otel İnşaatı 156
+Alsancak İbis Otel İnşaatı 140
+Esenboğa İbis Otel İnşaatı 147
+Tuzla İbis Otel İnşaatı 200
+Karaköy Novotel Otel İnşaatı 200
+
+Bodrum Bodrum Loft İnşaatı 36 (villa)
+
+1. The Sisters of Mercy Hastanesi Projesi
+
+Teknik Özellikler
+Proje Arsa Alanı 116.806 m?
+Toplam Proje İnşaat Alanı 26.728 m?
+Toplam Yatak Sayısı 256 yatak
+Toplam Yoğun Bakım Yatak Sayısı 34 yatak
+Toplam Ameliyathane Sayısı 14 adet
+1 numaralı Bina:
+Proje İnşaat Alanı 2.425 m?
+
+Proje Kat Sayısı
+
+Bodrum + Zemin + 2 Kat
+
+2 numaralı Bina:
+
+Proje İnşaat Alanı 2.577 m2
+
+Proje Kat Sayısı Bodrum + Zemin + 3 Kat
+Topiam Yatak Sayisi 19 Adet
+
+Hasta Yatak Sayısı 12 Adet
+
+Yoğun Bakım Yatak Sayısı 7 Adet
+
+3 numaralı Bina:
+
+Proje İnşaat Alanı 2.159 m?
+
+Proje Kat Sayısı
+
+Bodrum * Zemin * 3 Kat
+
+4 numaralı Bina:
+
+C Proje İnşaat Alanı 7.632 m?
+Proje Kat Sayısı Bodrum + Zemin + 5 Kat
+~< Toplam Yatak Sayısı 54 Adet
+Hasta Yatak Sayısı 54 Adet
+a = Poliklinik Sayısı 34 Adet
+Ameliyathane Sayısı 6 Adet
+7 numaralı Bina:
+Proje İnşaat Alanı 8.354 m?
+Proje Kat Sayısı Bodrum + Zemin + 5 Kat
+Toplam Yatak Sayısı 123 Adet
+Hasta Yatak Sayısı gil 96 Adet
+Yoğun Bakym Yatak Sayısı / 27 Adet
+Ameliy4thane Sayısı / 8 Adet
+arglı Bina:
+VAKIF YATIRIN
+Akat Mah. Ybu
+104 F218 Bi
+
+PBS 1901050067
+uman-dogrulama

@@ -1,0 +1,50 @@
+- Dağıtım listelerinin açıklandığı gün saat 12:00'ye kadar dağıtım listesine göre almayı
+hak ettikleri payın bedelini nakden ödeyebilirler. Bu durumda, teminata alınan
+kıymetler ve/veya dövizler üzerindeki bloke aynı gün kaldırılır.
+
+- Dağıtım listelerinin açıklandığı gün saat 12:00’ye kadar dağıtım listesine göre almayı
+hak ettikleri payın bedelini kısmen nakden ödeyebilirler. Bu durumda, bedeli
+ödenmeyen kısmın tahsil edilebilmesi için öncelikle talebi giren yatırımcının vadesiz
+hesabı kontrol edilerek varsa kalan bakiye tahsil edilecek, tahsilatın bu şekilde
+tamamlanamaması durumunda teminata alınan kıymetler bozdurulacaktır. Birden fazla
+kıymetin teminata konu olması durumunda, talep formunda seçilmiş olan kıymetler en
+likit olandan en az likit olana doğru sıralanarak bozdurulacaktır. Ancak ilgili talep
+formunda belirtilmek suretiyle, konsorsiyum üyesi aracı kurumlar ve acentelerin
+teminata alınan kıymetleri kendi belirleyecekleri sıra ile resen paraya çevirme ve
+bedelleri tahsil yetkisi saklıdır.
+
+Yurt İçi Bireysel Yatırımcılar'ın ve Grup Çalışanları'nın teminatlarının nakde dönüşümü ile
+ilgili riskler talebi giren aracı kuruma âittir.
+
+Konsorsiyum Üyeleri ile emir iletimine aracılık eden bankalar birbirlerinden farklı kıymetleri
+teminata kabul edebilirler. Konsorsiyum Üyeleri ve Emir İletimine Aracılık Eden Kuruluşların
+teminata kabul edecekleri kıymetler, işbu Izahname’nin 25.1.3.2 (c) maddesinde yer alan ilgili
+tabloda belirtilmektedir.
+
+Dağıtım listesinin onaylanması sonucunda almaya hak kazanılan payların bedelinin teminatını
+teşkil etmek üzere, mevcut kıymetlerini teminat göstererek talepte bulunan Yurt İçi Bireysel
+Yatırımcılar ve Grup Çalışanları, talep formunu imzaladıkları anda, taleplerini
+gerçekleştirebilmeleri için teminata alınan kıymetler üzerinde, hesabın bulunduğu
+Konsorsiyum Üyesi aracı kurum lehine rehin tesis edilir. Hak kazanılan pay bedellerinin
+\-A zamanında nakden ve defaten ödenmemesi halinde, teminat niteliğindeki kıymetler ve/veya
+dövizler, hiçbir yazılı ya da sözlü ihbar veya ihtara gerek olmaksızın ve başka bir işleme gerek
+a kalmaksızın, aracı kurum tarafından, yukarıdaki tabloda belirtilen “Teminat Bozumunda
+Uygulanacak Fiyat” üzerinden re'sen paraya çevirerek, almaya hak kazanılan pay bedelleri
+re'sen tahsil edilir. Bu kapsamda talepte bulunan yatırımcılar, talepte bulunulan aracı kurumu
+yetkilendirdiklerini ve bu yetkinin ifasından doğabilecek her türlü zararlardan ilgili aracı
+kurumun hiçbir şekilde sorumlu olmayacağını gayrikabili rücu kabul, beyan ve taahhüt etmiş
+
+olacaklardır.
+
+Her bir konsorsiyum üyesi, Kurul'un kredili menkul kıymet alımına ilişkin düzenlemeleri ve
+Kurul Karar Organı'nın i-SPK.45.4 (24/03/2022 tarihli ve 14/461 s.k.) ve i-SPK.45.5
+
+(16/06/2022 tarihli ve 32/917 s.k.) sayılı ilke kararları ile uyumlu olacak şekilde kendilerine
+<A kredi komitesi ile limit tahsis edilmesi uygun bulunan yatırımcıların, kredi limitleri dâhilinde
+
+kalmak kaydıyla, talep dahilinde yine SPK'nın anılan düzenlemelerinde belirtilen
+teminatlandırma ve özkaynak esasları çerçevesinde kredili başvurularını kabul edebilirler.
+Kredi, halka arz talebinin yapıldığı günden itibaren kullanılmış sayılacak ve ileil goer :
+başlamak üzere kredi faizi hesaplaması söz konusu olacaktır.
+
+Yüksek Başvurulu Yatırıcımcılar

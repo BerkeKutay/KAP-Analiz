@@ -1,0 +1,99 @@
+* Vadeli Mevduat Blokesi/Katılma Hesabı Blokesi
+— Avro
+
+* Vadeli Mevduat Blokesi /Katılma Hesabı Blokesi
+— Sterlin
+
+Dinamik Yatırım Menkul Değerler A.Ş.
+
+© Pay (BIST 30'da yer alan paylar)
+
+* DövizBlokesi-ABD Doları
+»s DövizBlokesi-Avro
+»s Döviz Blokesi -Sterlin
+
+Türkiye Garanti Bankası A.Ş.
+
+Garanti Yatırım Menkul Kıymetler A.Ş.
+
+© Para Piyasası Fonu (Sadece GPY1. Ve GPY 2.
+Para piyasası fonları kabul edilecektir.)
+
+| e Kısa Vadeli Borçlanma Araçları Fonu (sadece
+
+| GPY fon kabul edilecektir.)
+
+| e TLDİBS
+
+© Döviz Blokesi -ABD Doları
+
+» Döviz Blokesi -Avro
+
+»s Döviz Blokesi -Sterlin
+
+Gedik Yatırım Menkul Değerler A.Ş.
+
+e Para Piyasası Fonu
+
+|e Kısa Vadeli Borçlanma Araçları Fonu
+
+»s Kamu Borçlanma Araçları Fonu
+
+e Özel Sektör Borçlanma Araçları Fonu
+
+je TLDİBS
+
+—
+
+je Eurobond (T.C. Hazine ve Maliye Bakanlığı'nın
+ihraç ettiği)
+
+İs Özel Sektör Borçlanma Aracı (OSBA) (her aracı
+kurum sadece ihracına kendi aracılık ettiği ve
+Borsa İstanbul'da işlem görenleri kabul edebilir)
+
+Kira Sertifikası
+
+Hisse Senedi Fonu
+
+Değişken Fon
+
+Pay (BİST 30'da yer alan paylar)
+
+Döviz Blokesi -ABD Doları
+e Döviz Blokesi -Avro
+» Döviz Blokesi -Sterlin
+
+e TL Vadeli Mevduat/Katılma Hesabı
+
+© Vadeli Mevduat /Katılma Hesabı Blokesi - TL
+
+|e o Vadeli Mevduat Blokesi /Katılma Hesabı Blokesi
+-ABD Doları
+
+is o Vadeli Mevduat Blokesi/Katılma Hesabı Blokesi -
+
+Avro
+
+| Global Menkul Değerler A.Ş.
+
+» Para Piyasası Fonu
+» Kısa Vadeli Borçlanma Araçları Fonu
+/s* Kamu Borçlanma Araçları Fonu
+
+vE MARİN QO
+spe ğe *
+
+ehit typdres BAI. No: 3/ D = %6d3¢
+At si gooBogrulama Kesvid aoe
+
+Mdrsi oye 0894 0006 8180 0015
+
+e Özel Sektör Borçl: çları Fonu 5
+» TLDİBS 1 |
+
+Bee fara MENKUL Desem
+bd Anonğim Gal
+
+MADENCİLİK
+i ma Gbbf432c5cb

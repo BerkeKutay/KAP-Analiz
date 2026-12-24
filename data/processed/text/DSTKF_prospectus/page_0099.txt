@@ -1,0 +1,63 @@
+Sektörel Yoğunlaşma Riski
+
+Finansal aracın taraflarından birinin sözleşmeye bağlı yükümlülüğünü yerine getirmemesi
+nedeniyle Şirket'e finansal bir kayıp oluşturma riski, kredi riski olarak tanımlanmaktadır.
+Şirket, yalnızca kredi güvenilirliği olan taraflarla işlemlerini gerçekleştirme ve mümkün
+olduğu durumlarda, yeterli teminat elde etme yoluyla kredi riskini azaltmaya çalışmaktadır.
+Kredi riski, müşteriler için belirlenen sınırlar aracılığıyla kontrol edilmektedir. Faktoring
+alacakları, çeşitli sektörlere dağılmış, çok sayıda müşteriyi kapsamaktadır. Müşterilerin ticari
+alacak bakiyeleri üzerinden sürekli olarak kredi değerlendirilmeleri yapılmaktadır. Ayrıca
+Şirket, tahsil edilemeyen veya tahsil edilmeme olasılığı yüksek alacaklar için karşılık
+ayırmaktadır.
+
+10.3. İhraççının borçluluk durumu
+
+Şirket faktoring alacaklarının vadeleriyle uyumlu olması prensibiyle finansmanını da kısa
+vadeli kredilerle gerçekleştirmektedir. Şirket'in alınan kredilerinin tamamının vadesi 1 yıldan
+kısa ve teminatlı kredilerden oluşmaktadır.
+
+Şirket'in borçluluk durumu 30 Eylül 2024 tarihi itibarıyla aşağıdaki gibidir:
+
+Borçluluk Durumu — 30.09.2024 Tutar (Bin TL)
+Kısa vadeli yükümlülükler 14.986.428
+Garantili -
+Teminatlı -
+Garantisiz/Teminatsız 14.986.428
+Uzun vadeli yükümlülükler (uzun vadeli borçların kısa vadeli kısımları hariç) -
+Garantili =
+Teminatli =
+Garantisiz/Teminatsiz =
+Kısa ve Uzun Vadeli Yükümlülükler Toplamı 14.986.428
+Özkaynaklar 3.997.227
+Ödenmiş Sermaye 250.000
+Sermaye Yedekleri >
+Kâr veya Zararla Yeniden Sınıflandırılmayacak Birikmiş Diğer Kapsamlı Gelirler
+
+Z -2.275
+veya Giderler
+Kâr veya Zararla Yeniden Sınıflandırılacak Birikmiş Diğer Kapsamlı Gelirler veya -9.983
+Giderler .
+Kar Yedekleri 1.231.165
+Kar veya Zarar 2.528.320
+TOPLAM KAYNAKLAR 18.983.655
+Net Borçluluk Durumu— 30.09.2024 Tutar (TL)
+A. Nakit 193.291
+B. Nakit Benzerleri 3.767.703
+C. Alım Satım Amaçlı Finansal Varlıklar >
+D. Likidite (A+B+C) 3.960.994
+E. Kısa Vadeli Finansal Alacaklar >
+F. Kısa Vadeli Banka Kredileri 7.213.550
+G. Uzun Vadeli Banka Kredilerinin Kısa Vadeli Kısmı -
+H. Diğer Kısa Vadeli Finansal Borçlar 4.695.279
+IL. Kısa Vadeli Finansal Borçlar (F+G+H) 11.908.829
+J. Kısa Vadeli Net Finansal Borçluluk (I-E-D) 7.947.835
+K. Uzun Vadeli Banka Kredileri -ff
+L. Tahviller -#
+
+M. Diger Uzun Vadeli Krediler -¥
+N. Uzun Vadeli Finansal Borçluluk (K+L+M) -\
+
+~ ‘Ano: Si
+du: 697c2066- gag. -4243- 8182 -dd4 ec
+
+ps://spk.gov.tr/dokuman- “dogruk ulama

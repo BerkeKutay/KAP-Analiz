@@ -1,0 +1,15 @@
+TL | 31.12.2021 | 31.12.2022 | 31.12.2023 | 30.09.2024
+Ertelenmiş vergi varlığı | 309.688.101 | 167.146.725 | 581.488.422 | 506.963.042
+Ertelenmiş vergi yükümlülüğü (-) | (490.399.463) | (207.769.327) | (585.130.381) | (456.946.666)
+Toplam | (180.711.362) | (40.622.602) | (3.641.959) | 50.016.376
+ÖZKAYNAKLAR-TL | 31.12.2021 | 31.12.2022 | 31.12.2023 | 30.09.2024
+Ödenmiş sermaye | 56.576.681 | 56.576.681 | 56.576.681 | 1.000.000.000
+Sermaye düzeltme farkları | 449.728.044 | 449.728.044 | 449.728.044 | 462.162.329
+Ortak kontrole tabi işletmelerin birleşme etkisi | (588.730.992) | - | (247.876.981) | (247.876.981)
+Pay sahiplerinin ilave sermaye katkıları | - | - | 28.935.861 | -
+Kar veya zararda yeniden sınıflandırılmayacak birikmiş diğer kapsamlı gelirler veya (giderler) | 55.569.288 | 59.852.250 | 426.615.533 | 417.355.900
+Kar veya zararda yeniden sınıflandırılacak birikmiş diğer kapsamlı gelirler ve (giderler) | (29.292.780) | (33.772.208) | (79.427.396) | (195.459.696)
+Kardan ayrılan kısıtlanmış yedekler | 56.754.878 | 66.568.552 | 66.335.853 | 66.241.027
+Geçmiş yıllar karları / (zararları) | 267.705.422 | 56.910.051 | 136.237.556 | 246.814.749
+Net dönem karı / (zararı) | 488.544.925 | 59.528.864 | 958.387.388 | 218.094.711
+TOPLAM ÖZKAYNAKLAR | 756.855.466 | 715.392.234 | 1.795.512.539 | 1.967.332.039

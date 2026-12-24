@@ -1,0 +1,14 @@
+Uzun Vadeli Yükümlülükler/Toplam Varlıklar | 0,13 | 0,06 | 0,12 | 0,10
+Özkaynaklar/Toplam Varlıklar | 0,12 | 0,11 | 0,19 | 0,22
+Alacak Devir Gün Sayısı (Ortalama Ticari Alacaklar/Net Satışlar*365) | 32 | 33 | 35 | 30
+Stok Devir Gün Sayısı (Ortalama Stoklar/Satışların Maliyeti*365) | 110 | 111 | 139 | 158
+Borç Devir Gün Sayısı (Ortalama Ticari Borçlar/Satışların Maliyeti*365) | 46 | 34 | 38 | 43
+
+Gelir Tablosu (TL.) | Bağımsız Denetimden Geçmiş | Bağımsız Denetimden Geçmiş | 2022/ 2021 (%) Değ.) | Bağımsız Denetimden Geçmiş | 2023/ 2022 (%) Değ.) | Bağımsız Denetimden Geçmiş | Bağımsız Denetimden Geçmiş | 2024/ 2023 (%) Değ.)
+Gelir Tablosu (TL.) | 31.12.2021 | 31.12.2022 | 2022/ 2021 (%) Değ.) | 31.12.2023 | 2023/ 2022 (%) Değ.) | 30.09.2023 | 30.09.2024 | 2024/ 2023 (%) Değ.)
+Hasılat | 13.001.703.325 | 11.001.747.548 | -15,4 | 12.190.324.942 | 10,8 | 5.063.080.775 | 9.672.191.674 | 91,0
+Satışların maliyeti | (10.835.135.474) | (10.063.226.917) | -7,1 | (10.626.973.487) | 5,6 | (4.604.700.537) | (8.400.832.219) | 82,4
+BRÜT KAR/ZARAR | 2.166.567.851 | 938.520.631 | -56,7 | 1.563.351.455 | 66,6 | 458.380.238 | 1.271.359.455 | 177,4
+Pazarlama, Satış ve Dağıtım Giderleri (-) | (252.597.411) | (312.182.535) | 23,6 | (285.685.483) | -8,5 | (169.780.908) | (146.318.469) | -13,8
+Genel Yönetim Giderleri (-) | (271.630.346) | (308.950.399) | 13,7 | (348.788.626) | 12,9 | (263.078.695) | (328.202.900) | 24,8
+Esas Faaliyetlerden Diğer Gelirler | 972.869.212 | 493.231.955 | -49,3 | 409.471.143 | -17,0 | 331.632.665 | 522.405.704 | 57,5

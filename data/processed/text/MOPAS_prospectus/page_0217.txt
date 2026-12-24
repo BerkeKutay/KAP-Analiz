@@ -1,0 +1,57 @@
+24. İHRAÇ VE HALKA ARZ EDİLECEK PAYLARA İLİŞKİN BİLGİLER
+
+24.1, İhraç edilecek ve/veya borsada işlem görecek payların ISIN (uluslararası menkul
+kıymet tanımlama numarası) veya başka benzer tanımlama kodu bilgisi dahil tür ye
+gruplarma ilişkin bilgi:
+
+Halka arz edilecek payların nominal değerleri toplamı 57.330.000 TL olup 43.000.000 TL'lik
+kısmı, İhraççının sermayesinin mevcut ortakların yeni pay alma haklarının tamamen
+kısıtlanması suretiyle 230.000.000 TL'den 273.000.000 TL’ye artınlacaktır. Kalan 14.330.000
+
+TL nominal değerli kısım ise İhraççının mevcut ortakları tarafından ortak satışı yoluyla halka
+arz edilecektir.
+
+Pay
+Sayısının | Bir
+Nama / Grup Payın
+Grubu | Hamiline | İmtiyazlar Pay Sayısı Pay | Nominal| Toplam (TL) e
+Olduğu Sayısına | Değeri °
+Oram (TL)
+_ (%) : :
+B | Hamiline | Yoktur. | 57.330.000) 24,04 1,00 57.330.000) 21,00
+| Ni Toplam a, _ | S7330.600|
+
+Halka arz edilecek 57.330.000 TL nominal değerli B grubu hamiline yazılı payların halka arz
+sonrası oluşacak 238.500.000 TL'lik B grubu paylar içindeki payı %24,04 olurken, halka arz
+sonrası oluşacak 273.000.000 TL'lik Şirket sermayesine oranı 942 1,00 olacaktır.
+
+Sermaye Artırımı Yoluyla Halka Arz Edilecek Paylar
+
+| Pay Bir
+Nama / Sayısının | Payın -
+Grubu | Hamiline | İmtiyazlar | Pay Sayısı Grup Pay | Nominal | Toplam (TL) Sermayey N
+mi Oranı (%)
+| Olduğu Sayısına | Değeri
+Oranı (%) | (TL)
+B Hamiline | Yoktur. | 43.000.000 18,03 1.00 43.000.000 15,75
+| Toplam 43.000.000 | :
+
+Sermaye artırımı yoluyla halka arz edilecek 43.000.000 TL nominal değerli B grubu hamiline
+yazılı payların halka arz sonrası oluşacak 238.500.000 TL'lik B grubu paylar içindeki payı
+%18,03 olurken, halka arz sonrası oluşacak 273.000.000 TL'lik Şirket sermayesine oram
+“015,75 olacaktır.
+
+Ortak Satışı Yoluyla Halka Arz Edilecek Paylar
+
+Pay | Bir
+Nama / Sayısının Payın
+Grubu | Hamiline İmtiyazlar Pay Sayısı Grup Pay Nominal Top a Sormayey o
+7 Olduğu Sayısına | Değeri (TL) ram (%)
+| Oranı (96) | (TL)
+4 B | Hamiline | Yoktur. (14.330.000 601 100, 14330000( o 5.25
+Toplam | 14.330.000
+
+.
+, Ortak satışı yoluyla halka arz edilecek 14.330.000 TL nominal değerli B grubu hamilit
+payların halka arz sonrası oluşacak 238.500.000 TL'lik B grubu paylar içindeki pay’
+217

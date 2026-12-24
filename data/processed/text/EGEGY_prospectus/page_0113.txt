@@ -1,0 +1,59 @@
+Şirketin kar marjları projeye göre farklılık gösterebilmekte olup, dönemler arasındaki marjlarda
+görülen değişimin temel nedeni, ilgili dönemlerde teslim edilen gayrimenkullerin farklı
+projelerde yer almasından kaynaklanmaktadır.
+
+10.2.3. İhraççının, izahnamede yer alması gereken finansal tablo dönemleri itibariyle
+meydana gelen faaliyetlerini doğrudan veya dolaylı olarak önemli derecede etkilemiş veya
+etkileyebilecek kamusal, ekonomik, finansal veya parasal politikalar hakkında bilgiler:
+Türkiye'nin GSYH düzeyi, kişi başına milli gelir, harcama düzeyi, nüfus artışı, kentleşme,
+demografik ve sosyal eğilimler, enflasyon oranları, faiz oranları, tüketici talebi, kurlar gibi
+faktörler Türkiye gayrimenkul ve inşaat sektörünü, dolayısıyla da Şirketi etkileyebilmektedir.
+Bu faktörler dışında Şirketi doğrudan etkilemiş bir faktör bulunmamaktadır.
+
+10.3. İhraççı'nın borçluluk durumu
+
+| (TL) 30.09.2024
+Borçluluk Durumu
+Kısa vadeli yükümlülükler 1.001.812.821
+i Garantili
+Teminatlı
+Garantisiz/Teminatsiz 1.001.812.821 |
+Uzun vadeli yükümlülükler (uzun vadeli borçların kısa vadeli
+kısımları hariç) 3.515.246.991
+Garantili
+! Teminatlı
+|  Garantisiz/Teminatsız Ni 3.515.246.991
+Kısa ve Uzun Vadeli Yükümlülükler Toplamı 4.517.059.812
+| Özkaynaklar 159.870.470
+Ödenmiş/çıkarılmış sermaye 157.800.000
+TOPLAM KAYNAKLAR 4.676.930.282
+Net Borçluluk Durumu
+A. Nakit 132.845.219
+
+B. Nakit Benzerleri -
+C. Alım Satım Amaçlı Finansal Varlıklar a,
+132.845.219
+
+D. Likidite (A+B+C) ıı
+E. Kısa Vadeli Finansal Alacaklar |
+F. Kisa Vadeli Banka Kredileri :
+G. Uzun Vadeli Finansal Borçların Kısa Vadeli Kısmı 287.794.185
+H. Diğer Kısa Vadeli Finansal Borçlar -
+I. Kısa Vadeli Finansal Borçlar (F+G+H) 287.794.185
+J. Kısa Vadeli Net Finansal Borçluluk (I-E-D) 154.948.966
+K. Uzun Vadeli Finansal Borçlar 55.163.236
+| L. Tahviller -
+| M. Diğer Uzun Vadeli Krediler —— 1 — :
+IN. Uzun Vadeli Finansal Borçluluk (K+L+M) _ __55.163.236
+
+|
+O. Net Finansal Borçluluk (J+N) | 210.112.202 |
+
+PDI KY
+
+Me MENKUL DEY
+
+x 0216 4676455
+50581454
+
+Doğrulama gar aah dgqcd0ecTD

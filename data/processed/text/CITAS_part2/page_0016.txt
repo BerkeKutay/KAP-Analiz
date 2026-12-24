@@ -1,0 +1,118 @@
+Çitlekçi Mağazacılık  
+Gıda A.Ş. 
+Tunçlar Yatırım  
+Holding A.Ş. 
+Tera Yatırım  
+Menkul Değerler A.Ş.  
+134 
+F. Nakit ve Nakit Benzerleri Üzerindeki Enflasyon Etkisi 
+-84.575.380 
+-143.340.026 -51.759.356 
+-57.002.263 
+-45.808.924 
+ 
+ 
+ 
+ 
+ 
+ 
+Dönem Sonu Nakit ve Nakit Benzerleri (A+B+C+D+E+F) 
+304.431.107 
+241.521.399 461.453.386 501.972.972 
+457.491.295 
+11.3. Fon durumu ve borçlanma ihtiyacı hakkında değerlendirme: 
+Şirket’in 01.01.2023 – 31.12.2023, 01.01.2024 – 31.12.2024, 01.01.2025 – 31.12.2025 ve 
+01.01.2026 – 31.03.2026 dönemlerine ait özel bağımsız denetimden geçmiş fon durum ve net 
+borçluluk tablosu aşağıdaki şekildedir. 
+TL 
+31.12.2023 
+31.12.2024 
+31.12.2025 
+31.03.2026 
+Finansal Borçlar 
+258.412.980 
+241.386.987 
+480.385.286 
+649.510.023 
+Nakit ve Nakit Benzerleri (-) 
+-304.431.107 
+-241.521.399 
+-501.972.972 
+-457.491.295 
+Net Finansal Borçlar 
+-46.018.127 
+-134.412 
+-21.587.686 
+192.018.728 
+Özkaynaklar 
+3.265.459.187 
+3.540.736.128 
+4.482.961.553 
+5.041.413.750 
+Özkaynaklar - Net Finansal Borçlar 
+3.311.477.314 
+3.540.870.540 
+4.504.549.239 
+4.849.395.022 
+Net Finansal Borçlar/Özkaynaklar 
+-1,41% 
+0,00% 
+-0,48% 
+3,81% 
+Kaynak: Bağımsız Denetim Raporu 
+11.4. İşletme sermayesi beyanı: 
+Şirket’in 31.03.2026 tarihi itibarıyla net işletme sermayesi 1.151.412.303 TL olup İzahname 
+tarihinden itibaren en az 12 aylık bir dönem için yeterli işletme sermayesi bulunmaktadır. Şirket’in 
+İzahname’ye konu finansal tablo dönemleri itibarıyla net işletme sermayesi aşağıdaki tabloda 
+gösterildiği şekildedir. 
+TL 
+31.12.2023 
+31.12.2024 
+31.12.2025 
+31.03.2026 
+A- Toplam Dönen Varlıklar  
+1.984.022.758 
+1.352.183.121 
+2.098.459.466 
+1.836.973.817 
+B-Toplam Kısa Vadeli Yükümlülükler  
+1.060.601.717 
+649.373.043 
+961.226.849 
+685.561.514 
+A-B Net İşletme Sermayesi  
+923.421.041 
+702.810.078 
+1.137.232.617 
+1.151.412.303 
+11.5. Faaliyetlerini doğrudan veya dolaylı olarak önemli derecede etkilemiş veya 
+etkileyebilecek fon kaynaklarının kullanımına ilişkin sınırlamalar hakkında bilgi: 
+Şirket’in, faaliyetlerini doğrudan veya dolaylı olarak önemli derecede etkilemiş veya 
+etkileyebilecek fon kaynaklarının kullanımına ilişkin bir sınırlama mevcut değildir. İşbu 
+İzahname’ye konu finansal tablo tarihleri itibarıyla Şirket’in teminat, rehin, ipotek, kefalet 
+pozisyonuna ilişkin tablolar aşağıdaki şekildedir. 
+Verilen Teminat, Rehin, İpotekler (TRİ) (TL) 
+31.12.2023 
+31.12.2024 
+31.12.2025 
+31.03.2026 
+Kendi tüzel kişiliği adına vermiş olduğu TRİ'lerin toplam 
+tutarı 
+12.221.767 
+53.416.296 
+89.648.253 
+81.995.485 
+TOPLAM 
+12.221.767 
+53.416.296 
+89.648.253 
+81.995.485 
+Kaynak: Bağımsız Denetim Raporu 
+11.6. Yönetim kurulunca karara bağlanmış olan planlanan yatırımlar ile finansal kiralama 
+yolu ile edinilmiş bulunanlar dahil olmak üzere mevcut ve edinilmesi planlanan önemli maddi 
+duran varlıklar için öngörülen fon kaynakları hakkında bilgi: 
+İzahname tarihi itibarıyla Şirket’in tamamlanmış olan yatırımlarından olan Ankara Merkez Depo 
+yatırımının temel amacı Şirket’in depolama ve sevkiyat hacmini arttırmaktır.  
+Şirket, Türkiye geneli açılmış ve açılacak olan mağazalarına daha hızlı sevkiyat ve taşıma yapmak 
+adına kapalı alanı 6.000 m2 olan Ankara Merkez Deposu 02.01.2035 tarihine kadar kiralamıştır. 
+Anılan bu yatırım ile Şirket’in kuruyemiş ve sarf malzeme depolama hacminin artırılması

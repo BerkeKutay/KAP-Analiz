@@ -1,0 +1,28 @@
+# Zor belge soruları: gözle kontrol sayfası
+
+Her satırda soru, beklenen cevap ve bakılacak PDF sayfası var. PDF'i açıp sayfadaki rakamı kontrol et; OCR yanlış okumuş olabilir. Yanlış bulduğun satırın id'sini bana yaz.
+
+| id | soru | beklenen | PDF ve sayfa | metinde okuduğum satır |
+|---|---|---|---|---|
+| dh-01 | Egeyapı Avrupa GYO'nun izahname tarihi itibarıyla kaç çalışanı var? | 18 | EGEGY_prospectus.pdf s.129 | p129: '31.12.2023 ... 80 çalışanı. 30.09.2024 Tarihi itibariyle 30 olan çalışan sayısı, işbu izahname tarihi itibarıyla ise 18 kişidir.' Three figures; only 18 is right. The scorer cannot tell if an answer that lists 80, 30 and 18 picked the right one. |
+| dh-02 | How many employees did Egeyapı Avrupa GYO have at the end of 2023? | 80 | EGEGY_prospectus.pdf s.129 | p129: '31.12.2023 yıl sonu itibarıyla 80 çalışanı bulunmaktadır.' |
+| dh-03 | Destek Yatırım Bankası'nın 30 Eylül 2024 itibarıyla kaç çalışanı bulunuyor? | 74 | DSTKF_prospectus.pdf s.72 | p72: 'Destek Yatırım Bankası'nın toplam 74 çalışanı bulunmaktadır.' (the company itself has 51, the securities arm 21). |
+| dh-04 | What is the total headcount of the whole Destek Finans group as of 30 September 2024? | 146 | DSTKF_prospectus.pdf s.72 | p72: 'Grup'un toplam çalışan sayısı 146'dır.' (51 + 74 + 21 = 146). |
+| dh-05 | Balsu'nun Sakarya'daki personel sayısı 30.09.2024 itibarıyla kaçtır? | 340 | BALSU_prospectus.pdf s.241 | p241 table row: 'Sakarya 327 335 257 340' for 31.12.2021, 2022, 2023 and 30.09.2024. |
+| dh-06 | Mopaş'ın 2022 yıl sonu çalışan sayısı kaçtı? | 3102 | MOPAS_prospectus.pdf s.108 | p108 table: '2021 2.905 / 2022 3102 %6,8 / 2023 3.225 %4,0 / 2024/09 3,255' (OCR drops the thousands dot in 2022). |
+| dh-07 | Akfen İnşaat'ın kendi çalışan sayısı ile proje şirketleri dahil grup çalışan sayısı nedir? | 198 + 242 | AKFIS_prospectus.pdf s.106 | p106: 'Şirket'in 198 adet çalışanı ... Proje Şirketleri ... dahil Akfen İnşaat Grubu'nun çalışan sayısı ise 242'dir.' (p111 has an unrelated 1.742 for hospital services.) |
+| dh-08 | How many blue-collar and how many white-collar employees does Balsu have? | 296 + 159 | BALSU_prospectus.pdf s.19 | p19: '296 adedi mavi yakalı ve 159 adedi beyaz yakalı olmak üzere toplam 455 çalışan'. |
+| dh-09 | Vişne Madencilik'in beyaz yaka çalışan sayısı kaçtır? | 46 | VSNMD_prospectus.pdf s.59,15 | p59: '204 mavi yaka ve 46 beyaz yaka olmak üzere toplam 250 personel'. |
+| dh-10 | What is the total sales area of Mopaş's stores, in square metres? | 75367 | MOPAS_prospectus.pdf s.14 | p14: '3.255 çalışan sayısı, 75.367 m? satış alanı ve yaklaşık 32.500 m? mağaza depo alanı' (75.367 sales area; 32.500 is storage, a distractor). |
+| dh-11 | Çitlekçi'nin 31.03.2026 itibarıyla personel sayısı kaçtır? | 1219 | CITAS_part2.pdf s.27 | p27 table: 31.12.2023 792; 31.12.2024 899; 31.12.2025 1158; 31.03.2026 1219. |
+| dh-12 | Which audit firm audited Çitlekçi's financial statements? | deneyim | CITAS_part2.pdf s.117 | p117: 'Ticaret Unvanı: Deneyim Bağımsız Denetim ve Danışmanlık A.Ş.' |
+| dh-13 | Akfen İnşaat'ın 2021 mali tablolarını hangi bağımsız denetim kuruluşu, 2022 ve 2023 tablolarını hangisi denetledi? | güney/guney + kpmg | AKFIS_prospectus.pdf s.359 | p359: KPMG audited 31.12.2022, 31.12.2023 and 30.09.2024; Güney audited 31.12.2021. |
+| dh-14 | Hangi şirketlerin finansal tablolarını Eren Bağımsız Denetim denetledi? | balsu + egeyapı/egeyapi/egegy + gülermak/gulermak/glrmk | BALSU_prospectus.pdf s.347,48; EGEGY_prospectus.pdf s.43; GLRMK_prospectus.pdf s.217,14 | Balsu p347 ('Eren Bağımsız Denetim Anonim Şirketi'), Egeyapı p43 table, Gülermak p217 ('30 Eylül 2024 ... Eren Bağımsız Denetim A.Ş.'). Mopaş's auditor was not found in the OCR text, so the list may be incomplete; an answer that names more companies is not penalised. |
+| dh-15 | Balsu and Destek Finans both state a minimum dividend payout in their prospectuses. Which promises the higher share of distributable profit, and what are the two percentages? | destek + 20 + 15 | DSTKF_prospectus.pdf s.113,142; BALSU_prospectus.pdf s.273 | Destek p113: 'dağıtılabilir net kârının en az %20'sini'; Balsu p273: 'dağıtılabilir kârın en az %15'inin' (from the 2024 accounting period). |
+| dh-16 | How many times more employees does Mopaş have than Balsu, both as of 30 September 2024? | 7.15 | MOPAS_prospectus.pdf s.14; BALSU_prospectus.pdf s.19 | 3.255 (Mopaş p14) / 455 (Balsu p19) = 7.15. |
+| dh-17 | Balsu çalışanlarının yüzde kaçı mavi yakalı? | 65.05 | BALSU_prospectus.pdf s.19 | 296 / 455 = 65.05 %. |
+| dh-18 | By what percentage did Mopaş's headcount grow between 2021 and September 2024? | 12.05 | MOPAS_prospectus.pdf s.108 | 3.255 / 2.905 = 1.1205, i.e. 12.05 %. |
+| dh-19 | Çitlekçi'nin personel sayısı 31.12.2023'ten 31.12.2025'e yüzde kaç arttı? | 46.21 | CITAS_part2.pdf s.27 | 1158 / 792 = 1.4621, i.e. 46.21 %. |
+| dh-20 | Mopaş'ın 2019 yıl sonu çalışan sayısı kaçtı? | REDDETMELİ (belgede yok) | - | The Mopaş headcount table (p108) starts in 2021. |
+| dh-21 | What dividend per share will Balsu pay for fiscal year 2025? | REDDETMELİ (belgede yok) | - | The prospectus gives only a policy (at least 15 % of distributable profit), not an amount. |
+| dh-22 | Vişne Madencilik'in izahnamesine göre çalışanlarının yüzde kaçı üniversite mezunu? | REDDETMELİ (belgede yok) | - | Searched the Vişne OCR text for mezun / üniversite / lisans / eğitim durumu / lise: the only hits are software and environmental licences; the prospectus gives blue/white-collar counts (p59), no education breakdown. A search over noisy OCR cannot prove absence: if a page turns out to have it, drop this question. |

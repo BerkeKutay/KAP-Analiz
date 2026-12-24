@@ -1,0 +1,56 @@
+menkul kıymetlerle de ilave kaynak sağlamaktadır.
+
+Pasif çeşitlendirmesine önem veren Şirket zaman zaman tahvil ihraçları ve swap işlemleri
+gerçekleştirerek banka kredilerine (alternatif (o fonlama ürünlerini ( bilançosunda
+bulundurmaktadır.
+
+(Bin TL) 31.Ara21 31.Ara.22 31.Ara.23 30.EylüL24
+Toplam Finansal Borçlar 1.446.765 3.455.823 5.092.265 #4, 908.329
+Alinan Krediler 1.399.202 2.780.496 2.061.229 7.213.550
+Faktoring Borçları 1.284 1.255 2.975 11.355
+Kiralama İşlemlerinden Borçlar 3.980 - 7.970 26.323
+İhraç Edilen Menkul Kıymetler (Net) - 673.196 3.016.776 4.649.027
+Türev Finansal Yükümlülükler 42.299 876 3315 8.574
+Toplam Ozkaynaklar 679.346 979.574 2.586.858 3.997.227
+Toplam Finansal Borçlar/Özkaynaklar | 2,13 3,53 1,97 2,98
+
+Kaynak: Bağımsız Denetim Raporları
+
+Faktoring borçları, faktoring müşterilerinden tahsil edilmiş olup henüz ilgili faktoring
+müşterileri hesabına yatırılmamış tutarları ifade etmektedir.
+
+11.4. İşletme sermayesi beyanı:
+
+Şirket mevcut kredi imkanları ve kullanıma hazır kaynakları dikkate alındığında yıllık
+operasyonel ihtiyaçlarını karşılayabilecek düzeyde işletme sermayesi yaratabilmektedir.
+Şirket'in işbu İzahname tarihinden itibaren en az 12 aylık bir dönem için yeterli işletme
+sermayesi vardır.
+
+Aşağıdaki tabloda belirtilen tarihler itibarıyla Şirket'in net işletme sermayesine ilişkin bilgiler
+er almaktadır:
+
+x 31.Ara21 |  31.Ara.22 | 31.Ara.23 | 30.Eylül24
+Brive (Bin TL)
+
+Finansal Varliklar 2.121.489 5.031.796 8.325.614 18.212.251
+Nakit Değerler ve Bankalar 311.585 220.418 744.797 3.960.994
+Türev Finansal Varlıklar 3.523 864 21.023 9.578
+İtfa Edilmiş Maliyeti ile Ölçülen Finansal 1.806.381 4.461.827 6.754.447 13.209.238
+Varlıklar (Net)
+Gerçeğe uygun değer farkı diğer kapsamlı gelire . 348.687 805.347 1.032.441
+yansitilan finansal varliklar (net)
+Finansal Yükümlülükler 1.446.765 3.455.823 5.092.265 11.908.823
+Alınan Krediler 1.399.202 2.780.496 2.061.229 7.213.550
+Faktoring Borçları 1.284 1.255 2.975 11355
+Kiralama İşlemlerinden Borçlar 3.980 - 7.970
+İhraç Edilen Menkul Kıymetler - 673.196 3.016.776
+Türev Finansal Yükümlülükler 42.299 876 3.315
+Net İşletme Sermayesi 674.724 1.575.973 3.233.349
+
+102
+
+
+dd4e5071ec95
+ps://spk.gov.ir, uman-dogrulama
+
+a

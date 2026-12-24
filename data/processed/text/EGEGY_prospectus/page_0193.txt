@@ -1,0 +1,65 @@
+25.2.4. Talepte bulunan yatırımcılara, halka arzdan aldıkları kesinleşmiş pay miktarının
+bildirilme süreci hakkında bilgi
+Halka arzda talepte bulunan yatırımcılar, dağıtım listelerinin onaylandığı günü takip eden iş günü
+talepte bulundukları Konsorsiyum Uyesi’ne başvurarak halka arzdan aldıkları kesinleşmiş pay
+miktarını öğrenebilirler. Ayrıca, halka arz sonuçları, Sermaye Piyasası Kurulu'nun II-5.2 sayılı
+Sermaye Piyasası Araçlarının Satışı Tebliği'nde yer alan esaslar çerçevesinde dağıtımın
+kesinleştiği günü takip eden iki iş günü içerisinde Kurul'un özel durumların kamuya
+açıklanmasına ilişkin düzenlemeleri uyarınca kamuya duyurulur.
+
+25.2.5. Ek satış işlemlerine ilişkin bilgi
+
+Yoktur.
+
+25.3. Payların fiyatının tespitine ilişkin bilgi
+25.3.1. 1 TL nominal değerli bir payın satış fiyatı ile talepte bulunan yatırımcının
+katlanacağı maliyetler hakkında bilgi
+Bir payın nominal değeri 1 TL (bir Türk Lirası) olup, 1 TL (bir Türk Lirası) nominal değerdeki
+1 (bir) adet payın satış fiyatı 15,00 TL (OnBeşTürkLirası) olarak belirlenmiştir.
+Halk Yatırım'ın komisyon bedeli ve BSMV maliyeti haricinde halka arzda talepte bulunan
+yatırımcılardan talep edeceği komisyon ve benzeri giderler aşağıdaki tabloda gösterilmiş olup,
+diğer yetkili kuruluşlar tarafından talep edilebilecek ücret ve benzeri komisyonlara ilişkin
+bilgilerin yatırımcıların hesabının bulunduğu yetkili kuruluştan öğrenilmesi gerekmektedir.
+
+Doğrulama Kedi. Dad teda, aab-31aac20ec7b?2
+
+gov
+
+uman-dogrulama
+
+MENKUL DEGE
+
+f]
+
+Sermiye Yatırımcının
+Hesap Be fe Baska Araci Dango
+Kurum Açma MKK'ya Kuruluştaki EFT Ücreti Ver 8 Diger
+Ucreti ihn Hesabina gi
+Ücreti Virman Ücreti
+MKK MKK MKK Tarifesi Takasbank Yoktur. İşlemlere ait
+HALK Tarifesi / Tarifesi Üyelerarası Tarifesi Düzenleyici
+YATIRIM Hesap 1,3811 TL+ | Menkul Virman Yüzbinde kuruluş
+MENKUL Açma BSMV Transferi 5+BSMV Asgari masrafları
+DEĞERLER | 9,3922 TL 6,9060 TL * 15 TL #BSMV alınmaktadır
+AS. +BSMV BSMV
+Al CAPITAL
+YATIRIM
+MENKUL - - - - - -
+DEGERLER
+AS
+AHLATCI ue . Me
+aldığı nın + 3, ,,
+YATIRIM ücretler aldığı ücretler MKK nın aldığı MKK nın aldığı MKK nın aldığı
+MENKUL aynen aynen ücretler aynen ücretler aynen - ücretler aynen
+DEĞERLER yansıtılır. yansıtılır. yansıtılır. yansıtılır. yansıtılır.
+AS.
+AK YATIRIM
+MENKUL 13,81 TL+ %0,5 (min. 14
+DEGERLER BSMV TL+BSMV,
+AS. Yoktur Yoktur Gişlem sayısı max. 78 Yoktur Yoktur
+$ yı
+üzerinden) TL+BSMV
+ALB YATIRIM
+MENKUL 10,00 TL
+DEGERLER Yoktur Yoktur İşlem başına) Yoktur Yoktur
+A.Ş.

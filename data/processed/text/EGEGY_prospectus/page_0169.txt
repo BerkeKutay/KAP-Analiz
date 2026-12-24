@@ -1,0 +1,76 @@
+Yurt İçi Yüksek Başvurulu Yatırımcılar için oransal dağıtım yöntemi kullanılacağından Kurul
+Karar Organı'nın i-SPK. 128.23 (19/09/2024 tarih ve 1508 s.k.) sayılı İlke Kararı uyarınca talepte
+bulunulan tutarın tamamı kadar nakit ve/veya %120’si oranında BİST 30 endeksinde yer alan
+pay teminatı gösterilmesi gerekmektedir.
+
+Teminat Tutarı = Talep Bedeli / Teminat katsayısı ilgili kıymet için tabloda belirtilen teminat
+
+katsayısı
+; Teminat Teminata Alımda Teminat Bozumunda
+Teminata’Abnacak Kıymet Katsayısı Uygulanacak Fiyat Uygulanacak Fiyat
+Para Piyasası Fonu 97 Fonun o gün için fon kurucusu tarafından | Fonun o gün için fon
+açıklanan alış fiyatı kurucusu tarafından
+açıklanan alış fiyatı
+Özel Sektör Borçlanma Araçları 490 Fonun o gün için fon kurucusu tarafından | Fonun o gün için fon
+Fonu | açıklanan alış fiyatı kurucusu tarafından
+| açıklanan alış fiyatı
+Kısa Vadeli Borçlanma Araçları 97 Fonun o gün için fon kurucusu tarafından | Fonun o gün için fon
+Fonu açıklanan alış fiyatı kurucusu tarafından
+açıklanan alış fiyatı
+Kamu Borçlanma Araçları Fonu %90 Fonun o gün için fon kurucusu tarafından | Fonun o gün için fon
+açıklanan alış fiyatı kurucusu tarafından
+açıklanan alış fiyatı
+Döviz (ABD Doları, Avro, 90 Döviz teminatında her bir konsorsiyum | Döviz teminatında her bir
+İngiliz Sterlini) üyesinin çalıştığı bankanın söz konusu | konsorsiyum üyesinin
+yabancı para için ilk açıkladığı döviz alış | çalıştığı bankanın anlık
+gişe kuru (küsuratlı döviz tutarları bir ve | döviz alış gişe Okuru
+katları şeklinde yukarı yuvarlanacaktır.) (küsuratlı döviz tutarları bir
+ve katları şeklinde yukarı
+| yuvarlanacaktır. )
+TL DİBS 495 Her bir konsorsiyum üyesinin ilgili ginde | DİBS'lerde oo her o bir
+açıkladığı ilk gösterge alış fiyatı konsorsiyum üyesinin
+çalıştığı bankanin ilgili
+gündeki işlem anındaki cari
+li A, alış fiyatı N
+Eurobond (T.C. Hazinesi'nin 995 Bloomberg elektronik alım-satım | Bloomberg elektronik alım-
+ihraç ettiği) ekranında her bir konsorsiyum üyesi | satım Oekranında (o fiyat
+bankanın gördüğü en az üç işlem | sağlayıcıların verdiği işlem
+yapılabilir fiyat sağlayıcısının ortalama | yapılabilir cari piyasa fiyatı
+| fiyatı dikkate alınacaktır. kullanılacaktır.
+ÖSBA (Her aracı kurum sadece 085 BIST Borçlanma Araçları Kesin Alım | BIST Borçlanma Araçları
+ihracına kendi aracılık ettiği ve Satım Pazarında oluşan son işgünü | Kesin Alım Satım
+BİAŞ”ta işlem gören OSBA’lart ağırlıklı ortalama fiyatı Pazarında oluşan son cari
+teminata konu edebilir. ) — piyasa fiyatı
+Kira Sertifikası (Her aracı Y85 | Kira Sertifikalarında, Borsa İstanbul | Kira Sertifikalarında, Borsa
+kurum sadece ihracına kendi | Borçlanma Araçları Piyasası Kesin Alım | İstanbul Borçlanma
+aracılık ettiği ve BIAS’ta işlem | Satım Pazarı'nda oluşan son iş günü | Araçları Piyasası Kesin
+gören Kira Sertifikaları'nı ağırlıklı ortalama fiyatı Alım Satım Pazarı'nda
+teminata konu edebilir.) oluşan o günkü ortalama
+fiyat/islem geçmemişse son
+iş günü ağırlıklı ortalama
+fiyatı |
+Hisse Senedi Yoğun Fon %90 Fonun o gün için fon kurucusu tarafından | Fonun o gün için fon |
+açıklanan alış fiyatı kurucusu tarafından
+açıklanan alış fiyatı
+Kira o Sertifikaları (o Katılım %90 Fonun o gün için fon kurucusu tarafından | Fonun o gün için fon
+Fonları açıklanan alış fiyatı kurucusu tarafından |
+| | açıklanan alış fiyatı
+Değişken Fon %90 Fonun o gün için fon kurucusu tarafından | Fonun o gün için fon
+açıklanan alış fiyatı kurucusu tarafın
+| açıklanan alış fiyatı
+Pay (BİST 30'da yer alan paylar 90 BIST Pay Piyasası'nda oluşan son iş günü | BİST Pay Piy
+
+teminata konu olabilir)
+
+ağırlıklı ortalama fiyatı
+
+| oluşan cari piygsg
+
+Ae/Uskudar/!
+$8 18 Fox:c
+
+MENKULD
+
+Doulas ody ol ayapez0ee2
+
+ALKYAY

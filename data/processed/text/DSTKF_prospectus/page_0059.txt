@@ -1,0 +1,57 @@
+verilerin işlenme şartlarının tamamen ortadan kalkması halinde, kişisel veri sorumlusu
+tarafından veya ilgili kişinin talebi üzerine silinmesi, yok edilmesi veya anonim hale getirilmesi
+gerekmektedir.
+
+1 Ocak 2018 tarihinde Kişisel Verileri Koruma Kurumu tarafından Veri Sorumluları Sicili
+Hakkında Yönetmelik çıkartılmış ve belirli veri sorumluları için kişisel veri işlemeye
+başlamadan önce sicile kaydolma zorunluluğu getirilmiştir. Sicile kayıt VERBİS üzerinden
+gerçekleştirilmektedir. Şirket 29 Ocak 2019 tarihinde VERBİS sistemine kaydedilmiştir.
+
+Şirket faaliyetleri kapsamında çalışanlarına, çalışan adaylarına, müşterilerine, Şirket
+yetkililerine ve iş ortaklarına ait olan kişisel verileri işlemektedir. Veri envanteri uyarınca,
+Şirket müşterilerine ait telefon numaralarını, IMEI numaralarını, adres bilgilerini, T.C. kimlik
+numaralarını, vergi kimlik numaralarını, haciz işlemleri için gerekli istihbarat bilgilerini,
+eğitim bilgilerini, tapu-araç gibi varlık bilgilerini, ticaret sicil bilgilerini, adli sicil bilgilerini
+hesap bilgilerini, kişisel sağlık bilgilerini ve eğitim bilgilerini; ayrıca, personel ve misafir
+görüntülerini işlemektedir. İşlenen bu veriler, işlenen verinin niteliğine göre bilgisayarda ortak
+klasör altında, fiziki ortamda, dosya sunucusu, loglama sunucusu, IT işlem sunucusu,
+yedekleme sunucusunda saklanabildiği gibi saklanmayıp imha edilebilmektedir.
+
+Şirket KVKK, KVKK uyarınca çıkarılan ikincil düzenlemeler ve Kişisel Verileri Koruma
+Kurulu kararlarına uyum sağlamak için müşterileri dahil kişisel verisini işlediği tüm ilgili
+kişileri işlenen kişisel verileine ilişkin aydınlatmaktadır. Şirket tarafından, ilgili kişilerden
+mevzuat kapsamında alınacak açık rızalar için muvafakatnameler alınmaktadır.
+
+Şirket, veri gizliliğine ilişkin bir uyum sürecinden geçmiş ve faaliyetlerini kişisel verilerin
+korunması mevzuatına uygun hale getirmek için çeşitli adımlar atmıştır. Şirket faaliyetlerini
+kişisel verilerin korunması mevzuatına uygun hale getirmek için; başta Gizlilik Politikası,
+Kişisel Veri Aktarım Politikası, Veri Saklama ve İmha Politikası, Potansiyel Veri Güvenliği
+İhlali Politikası, Özel Nitelikli Kişisel Veri Yönetim Politikası olmak üzere çeşitli politika ve
+prosedürler oluşturmuştur. Bu kapsamda Şirket, kişisel verilerin korunması düzenlemelerine
+önemli açılardan uyum göstermektedir.
+
+12 Mart 2024 tarihli ve 32487 sayılı Resmi Gazete'de yayınlanan 7499 sayılı Ceza Muhakemesi
+Kanunu ile Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanun kapsamında KVKK’da yapılan
+son değişikliklerle, yurt dışına veri aktarımı konusunda önemli yenilikler getirilmiştir. Kişisel
+Verileri Koruma Kurulu'nun yeterlilik kararı bulunmayan durumlarda, veri sahibinin haklarını
+kullanma imkânı sağlanarak uluslararası anlaşmalar, bağlayıcı şirket kuralları ve standart
+sözleşmeler gibi güvencelerle veri aktarımı yapılması öngörülmüştür. Şirket tarafından verilen
+yazılı bilgi uyarınca, Şirket söz konusu düzenlemelere uyum sağlamak için söz konusu politika ve
+prosedürlerini gözden geçirmiş ve aydınlatma metnini güncellenmiştir. Bu kapsamda Şirket,
+kişisel verilerin korunması düzenlemelerine önemli açılardan uyum göstermektedir.
+
+6.1.4.4. Bilgi Güvenliği ve Yönetim Sistemi
+
+Şirket tarafından bilgi güvenliğinin sağlanmasına yönelik olarak, Bilgi Güvenliği Politikası,
+
+Risk Yönetimi Politikası ve Prosedürü, Bilgi Sistemleri Strateji Prosedürü, Bilgi Sistemleri—
+Yönetimi Prosedürü gibi çeşitli politika ve prosedürler oluşturulmuştur. Bu kapsamda” Bilği Cc
+Sistemleri Tebliği uyarınca (i) Strateji ve Planlama; (ii) Altyapı Yönetimi; (iii) Ağ Yö j
+(iv) Hizmet Yönetimi; ve (v) Uygulama Yönetimi konularında görevlendirilmek i
+işlem birimi oluşturularak bilgi işlem müdürü atanmıştır. |
+
+59 (ir Tory nas
+Anonim Şi
+&
+Dogrul du: = - = =
+oarulama Ku BBL BOO dala SS RO” 1095

@@ -1,0 +1,58 @@
+Teminata Alınacak Teminat Teminata Alımda Teminat Bozumunda
+Yarlık Katsayısı Uygulanacak Fiyat Uygulanacak Fiyat
+0,97 Fonun o gün için fon | Fonunogün için fon kurucusu
+Para Piyasası Fonu kurucusu tarafından | tarafından açıklanan alış fiyatı
+açıklanan alış fiyatı
+: 0,97 Fonun © gün için fon | Fonuno giin igin fon kurucusu
+ise vassHipertanme kurucusu tarafından | tarafından açıklanan alış fiyatı
+Araçları Fonu
+açıklanan alış fiyatı
+0,90 Fonun o gün için fon | Fonuno giin için fon kurucusu
+Kamu Borçlanma
+kurucusu tarafından | tarafından açıklanan alış fiyatı
+Araçları Fonu
+açıklanan alış fiyatı
+Özel Sektör Borçlanma 0,90 Fonun o gün için fon | Fonuno gün için fon kurucusu
+kurucusu tarafından | tarafından açıklanan alış fiyatı
+Araçları Fonu
+açıklanan alış fiyatı
+0,95 Her bir (o Konsorsiyum | Her bir Konsorsiyum üyesinin
+TLDİBS üyesinin çalıştığı bankanın | çalıştığı bankanın ilgili günde
+ilgili günde ilk açıkladığı | ilk açıkladığı gösterge alış
+gösterge alış fiyatı fiyatı
+0,95 Bloomberg elektronik alım | Bloomberg elektronik alım
+satım ekranında her bir | satım ekranında fiyat
+Eurobond (T.C. Hazine Konsorsiyum üyesi, | sağlayıcıların verdiği işlem
+ve Maliye Bakanlığı'nın bankanın gördüğü en az üç | yapılabilir cari piyasa fiyatı
+ihraç ettiği) işlem (yapılabilir (| fiyat | kullanılacaktır.
+sağlayıcısının ortalama
+. fiyatı dikkate alınacaktır.
+Özel Sektör Borçlanma | 0,85 Özel o Sektör Borçlanma Özel — Sektör Borçlanma
+Araçları (Her Aracı Araçlarında Borsa İstanbul | Araçlarında Borsa İstanbul
+Kurum sadece ihracına Borçlanma Araçları | Borçlanma Araçları
+aracılık ettiği ve Borsa Piyasası Kesin Alım Satım | Piyasası'nda (oluşan cari
+Istanbul'da işlem gören Pazarı'nda oluşan son iş | piyasa fiyatı
+OSBA'ları teminata günü ağırlıklı ortalama
+konu edebilir.) fiyatı
+0,85 Kira Sertifikalarında, Borsa Kira Sertifikalarında, Borsa
+İstanbul Borçlanma | İstanbul Borçlanma Araçları
+Araçları Piyasası Kesin | Piyasası Kesin Alım Satım
+Kira Sertifikası Alım Satım Pazarı'nda | Pazarı'nda oluşan o günkü
+oluşan son iş günü ağırlıklı | ortalama fiyat/ işlem
+ortalama fiyatı geçmemişse son iş günü
+ağırlıklı ortalama fiyatı
+Kira Sertifikası Katılım 0,90 Fonun o gün için fon | Fonuno giin icin fon kurucusu
+E kurucusu tarafından | tarafından açıklanan alış fiyatı
+onları
+açıklanan alış fiyatı
+Hisse Senedi Fonu, 0,90 Fonun o gün için fon | Fonuno gin için fon kurucusu
+4 AR kurucusu tarafından j tarafından açıklanan alı
+Hisse Senedi Yoğun Fon g—
+açıklanan alış fiyatı Va
+k 0,90 Fonun o gün için fon
+Değişke, Fen kurucusu tarafindan
+ye rapıklanan alış fiyatı
+
+VAKIF i
+Akai Manf Ebifiuio 0
+F-218 E

@@ -1,0 +1,81 @@
+Başvuru Yeri Teminata Alınacak Kıymet
+
+se Kira Sertifikası
+
+e Para Piyasası Fonu (Sadece İş Portföy Para Piyasası
+Fonu)
+
+e Kısa Vadeli Borçlanma Araçları Fonu (Sadece İş
+Portföy Kısa Vadeli Borçlanma Araçları Fonu)
+
+Türkiye İş Bankası A.Ş. e TL DİBS (İşCep'ten alınan taleplerde bu teminat
+kullandırılmamaktadır)
+
+e Döviz(ABD Dolan, Avro, Sterlin; Sadece Sabit
+Yöntem) (İşCep'ten alınan taleplerde bu teminat
+kullandırılmamaktadır)
+
+e Para Piyasasi Fonu
+
+e Kısa Vadeli Borçlanma Araçları Fonu
+
+e Özel Sektör Borçlanma Araçları Fonu
+
+e Özel Sektör Borçlanma Aracı (OSBA) (her aracı
+kurum sadece ihracına kendi aracılık ettiği ve Borsa
+Istanbul’ da işlem görenleri kabul edebilir)
+
+e Pay (BIST 30'da yer alan paylar)
+
+se Döviz Blokesi— ABD Doları
+
+e DövizBlokesi— Avro
+
+¢ Döviz Blokesi— Sterlin
+
+e Para Piyasası Fonu
+
+e Kısa Vadeli Borçlanma Araçları Fonu
+
+e Eurobond (T.C. Hazine ve Maliye Bakanlığı'nın
+ihraç ettiği)
+
+Meksa Yatırım Menkul Değerler e Özel Sektör Borçlanma Aracı (ÖSBA) (her aracı
+
+AS. kurum sadece ihracına kendi aracılık ettiği ve Borsa
+İstanbul'da işlem görenleri kabul edebilir)
+
+se Döviz Blokesi— ABD Doları
+
+e DövizBlokesi— Avro
+
+e Döviz Blokesi — Sterlin
+
+e Para Piyasasi Fonu
+
+Kısa Vadeli Borçlanma Araçları Fonu
+
+TL DİBS
+
+e Döviz Cinsinden ve Dövize Endeksli DIBS
+
+Marbaş Menkul Değerler A.Ş.
+
+oe |
+YA
+Li ©
+
+= e Eurobond (T.C. Hazine ve Maliye Bakanlığı'nın
+=a ihraç ettiği)
+sn oo pecan a Menkul e Özel Sektör Borçlanma Aracı (OSBA) (her aracı
+
+kurum sadece ihracına kendi aracılık ettiği ye-B
+İstanbul'da işlem görenleri kabul edebilif”
+e Pay(BİST 30'da yer alan paylar)
+e Hisse Senedi Fonu
+se Borçlanma Araçları Fonu \
+e Özel Sektör Borçlanma Araçları Fpnu 474
+
+Koz
+
+“trl okul ENİ

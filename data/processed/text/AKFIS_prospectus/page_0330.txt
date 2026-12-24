@@ -1,0 +1,98 @@
+Başvuru Yeri
+
+Teminata Alınacak Kıymet
+
+»* Hisse Senedi Fonu
+
+» Borçlanma Araçları Fonu
+
+» Özel Sektör Borçlanma Araçları Fonu
+»* DeğişkenFon
+
+» Döviz Blokesi— ABD Doları
+
+»s Döviz Blokesi— Avro
+
+» Döviz Blokesi— Sterlin
+
+ING Yatırım Menkul Değerler
+
+A.Ş, . ° Déviz Blokesi- ABD Doları
+ING Bank A.Ş. Özel Bankacılık m ’
+Subeleri se Déviz Blokesi— Avro
+
+e Pay (BIST 30'da yer alan paylar)
+
+İntegral Yatırım Menkul
+Değerler A.Ş.
+
+e Pay (BIST 30'da yer alan paylar)
+» Döviz Blokesi— ABD Doları
+
+e DövizBlokesi— Avro
+
+e Döviz Blokesi— Sterlin
+
+InvestAZ Yatırım Menkul
+Değerler A.Ş.
+
+e Para Piyasası Fonu
+
+se Kısa Vadeli Borçlanma Araçları Fonu
+
+e Pay (BIST 30'da yer alan paylar)
+
+se Déviz Blokesi—- ABD Doları
+
+se Déviz Blokesi — Avro
+
+e Déviz Blokesi — Sterlin
+
+e Vadeli Mevduat/Katılma Hesabı Blokesi — TL
+
+e Vadeli Mevduat Blokesi/Katılma Hesabı Blokesi —
+
+ABD Doları
+
+e Vadeli Mevduat Blokesi/Katılma Hesabı Blokesi —
+Avro
+
+e Vadeli Mevduat Blokesi/Katılma Hesabı Blokesi —
+Sterlin
+
+)
+
+—
+
+İş Yatırım Menkul Değerler A.Ş.
+
+e Para Piyasası Fonu
+
+e Kısa Vadeli Borçlanma Araçları Fonu
+
+e Özel Sektör Borçlanma Araçları Fonu
+
+e Kamu Borçlanma Araçları Fonu
+
+e TLDIBS
+
+e Özel Sektör Borçlanma Aracı (OSBA — sadece kendi
+ihraç ettiği ve Borsa İstanbul'da işlem gören
+borçlanma araçları)
+
+e Hisse Senedi Fonu
+
+e DeğişkenFon
+
+e Pay (BIST 30'da yer alan paylar)
+
+Döviz (ABD Doları, Avro, Sterlin)
+
+Eurobond (T.C. Hazine ve Maliye Bak
+
+ihraç ettiği) \
+
+Kira Sertifikası Katılım Fonları
+
+b1e-4b
+okuman

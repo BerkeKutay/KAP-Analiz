@@ -1,0 +1,164 @@
+Çitlekçi Mağazacılık  
+Gıda A.Ş. 
+Tunçlar Yatırım  
+Holding A.Ş. 
+Tera Yatırım  
+Menkul Değerler A.Ş.  
+108 
+Marka Adı 
+İşlem 
+Türü 
+Ülkeler 
+Sınıflar 
+Tescil No. 
+Başvuru 
+Tarihi 
+Durum 
+Özeti 
+Yenileme 
+Tarihi 
+ 
+ÜLKESEL 
+Suudi 
+Arabistan 
+29,30,35 
+1014401 
+1014407 
+1014414 
+07.08.2024 
+Tescil 
+20.04.2034 
+ 
+MADRİD 
+Bosna 
+Hersek 
+29,30,35 
+ 
+04.12.2025 
+Müracaat 
+- 
+MADRİD 
+Ermenistan 
+29,30,35 
+ 
+04.12.2025 
+Müracaat 
+- 
+MADRİD 
+Gürcistan 
+29,30,35 
+ 
+04.12.2025 
+Müracaat 
+- 
+MADRİD 
+İran 
+29,30,35 
+ 
+04.12.2025 
+Müracaat 
+- 
+MADRİD 
+İsrail 
+29,30,35 
+ 
+04.12.2025 
+Müracaat 
+- 
+MADRİD 
+İsviçre 
+29,30,35 
+ 
+04.12.2025 
+Müracaat 
+- 
+MADRİD 
+Kanada 
+29,30,35 
+ 
+04.12.2025 
+Müracaat 
+- 
+MADRİD 
+Özbekistan 
+29,30,35 
+ 
+04.12.2025 
+Müracaat 
+- 
+ 
+MADRİD 
+Rusya 
+Federasyonu 
+29,30,35 
+ 
+04.12.2025 
+Müracaat 
+- 
+MADRİD 
+Suriye 
+29,30,35 
+ 
+04.12.2025 
+Müracaat 
+- 
+MADRİD 
+Türkmenistan 
+29,30,35 
+ 
+04.12.2025 
+Müracaat 
+- 
+MADRİD 
+Karadağ 
+29,30,35 
+ 
+04.12.2025 
+Müracaat 
+- 
+ÜLKESEL 
+KKTC 
+29.30 
+ 
+12.12.2025 
+Müracaat 
+- 
+Şirket’in “kuruyemiş, kahve üretimi, paketlenmesi, toptan ve perakende satışı, lokum, çikolata, 
+şekerleme paketlemesi, toptan ve perakende satışı, fındık kreması çeşitleri, çekme helva çeşitleri, 
+cips çeşitleri, çay çeşitleri, salep toptan ve perakende satışı” kapsamlı toplam 4 adet sertifikası 
+bulunmakta olup ilgili sertifikalara ilişkin bilgiler aşağıdaki tabloda gösterildiği şekildedir. 
+Sertifika Adı – Niteliği 
+Sertifika No. 
+Sertifika 
+Yayın 
+Tarihi 
+Sertifika 
+Periyodu 
+Bitiş Tarihi 
+ISO 10002:2018 
+Müşteri Memnuniyeti Yönetim Sistemi 
+ISO-002514 
+19.06.2026 
+18.06.2027 
+ISO 14001:2015  
+Çevre Yönetim Sistemi 
+EMS-016558 
+19.06.2026 
+18.06.2027 
+ISO 22000:2018 
+Gıda Güvenliği Yönetim Sistemi 
+FSMS-016559 
+19.06.2026 
+18.06.2027 
+ISO 9001:2015 
+Kalite Yönetim Sistemi 
+QMS-016558 
+19.06.2026 
+18.06.2027 
+ISO 45001:2018 
+İş Sağlığı ve Güvenliği Yönetim Sistemi 
+OHSMS-005162 
+19.06.2026 
+18.06.2027 
+Şirket’in sahibi bulunduğu alan adları (domain name) aşağıdaki şekildedir. 
+• www.citlekci.com.tr

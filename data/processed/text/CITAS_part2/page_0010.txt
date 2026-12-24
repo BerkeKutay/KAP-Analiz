@@ -1,0 +1,102 @@
+Çitlekçi Mağazacılık  
+Gıda A.Ş. 
+Tunçlar Yatırım  
+Holding A.Ş. 
+Tera Yatırım  
+Menkul Değerler A.Ş.  
+128 
+Yatırım Faaliyetlerinden Giderler 
+31.12.2023 
+31.12.2024 
+31.03.2025 
+31.12.2025 
+31.03.2026 
+Sabit Kıymet Satış Zararı 
+0 
+-16.853.425 
+0 
+-4.903.591 
+-2.669.125 
+Toplam 
+0 
+(16.853.425) 
+0 
+(4.903.591) 
+(2.669.125) 
+(Kaynak: Bağımsız Denetim Raporu) 
+Finansman Giderleri 
+Finansman giderleri 2023, 2024, 2025/1Ç, 2025 ve 2026/1Ç dönemleri itibarıyla sırasıyla; 
+(30.400.958) TL, (35.091.030) TL, (25.920.455), (53.992.823) TL ve (71.623.696) TL olarak 
+gerçekleşmiştir. Finansman gelirleri 2024 döneminde ise bir önceki yılın aynı dönemine göre %15 
+oranında artış göstermiştir. 2025 döneminde ise bir önceki yılın aynı dönemine göre %54 oranında 
+artış göstermiştir. 2026/1Ç döneminde 2025/1Ç dönemine istinaden %176 oranında artış 
+göstermiştir. Hesap temel olarak kıdem tazminatı faiz gideri ile TFRS 16 kapsamındaki kiralamalara 
+ilişkin faiz giderleri kalemlerinden oluşmaktadır. Şirket’in iş hacmine paralel olarak şubeleşmesi 
+doğrultusunda TFRS 16 kapsamındaki kiralama giderleri artış göstermektedir.   
+ 
+Finansman Giderleri 
+31.12.2023 
+31.12.2024 
+31.03.2025 
+31.12.2025 
+31.03.2026 
+Kıdem Tazminatı Faiz Gideri 
+-114.986 
+-474.276 
+-373.069 
+-1.272.229 
+-407.650 
+TFRS 16 Kapsamında Kiralamalar İlişkin Faiz Gideri -30.285.972 
+-34.616.754 
+-25.547.386 
+-52.720.594 
+-71.216.046 
+Toplam 
+(30.400.958) (35.091.030) (25.920.455) (53.992.823) (71.623.696) 
+      (Kaynak: Bağımsız Denetim Raporu) 
+Dönem Net Karı / Zararı 
+Tüm dönemler 31.03.2026 alım gücüne getirildiğinde 2023, 2024, 2025/1Ç, 2025 ve 2026/1Ç 
+dönemleri itibarıyla dönem net kârı / zararı sırasıyla; 332.573.218 TL, 255.678.966 TL, 854.133.667 
+TL, 957.464.189 TL ve 563.126.772 TL olarak gerçekleşmiştir.  
+% 
+2023 
+2024 
+2025/1Ç 
+2025 
+2026/1Ç 
+Net Kar Marjı 
+7% 
+4% 
+41% 
+11% 
+21% 
+ 
+Parasal Kazanç / Kayıp 
+Net Parasal Pozisyon Kazançları/(Kayıpları) 2023, 2024, 2025/1Ç, 2025 ve 2026/1Ç dönemleri 
+itibarıyla sırasıyla (271.009.916) TL, (117.037.327) TL, 674.098.143 TL, (43.491.118) TL ve 
+615.235.674 TL olarak gerçekleşmiştir. Söz konusu kalem, TMS 29 kapsamında parasal varlık ve 
+yükümlülüklerin enflasyon düzeltmesine tabi tutulması sonucu ortaya çıkan, nakit girişi/çıkışı 
+doğurmayan bir muhasebe etkisidir. 2023 ve 2024 yıllarında sırasıyla (271.009.916) TL ve 
+(117.037.327) TL tutarında net parasal kayıp oluşmuş; kayıp tutarı 2024 yılında bir önceki yıla göre 
+yaklaşık %57 azalmıştır. 2025/1Ç ve 2026/1Ç ara dönemlerinde ise kalem net parasal kazanca 
+dönmüş olup, 2026/1Ç net parasal kazancı bir önceki yılın aynı dönemine (2025/1Ç) göre yaklaşık 
+%9 oranında azalmıştır. Ara dönemlerde net parasal kazanç oluşmasının başlıca nedeni, Şirket'in 
+kullanım hakkı varlıkları (TFRS 16 kapsamındaki şubeler) ile diğer parasal olmayan kalemlerinin 
+ağırlığının artmasıdır. Net parasal kazanç, esas faaliyetlerden kaynaklanmayan ve nakit yaratmayan 
+nitelikte olduğundan net dönem kârının kalitesi açısından ayrıca değerlendirilmelidir; nitekim net 
+parasal kazanç 2025/1Ç döneminde net dönem kârının yaklaşık %79'una, 2026/1Ç döneminde ise 
+yaklaşık %109'una karşılık gelmektedir. Buna karşılık esas faaliyet kârının net dönem kârı içindeki 
+payı 2025/1Ç'te yaklaşık %42, 2026/1Ç'te yaklaşık %62 düzeyindedir. 
+ 
+Net Parasal Kayıp Kazanç 
+31.12.2023 
+31.12.2024 
+31.03.2025 
+31.12.2025 
+31.03.2026 
+Stok Düzeltmeleri 
+167.082.137 
+75.269.590 
+44.644.665 
+14.775.882 
+20.517.782

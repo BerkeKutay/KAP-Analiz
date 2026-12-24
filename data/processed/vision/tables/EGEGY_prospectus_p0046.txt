@@ -1,0 +1,34 @@
+Finansal tablo ana hesap kalemler | İlgili düzenleme | 30 Eylül 2024 | 31 Aralık 2023 | 31 Aralık 2022 | 31 Aralık 2021
+A Para ve sermaye piyasası araçları | III-48.1. Md. 24 / (b) | 265.159.654 | 187.308.024 | 297.154.553 | 104.705.133
+B Gayrimenkuller, gayrimenkule dayalı projeler, gayrimenkule dayalı haklar, gayrimenkul yatırım fonu katılma payları ve sermayesine %100 oranında iştirak ettikleri 28 inci maddenin birinci fıkrasının (ç) bendi kapsamındaki şirketler | III-48.1. Md. 24 / (a) | 3.611.046.508 | 2.455.572.413 | 859.744.120 | 724.776.306
+C İştirakler | III-48.1. Md. 24 / (b) | - | - | - | -
+İlişkili taraflardan alacaklar (ticari olmayan) | III-48.1. Md. 23 / (f) | - | 6.150.211 | 62.919.858 | 10.594.117
+Diğer varlıklar | | 800.724.120 | 1.033.430.430 | 847.879.361 | 527.917.710
+D Toplam varlıklar/ (Aktif toplamı) | III-48.1. Md. 3 / (k) | 4.676.930.282 | 3.682.461.078 | 2.067.697.892 | 1.367.993.266
+E Finansal borçlar | III-48.1. Md. 31 | 336.082.503 | 246.800.893 | 104.313.605 | 263.050.796
+F Diğer finansal yükümlülükler | III-48.1. Md. 31 | - | - | - | -
+G Finansal kiralama borçları | III-48.1. Md. 31 | 6.874.918 | 11.247.956 | 14.394.667 | 2.287.165
+H İlişkili taraflara borçlar (ticari olmayan) | III-48.1. Md. 23 / (f) | 9.146.896 | 23.502.476 | 15.869.751 | 82.382.865
+I Özkaynaklar | III-48.1. Md. 31 | 159.870.470 | 86.261.287 | 202.891.098 | (74.751.524)
+Diğer kaynaklar | | 4.164.955.495 | 3.314.648.466 | 1.730.228.771 | 1.095.023.964
+D Toplam kaynaklar/ (Pasif toplamı) | III-48.1. Md. 3 / (k) | 4.676.930.282 | 3.682.461.078 | 2.067.697.892 | 1.367.993.266
+
+Finansal tablo ana hesap kalemler | İlgili düzenleme | 30 Eylül 2024 | 31 Aralık 2023 | 31 Aralık 2022 | 31 Aralık 2021
+A1 Para ve sermaye piyasası araçlarının 3 yıllık gayrimenkul ödemeleri için tutulan kısmı | III-48.1. Md. 24 / (b) | - | - | - | -
+A2 Döviz Cinsinden Vadeli-Vadesiz Mevduat / Özel Cari-Katılma Hesabı ve TL Cinsinden Vadeli Mevduat / Katılma Hesabı | III-48.1. Md. 24 / (b) | 114.629.175 | 69.651.279 | 275.196.122 | 104.662.375
+A3 Yabancı sermaye piyasası araçları | III-48.1. Md. 24 / (d) | - | - | - | -
+B1 Yabancı gayrimenkuller, gayrimenkule dayalı projeler, gayrimenkule dayalı haklar | III-48.1. Md. 24 / (d) | - | - | - | -
+B2 Atıl tutulan arsa / araziler | III-48.1. Md. 24 / (c) | - | - | - | -
+C1 Yabancı iştirakler | III-48.1. Md. 24 / (d) | - | - | - | -
+C2 İşletmeci şirkete iştirak | III-48.1. Md. 28 | - | - | - | -
+J Gayrimakdi krediler | III-48.1. Md. 31 | 282.785.587 | 22.656.640 | 39.010.980 | 19.512.791
+K Üzerinde proje geliştirilecek mülkiyeti ortaklığa ait olmayan ipotekli arsaların ipotek bedelleri | III-48.1. Md. 22 / (e) | - | - | - | -
+L Tek bir şirketteki para ve sermaye piyasası araçları yatırımlarının toplamı | III-48.1. Md. 22 / (1) | - | - | - | -
+
+Portföy sınırlamaları | İlgili düzenleme | 30 Eylül 2024 | 31 Aralık 2023 | 31 Aralık 2022 | 31 Aralık 2021
+1 Üzerinde proje geliştirilecek mülkiyeti ortaklığa ait olmayan ipotekli arsaların ipotek bedelleri | III-48.1. Md. 22 / (e) | %0 | %0 | %0 | %0
+2 Gayrimenkuller, gayrimenkule dayalı projeler, gayrimenkule dayalı haklar, gayrimenkul yatırım fonu katılma payları ve sermayesine %100 oranında iştirak ettikleri 28 inci maddenin birinci fıkrasının (ç) bendi kapsamındaki şirketler | III-48.1. Md. 24 / (a), (b) | %77 | %67 | %42 | %53
+3 Para ve sermaye piyasası araçları ile iştirakler | III-48.1. Md. 24 / (b) | %6 | %5 | %14 | %8
+4 Yabancı gayrimenkuller, gayrimenkule dayalı projeler, gayrimenkule dayalı haklar, iştirakler, sermaye piyasası araçları | III-48.1. Md. 24 / (d) | %0 | %0 | %0 | %0
+5 Atıl tutulan arsa / araziler | III-48.1. Md. 24 / (c) | %0 | %0 | %0 | %0
+6 İşletmeci şirkete iştirak | III-48.1. Md. 28 | %0 | %0 | %0 | %0

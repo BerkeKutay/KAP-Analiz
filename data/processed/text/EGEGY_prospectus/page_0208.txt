@@ -1,0 +1,61 @@
+29. SULANMA ETKİSİ
+
+Halka arzlar, bedelsiz pay ihraçları, yatırımcılar tarafından sahip olunan pay opsiyonlarının
+kullanılması, paya dönüştürülebilir tahvillerin paya dönüştürülmesi, vb. işlemler pay ihracına
+neden olmakta ve dolaşımdaki pay sayısını arttırmaktadır. Halka arzlarda yatırımcılar tarafından
+pay başına ödenen tutarlar ile, (halka arz sürecinde ihraççı tarafından katlanılan maliyetler de
+dikkate alındığında) halka arz sonrası İhraççı'nın finansal tablolarından elde edilecek olan pay
+başına defter değeri (özkaynak toplamı/pay sayısı) arasında bir fark olması muhtemeldir. Halka
+arzın gerçekleşeceği birim pay fiyatı ile, halka arz sonrasındaki pay başına defter değeri
+arasındaki fark, pay başına sulanma etkisi olarak ifade edilmektedir.
+
+29.1. Halka arzdan kaynaklanan sulanma etkisinin miktarı ve yüzdesi
+
+Sulanma etkisine ilişkin hesaplamalar Şirket'in sermaye artırım sonrası bağımsız denetçiden
+alınan güvence raporundaki 30.09.2024 tarihli finansal tablolarında yer alan veriler esas alınarak
+yapılmıştır. Şirket paylarının halka arzı, mevcut ortakların rüçhan haklarının kısıtlanarak
+sermaye artırımı şeklinde olacaktır. Buna göre sulanma etkisinin miktarı ve yüzdesine ilişkin
+hesaplama aşağıdaki tabloda sunulmaktadır.
+
+Sulanma Etkisi (TL)
+Halka Arz Öncesi Defter Degeri* 159.870.470
+Halka Arz Öncesi Ödenmiş Sermaye 157.800.000
+Halka Arz Öncesi Pay Başına Defter Değeri 1,01
+Halka Arz Fiyatı 15,00
+Sermaye Artırımı (nominal TL) 42.200.000
+Şirkete Girecek Brüt Halka Arz Geliri 633.000.000
+Halka Arz Masrafları** 38.187.060
+Şirkete Girecek Net Halka Arz Geliri 594.812.940
+Halka arz Sonrası Defter Değeri 754.683.410
+Halka Arz Sonrası Pay Sayısı 200.000.000
+Halka Arz Sonrası Pay Başına Defter Değeri 3,77
+Mevcut Ortaklar İçin (pozitif) Sulanma Etkisi (TL) 2,76
+Mevcut Ortaklar İçin (pozitif) Sulanma Etkisi (96) 272,4%
+Yeni Ortaklar İçin (negatif) Sulanma Etkisi (TL) -11,22
+Yeni Ortaklar İçin Sulanma Etkisi (94) -74,84%
+
+*30.09.2024 tarihli özkaynak tutarıdır.
+**Sadece Şirket'in katlanacağı masraflardır.
+
+29.2. Mevcut hissedarların halka arzdan pay almamaları durumunda (yeni pay alma
+haklarını kullanmamaları durumunda) sulanma etkisinin tutarı ve yüzdesi
+Mevcut ortaklar için pay başına sulanma etkisi 2,76 TL ve %272,4 olacaktır.
+
+30. UZMAN RAPORLARI VE ÜÇÜNCÜ KİŞİLERDEN ALINAN BİLGİLER
+30.1. Halka arz sürecinde ihraççıya danışmanlık yapanlar hakkında bilgiler
+Halka arz sürecinde İhraççı* ya danışmanlık hizmeti verenler aşağıdaki tabloda yer almaktadır:
+
+Kurum Danışmanlık Hizmeti
+
+Halk Yatırım Menkul Kıymetler A.Ş. Aracılık Hizmeti
+
+Özmen Yalçın Avukatlık Ortaklığı Hukuki Danışmanlık Hizmetsfi
+Eren Bağımsız Denetim A.Ş. Bağımsız Denetim Hizme
+
+İskudor/ İSTANBUL MENKUL DEĞERLER A.Ş.
+
+18 Fax:0216 467 6455 Zİ
+
+WO. 3250581454
+
+Doğrula Ki FS a tne daya

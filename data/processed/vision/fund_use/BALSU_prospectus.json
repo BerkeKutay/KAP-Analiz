@@ -1,0 +1,37 @@
+{
+  "stem": "BALSU_prospectus",
+  "pages_sent": [
+    42,
+    43,
+    344,
+    345
+  ],
+  "model_reply": "```json\n{\n  \"found\": true,\n  \"items\": [\n    {\n      \"category\": \"Halen devam etmekte olan yurt içi ve yurt dışı yatırımlarına ek kaynak ve yurt içi yeni yatırımlara kaynak sağlamak\",\n      \"category_en\": \"Domestic and international investments and new domestic investments\",\n      \"pct_min\": 40,\n      \"pct_max\": 40,\n      \"page\": 344\n    },\n    {\n      \"category\": \"Yapılacak yatırımların etkisiyle ortaya çıkacak işletme sermayesi ihtiyacını karşılamak için işletme sermayesinin güçlendirilmesini sağlamak\",\n      \"category_en\": \"Strengthening working capital\",\n      \"pct_min\": 30,\n      \"pct_max\": 30,\n      \"page\": 344\n    },\n    {\n      \"category\": \"Banka kredilerinin ödenmesi yoluyla finansman giderlerinin azaltılmasını ve karlılığın artırılmasını sağlamak\",\n      \"category_en\": \"Repayment of bank loans\",\n      \"pct_min\": 30,\n      \"pct_max\": 30,\n      \"page\": 344\n    }\n  ],\n  \"notes\": \"\"\n}\n```",
+  "found": true,
+  "items": [
+    {
+      "category": "Halen devam etmekte olan yurt içi ve yurt dışı yatırımlarına ek kaynak ve yurt içi yeni yatırımlara kaynak sağlamak",
+      "category_en": "Domestic and international investments and new domestic investments",
+      "pct_min": 40.0,
+      "pct_max": 40.0,
+      "page": 344
+    },
+    {
+      "category": "Yapılacak yatırımların etkisiyle ortaya çıkacak işletme sermayesi ihtiyacını karşılamak için işletme sermayesinin güçlendirilmesini sağlamak",
+      "category_en": "Strengthening working capital",
+      "pct_min": 30.0,
+      "pct_max": 30.0,
+      "page": 344
+    },
+    {
+      "category": "Banka kredilerinin ödenmesi yoluyla finansman giderlerinin azaltılmasını ve karlılığın artırılmasını sağlamak",
+      "category_en": "Repayment of bank loans",
+      "pct_min": 30.0,
+      "pct_max": 30.0,
+      "page": 344
+    }
+  ],
+  "notes": "",
+  "problems": [],
+  "sum_check": "ok"
+}

@@ -1,0 +1,155 @@
+bankanın gördüğü en az
+üç işlem yapılabilir fiyat
+saglayicismm ortalama
+fiyatı dikkate
+alınacaktır.
+
+işlem yapılabilir cari piyasa fiyatı
+kullanılacaktır.
+
+Özel Sektör Borçlanma Araçları
+(Her Aracı Kurum sadece
+ihracına aracılık ettiği ve Borsa
+İstanbul'da işlem gören
+ÖSBA'ları teminata konu
+edebilir.)
+
+85%
+
+Özel Sektör Borçlanma
+Araçlarında Borsa
+İstanbul Borçlanma
+Araçları Piyasası Kesin
+Alun Satım Pazarı'nda
+oluşan son iş günü
+ağırlıklı ortalama fiyatı
+
+Özel Sektör Borçlanma Araçlarında
+Borsa İstanbul Borçlanma Araçları
+Piyasası Kesin Alum Satım Pazarı'nda
+oluşan o günkü ortalama fiyat/işlem
+geçmemişse son iş günü ağırlıklı
+ortalama fiyatı
+
+Kira Sertifikası
+
+85%
+
+Kira (o Sertifikalarmda,
+Borsa Istanbul
+Borçlanma Araçları
+Piyasası Kesin Alım
+Satım Pazarı'nda oluşan
+son iş günü ağırlıklı
+ortalama fiyatı
+
+Kira Sertifikalarında, Borsa İstanbul
+Borçlanma Araçları Piyasası Kesin
+Alım Satım Pazarı'nda oluşan o günkü
+ortalama fiyat/ işlem geçmemişse son
+iş günü ağırlıklı ortalama fiyatı
+
+Hisse Senedi Fonu
+
+90%
+
+Fonun o gün için fon
+kurucusu tarafından
+açıklanan alış fiyatı
+
+Fonun o gün için fon kurucusu
+tarafından açıklanan alış fiyatı
+
+Kira Sertifikaları Katılım Fonları
+
+90%
+
+Fonun o gün için fon
+kurucusu tarafından
+açıklanan alış fiyatı
+
+Fonun o gün için fon kurucusu
+tarafından açıklanan alış fiyatı
+
+Değişken fon
+
+90%
+
+Fonun o gün için fon
+kurucusu tarafından
+açıklanan alış fiyatı
+
+Fonun o gün için fon kurucusu
+tarafından açıklanan alış fiyatı
+
+Pay (Bist 30'da yer alan paylar)
+
+90%
+
+BİST Pay Piyasası'nda
+oluşan oOson işgünü
+ağırlıklı ortalama fiyatı
+
+BİST Pay Piyasası'nda oluşan cari
+piyasa fiyatı
+
+Döviz (ABD Doları, Avro,
+Sterlin)
+
+90%
+
+TCMB tarafindan
+açıklanan bir ogün
+öncesimin alış kuru
+(Küsuratlı döviz
+tutarları bir ve katları
+şeklinde yukarı
+yuvarlanacaktır.)
+
+Her bir konsorsiyum üyesinin çalıştığı
+bankanın cari kuru
+
+Vadeli Mevduat/Katılma Hesabı
+Blokesi - TL
+
+100%
+
+id
+
+Vadeli Mevduat/Katılma Hesabı
+Blokesi (ABD Doları,
+Avro, Sterlin)
+
+90%
+
+TCMB tarafindan
+açıklanan bir gün
+öncesinin alış kuru
+(Küsuratlı döviz
+tutarları bir ve katları
+şeklinde yukarı
+yuvarlanacaktır.)
+
+Döviz cinsinden vadeli mevduatların
+TL'ye dönüştürülmesinde, tahsilatın
+yapıldığı andaki Tera Yatırım'ın
+çalıştığı bankanın söz konusu döviz
+alış kuru (Küsuratlı döviz tutarları bir
+ve katları şeklinde yukarı
+yuvarlanacaktır.) Mevduatın
+bozulması sırasında yatırımcının tüm
+mevduatı (o bozulmayacak, o sadece
+blokaja alınan tutar kadar kısım
+bozulacaktır.
+
+Teminat tutarlarının hesaplanmasında, kullanılan menkul kıymetin asgari adet, adet/4 ay. .
+birim tutarları dikkate alınarak, teminat gösterilen menkul kıymet adedi asgari ad¢din,al
+kalmayacak ve kesirli ve/veya ilgili menkul kıymet için belirtilen katların dışfhdasB;
+oluşmayacak şekilde aşağı/yukarı yuvarlama yapılabilecektir. >
+
+Hesaplarında bulunan kıymetleri teminata
+Yatırımcılar ve Grup Çalışanları;
+
+t Sicil No: 51071-K.M2 ir AY
+
+(PP 4 him MOODA OAANKS Atan ANAK

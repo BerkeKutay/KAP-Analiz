@@ -1,0 +1,62 @@
+10. o FAALİYETLERE VE FİNANSAL DURUMA İLİŞKİN
+DEĞERLENDİRMELER
+
+Yüksek Enflasyon Dönemlerinde Finansal Tabloların Hazırlanması
+
+Konsolide finansal tablolar ve önceki dönemlere ait ilgili tutarlar, fonksiyonel para biriminin
+genel satın alma gücündeki değişiklikler için yeniden düzenlenmiştir ve sonuç olarak, TMS 29
+“Yüksek Enflasyonlu Ekonomilerde Finansal Raporlama” standardı uyarınca raporlama
+dönemi sonunda geçerli olan ölçüm birimi cinsinden ifade edilmiştir. Grup bu nedenle, geçmiş
+dönem finansal tablolarında gerekli endekslemeleri yaptığı gibi, 31 Aralık 2023 tarihli
+konsolide finansal tablolarını da 30 Eylül 2024 tarihi itibarıyla oluşan satın alma gücü esasına
+göre sunmuştur.
+
+TMS 29, konsolide finansal tablolar da dahil olmak üzere, geçerli para birimi yüksek
+enflasyonlu bir ekonominin para birimi olan her işletmenin finansal tablolarına uygulanır. Bir
+ekonomide yüksek enflasyonun mevcut olması durumunda TMS 29, geçerli para birimi yüksek
+enflasyonlu bir ekonominin para birimi olan bir işletmenin finansal tablolarının raporlama
+dönemi sonunda geçerli olan ölçüm birimi cinsinden ifade edilmesini gerektirir.
+
+Raporlama tarihi itibarıyla, Tüketici Fiyat Endeksi ("TÜFE") rakamına göre son üç yılın genel
+satin alma gücündeki kümülatif değişim 0100'ün üzerinde olduğundan, Türkiye'de faaliyet
+gösteren işletmelerin 31 Aralık 2023 tarihinde veya bu tarihten sonra sona eren raporlama
+dönemlerinde TMS 29 "Yüksek Enflasyonlu Ekonomilerde Finansal Raporlama" standardını
+uygulamaları gerekmektedir.
+
+KGK’nin 23 Kasım 2023 tarihinde yayımladığı Bağımsız Denetime Tabi Şirketlerin Finansal
+Tablolarının Enflasyona Göre Düzeltilmesi Hakkında Duyuru kapsamında Türkiye Finansal
+Raporlama Standartları'nı uygulayan işletmelerin 31 Aralık 2023 tarihinde veya sonrasında
+sona eren yıllık raporlama dönemine ait finansal tablolarının TMS 29'da yer alan ilgili
+muhasebe ilkelerine uygun olarak enflasyon etkisine göre düzeltilerek sunulması gerektiği
+belirtilmiştir.
+
+Bununla birlikte, SPK'nın 28 Aralık 2023 tarihli ve 81/1820 sayılı kararı uyarınca, Türkiye
+Muhasebe/Finansal Raporlama Standartlarını uygulayan finansal raporlama düzenlemelerine
+tabi ihraççılar ile sermaye piyasası kurumlarının, 31 Aralık 2023 tarihi itibarıyla sona eren
+hesap dönemlerine ait yıllık finansal raporlarından başlamak üzere TMS 29 hükümlerini
+uygulamak suretiyle enflasyon muhasebesi uygulamasına karar verilmiştir.
+
+Bu çerçevede 30 Eylül 2024 tarihli finansal tablolar TMS 29'da belirtilen muhasebe ilkeleri
+kapsamında enflasyon etkisine göre düzeltilerek sunulmuştur.
+
+Aşağıdaki tabloda Türkiye İstatistik Kurumu (“TUİK”) tarafından yayınlanan Tüketici Fiyat
+Endeksleri dikkate alınarak hesaplanan ilgili yıllara ait enflasyon oranları yer almaktadır:
+
+Tarih Endeks | Düzeltme Üç yıllık kümülatif
+katsayısı enflasyon oranları
+
+30.09.2024 = 553618 1,00000 %343
+
+31.12.2023 , 1.859,38 135860 268
+
+| 30.09.2023 1.691,04 1,49385 %o254,
+
+| 31.12.2022, & F 1.128,45 2,23861 %156
+
+31.12.2021 YZ _ 686,95 3,67736 wht 74,
+4 ve od
+
+if IK ny 39
+
+Dogrul du: 7 > - - -
+al BEI ml

@@ -1,0 +1,31 @@
+Çitlekçi Mağazacılık  
+Gıda A.Ş. 
+Tunçlar Yatırım  
+Holding A.Ş. 
+Tera Yatırım  
+Menkul Değerler A.Ş.  
+87 
+Ankara Kule Mağazası 
+Şubeleşme süreci boyunca Şirket’in artan perakende satış mağazaları sebebi ile ürün tedariki kritik 
+bir konu haline gelmiştir. Ürün tedarikinin kesintisiz sağlanırken aynı zamanda kalite standartlarının 
+da korunabilmesi adına Şirket, tedarikçi seçiminde kalite, güvenilirlik, maliyet, iş birliği yeteneği 
+ve sürdürülebilirlik gibi kriterleri gözetmektedir. Bu doğrultuda, genel itibarıyla Şirket hem ürün 
+kalitesinin korunması hem de yerli ve milli üretim teşvik edilmesi amacı ile yurt içinde tedarik 
+faaliyetlerinin yürütmekle beraber iç pazardan ürün tedarikini karşılayamadığı zamanlarda yurt 
+dışından da ham ürün tedarik etmektedir. Mevcut durum itibarıyla, Şirket’in 300’ü aşan tedarikçisi 
+bulunmakta olup Şirket bu tedarik ilişkileri özelinde avantajlı fiyat ve ödeme politikalarını 
+sürdürebilmektedir. 
+Şirket’in satın alma birimince tedarikçilerden tedarik edilen hammaddeler Şirket bünyesinde çalışan 
+gıda mühendisleri tarafından tip, rutubet, yabancı madde, boylama ve hektolitre ölçümlerinin 
+yapıldığı fiziki muayene sonucunda ürün kalitesi tespit edilmektedir. Ürün kalite kriterlerini 
+sağlayan hammaddeler Şirket’in iki ayrı ana deposunda sevkiyat zamanına kadar muhafaza 
+edilmektedir.  
+Ayçekirdeği ise sevkiyata hazırlanmadan önce silolardan elevatör taşıma sistemleri ile ikinci bir 
+aşama olan sınıflandırma sürecine alınmaktadır. Bu sınıflandırma süreci daha önce ön elemeden 
+geçirilmiş ve silolarda veya depoda muhafaza edilen hammaddelerin kalite spektlerine göre PLC 
+skada sistemi ile komutlar ve yönlendirmeler verilerek yapılmaktadır. Tesisin, yapay zekaya sahip 
+sortürk renk ayırma makinası ürünlerin renk, irilik ve çürük-kırık gibi ayırımı yaparak ürünleri 
+paketlemeye ve sevk etmeye hazır hale getirmektedir. 
+ 
+ 
+Ürün Sınıflandırma Platformu

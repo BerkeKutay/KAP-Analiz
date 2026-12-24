@@ -1,0 +1,46 @@
+Cari Dönem - 31.12.2024 | Brüt Değeri | 01.01.2024 | Dönem İçi Girişler | Dönem İçi Çıkışlar | Değerleme Farkı | 31.12.2024
+Yeraltı ve Yerüstü Düzenlemeleri | 27.618.337 | - | - | 1.929.665 | 29.548.002
+Binalar | 949.388.920 | 2.278.893 | - | 38.891.729 | 990.559.542
+Tesis, Makine ve Cihazlar | 140.239.662 | 20.619.925 | - | - | 160.859.587
+Taşıtlar | 186.885.941 | 206.315.294 | (181.999.537) | - | 211.201.698
+Mobilya ve Demirbaşlar | 241.065.597 | 85.270.677 | - | - | 326.336.274
+Özel Maliyetler | 235.281.798 | 108.237.930 | - | - | 343.519.728
+Toplam | 1.780.480.255 | 422.722.719 | (181.999.537) | 40.821.394 | 2.062.024.831
+
+Birikmiş Amortismanlar | 01.01.2024 | Dönem İçi Girişler | Dönem İçi Çıkışlar | Değerleme Farkı | 31.12.2024
+Yeraltı ve Yerüstü Düzenlemeleri | - | (1.846.268) | - | 1.846.268 | -
+Binalar | - | (19.052.793) | - | 19.052.793 | -
+Tesis, Makine ve Cihazlar | (57.484.844) | (9.742.727) | - | - | (67.227.571)
+Taşıtlar | (9.322.632) | (8.743.491) | 4.888.610 | - | (13.177.513)
+Mobilya ve Demirbaşlar | (42.531.989) | (24.144.027) | - | - | (66.676.016)
+Özel Maliyetler | (35.211.430) | (19.068.188) | - | - | (54.279.618)
+Toplam | (144.550.895) | (82.597.494) | 4.888.610 | 20.899.061 | (201.360.718)
+
+Net Defter Değeri | 1.635.929.360 | | | | 1.860.664.113
+
+31.12.2023 tarihi itibarıyla Şirket'in maddi duran varlıkları ile bu varlıklarda yaşanan değişimlere ilişkin değişimler aşağıdaki tabloda gösterildiği şekildedir.
+
+Cari Dönem - 31.12.2024 | Brüt Değeri | 01.01.2023 | Dönem İçi Girişler | Dönem İçi Çıkışlar | Değerleme Farkı | 31.12.2023
+Yeraltı ve Yerüstü Düzenlemeleri | 22.140.128 | - | - | 5.478.209 | 27.618.337
+Binalar | 783.826.617 | 2.911.277 | - | 162.651.026 | 949.388.920
+Tesis, Makine ve Cihazlar | 113.487.686 | 26.751.976 | - | - | 140.239.662
+Taşıtlar | 85.912.398 | 128.765.352 | -27.791.809 | - | 186.885.941
+Mobilya ve Demirbaşlar | 138.432.813 | 102.632.784 | - | - | 241.065.597
+Özel Maliyetler | 146.150.375 | 89.131.423 | - | - | 235.281.798
+Toplam | 1.289.950.017 | 350.192.812 | -27.791.809 | 168.129.235 | 1.780.480.255
+
+Birikmiş Amortismanlar | 01.01.2023 | Dönem İçi Girişler | Dönem İçi Çıkışlar | Değerleme Farkı | 31.12.2023
+Yeraltı ve Yerüstü Düzenlemeleri | - | -1.476.008 | - | 1.476.008 | -
+Binalar | - | -15.700.154 | - | 15.700.154 | -
+Tesis, Makine ve Cihazlar | -49.041.697 | -8.443.147 | - | - | -57.484.844
+Taşıtlar | -5.466.806 | -4.942.967 | 1.087.141 | - | -9.322.632
+Mobilya ve Demirbaşlar | -26.075.789 | -16.456.200 | - | - | -42.531.989
+Özel Maliyetler | -21.653.032 | -13.558.398 | - | - | -35.211.430
+Toplam | -102.237.324 | -60.576.874 | 1.087.141 | 17.176.162 | -144.550.895
+
+Net Defter Değeri | 1.187.712.693 | | | | 1.035.929.360
+
+Çitlekçi Mağazacılık Gıda A.Ş. | Tunçlar Yatırım Holding A.Ş. | Tera Yatırım Menkul Değerler A.Ş.
+113
+Doğrulama Kodu: 46269db6-02f9-4fa7-9e61-4e45e77545f4
+https://spk.gov.tr/dokuman-dogrulama

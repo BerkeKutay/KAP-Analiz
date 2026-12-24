@@ -1,0 +1,53 @@
+Lojistik ve Teslimat
+
+Şirket bünyesinde üretilen ürünlerin teslimatının çoğunluğu, üçüncü kişi lojistik firmaları
+veya şahıs firmaları tarafından da sağlanmakta olup bir kısmının teslimatı ise doğrudan
+Şirket tarafından yapılmaktadır. Bu kapsamda Şirket müşterilerine ait nakliye araçlarının
+ilgili fabrikaya yönlendirilmesi suretiyle ürün teslimatları gerçekleştirilmektedir.
+
+Bilgi Teknolojileri
+
+Şirket'in satın alma süreçlerini yönettiği web tabanlı bir program olan “Elektronik
+Satınalma Sistemi (ESS)” altında yer alan “Lojistik” bölümü sayesinde bağımsız ayrı bir
+program olan kantar programı aracılığıyla düzenlenen tüm irsaliyelerin, taşıma şekline
+göre sözleşmeli nakliye taşeronu tarafından anlaşmalı fiyatlar üzerinden düzenlenen
+nakliye (taşımacılık) faturaları kontrol edilerek onaylanmakta ve entegrasyonu sağlanmış
+LOGO muhasebe sistemine aktarılmaktadır.
+
+Bahsi geçen tüm sevkiyat süreçlerinin öncesinde üretimin hazırlaması gerekli ürün
+siparişleri, satış ve pazarlama birimine mensup ekip tarafından LOGO-CRM modülü
+üzerinde açılan siparişlerce iş emri olarak üretime iletilmektedir. Üretilen ürünlerin
+yüklemesi tamamlandıktan sonra kantar programı üzerinden ilgili siparişin çağrılması ve
+irsaliye düzenlenmesi suretiyle sevkiyat başlamaktadır.
+
+7.1.2. Araştırma ve geliştirme süreci devam eden önemli nitelikte ürün ve hizmetler
+ile söz konusu ürün ve hizmetlere ilişkin araştırma ve geliştirme sürecinde gelinen
+aşama hakkında ticari sırrı açığa çıkarmayacak nitelikte kamuya duyurulmuş bilgi:
+
+Yoktur.
+7.2. Başlıca sektörler/pazarlar:
+
+7.2.1. Faaliyet gösterilen sektörler/pazarlar ve ihraççının bu
+sektörlerdeki/pazarlardaki yeri ile avantaj ve dezavantajları hakkında bilgi:
+
+Kireç taşı, sönmemiş kireç ve sönmüş kireçten oluşan ürün grubuna “kireç ürünleri” adı
+verilmektedir. Kirecin hammaddesi olan kireç taşı, karbonatlı tortul kayaç ve fosiller için
+kullanılan genel bir deyim olup yapısında prensip olarak kalsiyum karbonat veya
+kalsiyum karbonat/magnezyum karbonat bileşikleri (CaCO3/ MgCO3) kombine halde
+bulunmaktadır. Bunun yanı sıra içinde değişik oranlarda demir, alüminyum, silisyum,
+kükürt gibi safsızlıklara da rastlanabilmektedir. Dünyada çok çeşitli formasyon ve
+tiplerde kireç taşı mevcuttur. Bunlar orijin, jeolojik formasyon, madenralojik yapı, kristal
+yapısı, kimyasal bileşim, renk ve sertlik özelliklerine göre gruplandırılmaktadır.
+(Örneğin; Tebeşir, Marn, Traverten vb.). İçindeki magnezyum karbonat miktarının %20-
+40 arasında olması durumunda ise kireç taşı, eşkenar dörtgen yapıdaki dolomit (CaMg
+(CO3)2) adını almaktadır.
+
+Kireç hemen hemen her ülkede” üretilen ve medeniyetlerin varoluşlarından itibaren
+kullanılan ¢ en önemli endüstriyel madenler arasındadır. Önemli ölçüde enerji ihtiyacı olan
+
+kaynaklanmaktadir. Bu durum, arz, talep ve fiyatlama konularının enerji fiyatlarına
+hassasiyetini ortaya koymaktadır.
+
+? Maden Tetkik ve Arama Genel Müdürlüğü, ie: /Avww.mia. gov.tr/v3, Wbilgi-merkezi/kirec
+
+Derneği, https: www kirecorı

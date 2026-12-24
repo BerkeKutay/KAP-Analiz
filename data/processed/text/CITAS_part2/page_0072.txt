@@ -1,0 +1,88 @@
+Çitlekçi Mağazacılık  
+Gıda A.Ş. 
+Tunçlar Yatırım  
+Holding A.Ş. 
+Tera Yatırım  
+Menkul Değerler A.Ş.  
+190 
+Teminata Alınacak 
+Varlık 
+Teminat 
+Katsayısı 
+(%) 
+Teminata Alımda 
+Uygulanacak Fiyat 
+Teminat Bozumunda 
+Uygulanacak Fiyat 
+(Küsuratlı döviz tutarları bir 
+ve katları şeklinde yukarı 
+yuvarlanacaktır.) 
+Vadeli 
+Mevduat 
+Blokesi/Katılma 
+Hesabı 
+Blokesi - TL 
+100 
+- 
+- 
+Vadeli 
+Mevduat 
+Blokesi/Katılma 
+Hesabı 
+Blokesi 
+(ABD 
+Doları, 
+Avro, Sterlin) 
+90 
+TCMB tarafından açıklanan 
+bir gün öncesinin alış kuru 
+(Küsuratlı döviz tutarları bir 
+ve katları şeklinde yukarı 
+yuvarlanacaktır.) 
+Döviz 
+cinsinden 
+vadeli 
+mevduatların 
+TL’ye 
+dönüştürülmesinde, tahsilatın 
+yapıldığı 
+andaki 
+her 
+bir 
+Konsorsiyum üyesinin çalıştığı 
+bankanın söz konusu yabancı 
+para için anlık döviz alış kuru 
+(Küsuratlı döviz tutarları bir ve 
+katları 
+şeklinde 
+yukarı 
+yuvarlanacaktır.) 
+Teminat tutarlarının hesaplanmasında, kullanılan menkul kıymetin asgari adet, adet katları ve birim 
+tutarları dikkate alınarak, teminat gösterilen menkul kıymet adedi asgari adedin altında kalmayacak 
+ve kesirli ve/veya ilgili menkul kıymet için belirtilen katların dışında bir adet oluşmayacak şekilde 
+yukarı yuvarlama yapılabilecektir. 
+Hesaplarında bulunan kıymetleri teminata vermek suretiyle talepte bulunan Yurt İçi Bireysel 
+Yatırımcılar;  
+- Dağıtım listelerinin açıklandığı gün saat 12:00’ye kadar dağıtım listesine göre almayı hak ettikleri 
+payın bedelini nakden ödeyebilirler. Bu durumda, teminata alınan kıymetler ve/veya dövizler 
+üzerindeki bloke aynı gün kaldırılır. 
+- Dağıtım listelerinin açıklandığı gün saat 12:00’ye kadar dağıtım listesine göre almayı hak ettikleri 
+payın bedelini kısmen nakden ödeyebilirler. Bu durumunda, bedeli ödenmeyen kısmın tahsil 
+edilebilmesi için teminata alınan kıymetler bozdurulacaktır. 
+Birden fazla kıymetin teminata konu olması durumunda, talep formunda seçilmiş olan kıymetler en 
+likit olandan en az likit olana doğru sıralanarak bozdurulacaktır. Ancak ilgili talep formunda 
+belirtilmek suretiyle, konsorsiyum üyesi aracı kurumların ve emir iletimine aracılık eden yetkili 
+kuruluşların, teminata alınan kıymetleri kendi belirleyeceği sıra ile resen paraya çevirme ve 
+bedelleri tahsil yetkisi saklıdır. 
+Yurt İçi Bireysel Yatırımcılar teminatlarının nakde dönüşümü ile ilgili riskler talebi giren aracı 
+kuruma aittir. Konsorsiyum üyeleri ile emir iletimine aracılık eden kuruluşlar, birbirlerinden farklı 
+kıymetleri teminata kabul edebilir.  
+Dağıtım listesinin onaylanması sonucunda almaya hak kazanılan payların bedelinin teminatını teşkil 
+etmek üzere, mevcut kıymetlerini teminat göstererek talepte bulunan Yurt İçi Bireysel Yatırımcılar 
+talep formunu imzaladıkları anda, taleplerini gerçekleştirebilmeleri için teminata alınan kıymetler 
+üzerinde, hesabın bulunduğu konsorsiyum üyesi aracı kurum lehine rehin tesis edilir. Hak kazanılan 
+pay bedellerinin zamanında nakden ve defaten ödenmemesi hâlinde, teminat niteliğindeki kıymetler 
+ve/veya dövizler, hiçbir yazılı ya da sözlü ihbar veya ihtara gerek olmaksızın ve başka bir işleme 
+gerek kalmaksızın, aracı kurum tarafından, yukarıdaki tabloda belirtilen “Teminat Bozumunda 
+Uygulanacak Fiyat” üzerinden re’sen paraya çevrilerek, almaya hak kazanılan pay bedelleri re’sen 
+tahsil edilir. Bu kapsamda talepte bulunan yatırımcılar, talepte bulunulan aracı kurumu

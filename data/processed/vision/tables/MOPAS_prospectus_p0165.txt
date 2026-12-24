@@ -1,0 +1,13 @@
+Özkaynaklar | 1.991.562.211 | 41,2 | 2.034.806.015 | 38,6
+Ödenmiş Sermaye | 84.000.000 | 1,7 | 230.000.000 | 4,4
+Sermaye Düzeltme Farkları | 488.287.658 | 10,1 | 514.677.027 | 9,8
+Paylara İlişkin Primler/İskontolar | 87.902.686 | 1,8 | 87.902.686 | 1,7
+Kar veya Zararda Yeniden Sınıflandırılmayacak Birikmiş Diğer Kapsamlı Gelirler veya Giderler | 198.405.723 | 4,1 | 194.360.615 | 3,7
+Kardan Ayrılan Kısıtlanmış Yedekler | 25.493.159 | 0,5 | 46.235.574 | 0,9
+Geçmiş Yıllar Karları/Zararları | 367.365.078 | 7,6 | 914.341.201 | 17,3
+Dönem Net Karı/Zararı | 740.107.907 | 15,3 | 47.288.912 | 0,9
+Toplam Kaynaklar | 4.836.367.070 | 100,0 | 5.276.347.617 | 100,0
+
+RASYOLAR | 31.12.2021 | 31.12.2022 | 31.12.2023 | 30.09.2024
+Cari Oran (Dönen Varlıklar / Kısa Vadeli Yükümlülükler) | 1,18 | 1,26 | 1,24 | ?
+Likidite Oranı ((Dönen Varlıklar - Diğer Alacaklar - Stoklar - Peşin Ödenmiş Giderler - Cari Dönem Vergisi ile İlgili | 0,33 | 0,46 | 0,45 | 0, ?

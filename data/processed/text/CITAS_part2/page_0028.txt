@@ -1,0 +1,287 @@
+Çitlekçi Mağazacılık  
+Gıda A.Ş. 
+Tunçlar Yatırım  
+Holding A.Ş. 
+Tera Yatırım  
+Menkul Değerler A.Ş.  
+146 
+Merkez ve Şubeler 
+31.12.2023 
+31.12.2024 
+31.12.2025 
+31.03.2026 
+Beyaz Yaka 
+1 
+2 
+1 
+2 
+İncek Şubesi 
+Mavi Yaka 
+8 
+12 
+15 
+14 
+Beyaz Yaka 
+- 
+- 
+- 
+- 
+Gersan Şubesi 
+Mavi Yaka 
+29 
+37 
+27 
+24 
+Beyaz Yaka 
+4 
+3 
+3 
+2 
+Kule Şubesi 
+Mavi Yaka 
+19 
+38 
+24 
+25 
+Beyaz Yaka 
+1 
+1 
+1 
+1 
+Sembol Şubesi 
+Mavi Yaka 
+29 
+28 
+36 
+36 
+Beyaz Yaka 
+1 
+1 
+1 
+1 
+Çankaya Şubesi 
+Mavi Yaka 
+20 
+21 
+20 
+21 
+Beyaz Yaka 
+1 
+1 
+1 
+1 
+Bursa Panayır Şubesi 
+Mavi Yaka 
+8 
+17 
+19 
+18 
+Beyaz Yaka 
+- 
+1 
+1 
+2 
+Konya Karatay Şubesi 
+Mavi Yaka 
+- 
+11 
+11 
+10 
+Beyaz Yaka 
+- 
+- 
+- 
+1 
+Konya Selçuklu Şubesi 
+Mavi Yaka 
+- 
+16 
+19 
+15 
+Beyaz Yaka 
+- 
+2 
+2 
+1 
+Nato Yolu Şubesi 
+Mavi Yaka 
+- 
+12 
+21 
+22 
+Beyaz Yaka 
+- 
+- 
+- 
+- 
+Gölcük Şubesi 
+Mavi Yaka 
+- 
+13 
+15 
+14 
+Beyaz Yaka 
+- 
+1 
+1 
+1 
+Afyon Şubesi 
+Mavi Yaka 
+- 
+13 
+15 
+17 
+Beyaz Yaka 
+- 
+1 
+1 
+2 
+Kırıkkale Fabrika Şubesi 
+Mavi Yaka 
+- 
+4 
+4 
+4 
+Beyaz Yaka 
+- 
+1 
+1 
+2 
+Bursa Beşevler Şubesi 
+Mavi Yaka 
+- 
+- 
+17 
+20 
+Beyaz Yaka 
+- 
+1 
+1 
+2 
+Lalahan Şubesi 
+Mavi Yaka 
+- 
+- 
+17 
+14 
+Beyaz Yaka 
+- 
+- 
+1 
+1 
+Gölbaşı Şubesi 
+Mavi Yaka 
+- 
+- 
+18 
+20 
+Beyaz Yaka 
+- 
+- 
+- 
+- 
+Eryaman Şubesi 
+Mavi Yaka 
+- 
+- 
+25 
+22 
+Beyaz Yaka 
+- 
+- 
+- 
+- 
+İnşaat* 
+Mavi Yaka 
+108 
+23 
+4 
+1 
+Talas Şubesi 
+Mavi Yaka 
+- 
+- 
+18 
+15 
+Beyaz Yaka 
+- 
+- 
+- 
+1 
+Yozgat Şubesi 
+Mavi Yaka 
+- 
+- 
+21 
+19 
+Beyaz Yaka 
+- 
+- 
+- 
+2 
+Bursa Emirler Şubesi 
+Mavi Yaka 
+- 
+- 
+15 
+13 
+Beyaz Yaka 
+- 
+- 
+1 
+2 
+İstanbul Ataşehir Şubesi 
+Mavi Yaka 
+- 
+- 
+39 
+36 
+Beyaz Yaka 
+- 
+- 
+1 
+4 
+Samsun Atakum Şubesi 
+Mavi Yaka 
+- 
+- 
+32 
+33 
+Beyaz Yaka 
+- 
+- 
+1 
+2 
+İzmir Gaziemir Şubesi 
+Mavi Yaka 
+- 
+- 
+34 
+31 
+Beyaz Yaka 
+- 
+- 
+2 
+2 
+Ankara Merkez Depo Şubesi 
+Mavi Yaka 
+- 
+- 
+72 
+81 
+Beyaz Yaka 
+- 
+- 
+3 
+2 
+İzmir Akçay Şubesi 
+Mavi Yaka 
+- 
+- 
+- 
+7 
+Beyaz Yaka 
+- 
+- 
+- 
+2

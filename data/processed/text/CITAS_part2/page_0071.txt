@@ -1,0 +1,179 @@
+Çitlekçi Mağazacılık  
+Gıda A.Ş. 
+Tunçlar Yatırım  
+Holding A.Ş. 
+Tera Yatırım  
+Menkul Değerler A.Ş.  
+189 
+Teminata Alınacak 
+Varlık 
+Teminat 
+Katsayısı 
+(%) 
+Teminata Alımda 
+Uygulanacak Fiyat 
+Teminat Bozumunda 
+Uygulanacak Fiyat 
+Para Piyasası Fonu 
+97 
+Fonun o gün için fon 
+kurucusu 
+tarafından 
+açıklanan alış fiyatı 
+Fonun o gün için fon kurucusu 
+tarafından açıklanan alış fiyatı 
+Kısa Vadeli Borçlanma 
+Araçları Fonu 
+97 
+Fonun o gün için fon 
+kurucusu 
+tarafından 
+açıklanan alış fiyatı 
+Fonun o gün için fon kurucusu 
+tarafından açıklanan alış fiyatı 
+Kamu Borçlanma Araçları 
+Fonu 
+90 
+Fonun o gün için fon 
+kurucusu 
+tarafından 
+açıklanan alış fiyatı 
+Fonun o gün için fon kurucusu 
+tarafından açıklanan alış fiyatı 
+Özel Sektör Borçlanma 
+Araçları Fonu 
+90 
+Fonun o gün için fon 
+kurucusu 
+tarafından 
+açıklanan alış fiyatı 
+Fonun o gün için fon kurucusu 
+tarafından açıklanan alış fiyatı 
+TL DİBS 
+95 
+Her 
+bir 
+Konsorsiyum 
+üyesinin çalıştığı bankanın 
+ilgili günde ilk açıkladığı 
+gösterge alış fiyatı 
+Her bir Konsorsiyum üyesinin 
+çalıştığı bankanın ilgili günde 
+ilk açıkladığı gösterge alış 
+fiyatı 
+Eurobond 
+(Hazine 
+Müsteşarlığı'nın 
+İhraç 
+Ettiği) 
+95 
+Bloomberg elektronik alım 
+satım ekranında her bir 
+Konsorsiyum 
+üyesi, 
+bankanın gördüğü en az üç 
+işlem 
+yapılabilir 
+fiyat 
+sağlayıcısının ortalama fiyatı 
+dikkate alınacaktır. 
+Bloomberg 
+elektronik 
+alım 
+satım 
+ekranında 
+fiyat 
+sağlayıcıların 
+verdiği 
+işlem 
+yapılabilir cari piyasa fiyatı 
+kullanılacaktır. 
+Özel Sektör Borçlanma 
+Araçları 
+(Her 
+Aracı 
+Kurum sadece ihracına 
+aracılık ettiği ve Borsa 
+İstanbul'da işlem gören 
+ÖSBA'ları teminata konu 
+edebilir.) 
+85 
+Özel 
+Sektör 
+Borçlanma 
+Araçlarında Borsa İstanbul 
+Borçlanma Araçları Piyasası 
+Kesin Alım Satım Pazarı'nda 
+oluşan son iş günü ağırlıklı 
+ortalama fiyatı 
+Özel 
+Sektör 
+Borçlanma 
+Araçlarında 
+Borsa 
+İstanbul 
+Borçlanma 
+Araçları 
+Piyasası'nda oluşan cari piyasa 
+fiyatı 
+Kira Sertifikası 
+85 
+Kira Sertifikalarında, Borsa 
+İstanbul Borçlanma Araçları 
+Piyasası Kesin Alım Satım 
+Pazarı'nda oluşan son iş günü 
+ağırlıklı ortalama fiyatı 
+Kira Sertifikalarında, Borsa 
+İstanbul Borçlanma Araçları 
+Piyasası Kesin Alım Satım 
+Pazarı'nda oluşan o günkü 
+ortalama 
+fiyat/ 
+işlem 
+geçmemişse 
+son 
+iş 
+günü 
+ağırlıklı ortalama fiyatı 
+Hisse Senedi Fonu 
+90 
+Fonun o gün için fon 
+kurucusu 
+tarafından 
+açıklanan alış fiyatı 
+Fonun o gün için fon kurucusu 
+tarafından açıklanan alış fiyatı 
+Kira Sertifikaları Katılım 
+Fonları 
+90 
+Fonun o gün için fon 
+kurucusu 
+tarafından 
+açıklanan alış fiyatı 
+Fonun o gün için fon kurucusu 
+tarafından açıklanan alış fiyatı 
+Değişken fon 
+90 
+Fonun o gün için fon 
+kurucusu 
+tarafından 
+açıklanan alış fiyatı 
+Fonun o gün için fon kurucusu 
+tarafından açıklanan alış fiyatı 
+Pay (Bist 30’da yer alan 
+paylar) 
+90 
+BİST 
+Pay 
+Piyasası’nda 
+oluşan son iş günü ağırlıklı 
+ortalama fiyatı 
+BİST Pay Piyasası’nda oluşan 
+cari piyasa fiyatı 
+Döviz (ABD Doları, Avro, 
+Sterlin) 
+90 
+TCMB tarafından açıklanan 
+bir gün öncesinden alış kuru 
+Her bir Konsorsiyum üyesinin 
+çalıştığı bankanın cari kuru

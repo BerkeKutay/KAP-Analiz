@@ -1,0 +1,52 @@
+N
+
+NR EE
+
+ee ve Şirket'in kullanmakta olduğu yazılımların bir kısmı üçüncü tf
+
+Grup faaliyetlerinin düzenli bir şekilde takibi, online satış kanallarının ve müşteri sipariş
+süreçlerinin takibi, finans ve muhasebe bilgilerinin merkez birimlerince izlenmesi, takip
+edilmesi, stok alışının ve durumunun kontrolü, nakit yönetiminin gerçekleştirilmesi gibi
+temel bazı işlevlerin tam ve zamanında takip edilmesi büyük ölçüde bilgi teknolojileri
+altyapısına bağlı olup bilgi teknolojileri altyapısında yaşanabilecek aksaklıklar Grup
+şirketleri faaliyetlerini, mali denetimini ve operasyonlarını olumsuz etkileyebilir.
+
+Şirket'in şube sayısına bağlı olarak işlem hacminin Yaygın ve yüksek olması, hasılatın hem
+fiziki hem online kanallar ile çok fazla satış noktasından gerçekleştirilmesi, Şirket'in düzenli
+olarak stok durumunu, nakit akışlarını ve muhasebe bilgilerini konsolide etmesini zorunlu
+kılmaktadır. Şirkel, stok, salış ve muhasebe kayıllarının doğruluğunu sürdürebilmek için
+yönetim bilgi sistemleri, BT, işletimsel, stok, idari, finansal, muhasebesel sislem ve
+kontrollerine mümkün olan en iyi şekilde önem vermekte ve söz konusu sistemlerin sürekli ve
+işlevsel bir şekilde çalışması için azami dikkat ve özeni göstermektedir. Grup şirketlerinin
+faaliyetlerinin kesintisiz, verimli, doğru ve eksiksiz sürdürülebilmesi büyük ölçüde söz konusu
+sistemlerin kesintisiz çalışmasına bağlı olduğundan bilgi teknolojileri altyapısında
+yaşanabilecek kesintiler, (uzum süreli internet kesintileri, güç kesintileri, telekomünikasyon
+arızaları, sistem güncellemelerindeki sorunlar, doğal afetler, deprem, yangı, siber güvenlik
+sistemlerine saldırılar, kazalar, personel hataları, kötü niyetli yazılım (virüs, bot, vb.)
+bulaşmaları, fiziksel veya elektronik ihlaller, müşteri kimlik ve ödeme bilgilerine yönelik
+kayıplar, yedekleme sistemlerinin aksaması vb) Grup şirketlerinin faaliyetlerinde önemli
+aksaklıklara neden olabilir, Bilgi teknolojileri altyapılarında yaşanabilecek sorunlar. kritik veri
+kaybı dahil, idari, operasyonel, muhasebe, ticari ve finansal kontrol sistemlerini ciddi düzeyde
+sekteye uğratabilir. Mali verilerin işlenmesi ve raporlanmasindaki aksaklıklar Grup şirketlerin
+mali verilerinin takip edilmesinde sorunlara yol açabilir.
+
+Bilgi teknolojileri altyapılarında meydana gelen aksaklıklar Grup şirketlerinin sistemlerinin
+başarılı bir şekilde işletilememesine, bazı finansal ve müşteri bilgilerinin kaybedilmesine veya
+bu bilgilerin sağlanmasında gecikmelerin yaşanmasına neden olabilir ve bu da Grup şirketlerin
+faaliyetlerini olumsuz etkileyebilir. Yaşanabilecek kritik düzeyde bir kesinti veya siber saldırı,
+bağlı ortaklıkların faaliyetleri yanında Şirket'in hem fiziki hem de online kanallardaki
+faaliyetlerinin durmasına sebep olabilir ve ımüşterilerine ürün satma kabiliyetini olumsuz
+etkileyebilir. Grup şirketleri, güvenlik ihlallerini ve sistem hasarlarını onarmaya yönelik önemli
+ve beklenmedik masraflara maruz kalabilir. Meydana gelebilecek siber saldırılar Grup
+şirketlerinin müşterilerinin, çalışanlarının ve tedarikçilerinin gizli bi İgilerinin ifşa olmasına yol
+açabilir. Bu gibi durumlar, Grup şirketlerine karşı taleplere, dava açılmasına, tazminatlar
+” ödenmesine neden olabilir veya başka bir şekilde Grup şirketlerinin faaliyetlerine zarar
+« verebilir.
+
+Söz konusu aliyapı ve server hizmetlerinin bir kısmı üçüncü taraf operatörleri tarafından
+sağlanmakta olup bu altyapılarda ortaya çıkabilecek aksaklıkların giderilmesi
+ortaklıkların ve Şirket'in müdahale olanakları dışında olabilir. Yine aynı şekilde
+
+ağlanmakta olup hizmet sağlayıcılar tarafından ortaya çıkan aksaklıklar bekleng
+
+47

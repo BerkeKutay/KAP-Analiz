@@ -1,0 +1,256 @@
+Çitlekçi Mağazacılık  
+Gıda A.Ş. 
+Tunçlar Yatırım  
+Holding A.Ş. 
+Tera Yatırım  
+Menkul Değerler A.Ş.  
+132 
+Borçluluk Durumu – 31.03.2026 
+Tutar (TL) 
+Net Dönem Karı / (Zararı) 
+563.126.772 
+TOPLAM KAYNAKLAR 
+7.065.557.725 
+Net Borçluluk Durumu – 31.03.2026 
+Tutar (TL) 
+A. Nakit 
+457.491.295 
+B. Nakit Benzerleri 
+  
+C. Alım Satım Amaçlı Finansal Varlıklar 
+- 
+D. Likidite (A+B+C) 
+457.491.295 
+E. Kısa Vadeli Finansal Alacaklar 
+- 
+F. Kısa Vadeli Banka Kredileri 
+66.753.361 
+G. Uzun Vadeli Banka Kredilerinin Kısa Vadeli Kısmı 
+- 
+H. Diğer Kısa Vadeli Finansal Borçlar 
+  
+I. Kısa Vadeli Finansal Borçlar (F+G+H) 
+66.753.361 
+J. Kısa Vadeli Net Finansal Borçluluk (I-E-D) 
+-390.737.934 
+K. Uzun Vadeli Banka Kredileri 
+574.989.778 
+L. Tahviller 
+- 
+M. Diğer Uzun Vadeli Krediler  
+ - 
+N. Uzun Vadeli Finansal Borçluluk (K+L+M) 
+574.989.778 
+O. Net Finansal Borçluluk (J+N) 
+184.251.844 
+11. İHRAÇÇININ FON KAYNAKLARI 
+11.1. İhraççının kısa ve uzun vadeli fon kaynakları hakkında bilgi: 
+Şirket’in 31.12.2023, 31.12.2024, 31.12.2025 ve 31.03.2026 tarihleri itibarıyla fon kaynakları 
+aşağıdaki gibidir. 
+KAYNAKLAR 
+Pay 
+31.12.2023 
+Pay 
+31.12.2024 
+Pay 
+31.12.2025 
+Pay 
+31.03.2026 
+Kısa Vadeli Yükümlülükler 
+21,56% 
+1.060.601.717 
+13,39% 
+649.373.043 
+14,94% 
+961.226.849 
+9,70% 
+685.561.514 
+Kısa Vadeli Borçlanmalar 
+0% 
+23.739.947 
+1% 
+25.871.193 
+1% 
+43.090.261 
+1% 
+66.753.361 
+Diğer Finansal Yükümlülükler 
+0% 
+170.988 
+0% 
+853.378 
+0% 
+8.505.861 
+0% 
+7.766.884 
+-Kredi Kartı Borçları 
+0% 
+170.988 
+0% 
+853.378 
+0% 
+8.505.861 
+0% 
+7.766.884 
+Ticari Borçlar 
+18% 
+903.410.678 
+9% 
+446.127.108 
+11% 
+701.032.683 
+6% 
+398.147.803 
+-İlişkili Taraflara Ticari Borçlar 
+0% 
+0 
+0% 
+0 
+0% 
+0 
+0% 
+0 
+-İlişkili Olmayan Taraflara Ticari Borçlar 
+18% 
+903.410.678 
+9% 
+446.127.108 
+11% 
+701.032.683 
+6% 
+398.147.803 
+Çalışanlara Sağlanan Faydalar Kapsamında Borçlar 
+1% 
+44.575.514 
+1% 
+48.804.176 
+1% 
+61.544.005 
+1% 
+79.778.906 
+Diğer Borçlar 
+0% 
+0 
+0% 
+50.017 
+0% 
+0 
+0% 
+52.483 
+-İlişkili Taraflara Diğer Borçlar 
+0% 
+0 
+0% 
+0 
+0% 
+0 
+0% 
+0 
+-İlişkili Olmayan Taraflara Diğer Borçlar 
+0% 
+0 
+0% 
+50.017 
+0% 
+0 
+0% 
+52483 
+Ertelenmiş Gelirler 
+1% 
+62.123.694 
+1% 
+54.303.888 
+0% 
+6.342.366 
+0% 
+3.193.605 
+Dönem Karı Vergi Yükümlülüğü 
+0% 
+10734840 
+1% 
+44.667.983 
+0% 
+0 
+1% 
+91446159 
+Kısa Vadeli Karşılıklar 
+0% 
+11.153.573 
+0% 
+19.316.302 
+0% 
+15.366.786 
+0% 
+31.207.170 
+ -Çalışanlara Sağlanan Faydalara İlişkin Karşılıklar 
+0% 
+8.914.410 
+0% 
+14.044.555 
+0% 
+8.857.790 
+0% 
+25.947.170 
+ -Diğer Kısa Vadeli Karşılıklar 
+0% 
+2.239.163 
+0% 
+5.271.747 
+0% 
+6508996 
+0% 
+5260000 
+Diğer Kısa Vadeli Yükümlülükler 
+0% 
+4.692.483 
+0% 
+9.378.998 
+2% 
+125.344.887 
+0% 
+7.215.143 
+Uzun Vadeli Yükümlülükler 
+12,05% 
+592.930.133 
+13,60% 
+659.778.947 
+15,39% 
+990.580.801 
+18,95% 
+1.338.582.461 
+Uzun Vadeli Borçlanmalar 
+5% 
+234.502.045 
+4% 
+214.662.416 
+7% 
+428.789.164 
+8% 
+574.989.778 
+Ticari Borçlar 
+0% 
+0 
+0% 
+0 
+0% 
+0 
+0% 
+0 
+Uzun Vadeli Karşılıklar 
+0% 
+12.062.242 
+0% 
+23.521.646 
+0% 
+25.697.177 
+0% 
+34.213.408 
+-Çalışanlara Sağlanan Faydalara İlişkin  Uzun Vadeli Karşılıklar 
+0% 
+12.062.242 
+0% 
+23.521.646 
+0% 
+25.697.177 
+0% 
+34.213.408

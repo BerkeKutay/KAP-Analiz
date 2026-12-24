@@ -1,0 +1,95 @@
+Başvuru Yeri
+
+Teminata Alınacak Kıymet
+
+e DeğişkenFon
+e Döviz Blokesi— ABD Doları
+e Döviz Blokesi— Avro
+
+OYAK Yatırım Menkul Değerler
+AS.,
+
+Fibabanka A.Ş.,
+
+Türkiye Finans Katılım Bankası
+A.S.*
+
+Albaraka Türk Katılım Bankası
+AŞ.»
+
+* Şirket'in katılım endeksine
+dahil olma kriterlerini karşılama
+durumunda geçerlidir.
+
+e Para Piyasası Fonu (OYL)
+
+e Kısa Vadeli Borçlanma Araçları Fonu (OKP)
+
+e Özel Sektör Borçlanma Araçları Fonu (OGF, OKT)
+
+se TLDIBS
+
+e Pay (BIST 30'da yer alan paylar) (Sanal, mobil veya
+emir iletimine aracılık yapan kurumlardan değil,
+sadece OYAK Yatırım müşteri temsilcileri
+tarafından BİST-30 hisseleri teminat verilerek
+girilebilecektir.)
+
+e DövizBlokesi— ABD Doları
+
+e Döviz Blokesi— Avro
+
+se Döviz Blokesi— Sterlin
+
+PhilipCapital Menkul Değerler
+AS.
+
+e Para Piyasası Fonu
+e Kısa Vadeli Borçlanma Araçları Fonu
+
+e TLDİBS
+e Eurobond (T.C. Hazine ve Maliye Bakanlığı'nın
+ihraç ettiği)
+
+e Özel Sektör Borçlanma Aracı (OSBA) (her aracı
+kurum sadece ihracına kendi aracılık ettiği ve Borsa
+İstanbul?da işlem görenleri kabul edebilir)
+
+¢ Pay (BIST 30'da yeralan paylar)
+
+» Hisse Senedi Fonu
+
+»s Borçlanma Araçları Fonu
+
+* Özel Sektör Borçlanma Araçları Fonu
+
+* Değişken Fon
+
+e DövizBlokesi— ABD Doları
+
+* Döviz Blokesi— Avro
+
+Piramit Menkul Kıymetler A.Ş.
+
+71d1-3b1 © 4073 8087 0135508583
+
+» Para Piyasası Fonu
+
+» Kısa Vadeli Borçlanma Araçları Fonu
+
+* TLDİBS
+
+» Döviz Cinsinden ve Dövize Endeksli DİBS
+
+e Eurobond (T.C. Hazine ve Maliye Bakanlığı'nın
+ihraç ettiği)
+
+e Özel Sektör Borçlanma Aracı (ÖSBA) (her aracı
+kurum sadece ihracına kendi aracılık ettiği & Ri
+İstanbul'da işlem görenleri kabul edebi 6
+
+e Pay (BIST 30'da yer alan paylar) f *
+
+e Kira Sertifikaları (Borsada işlem gördü )
+
+e Hisse Senedi Fonu

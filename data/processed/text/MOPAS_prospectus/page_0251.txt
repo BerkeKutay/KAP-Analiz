@@ -1,0 +1,87 @@
+Pay (BİST 30'da yer alan paylar)
+Döviz Blokesi - ABD Doları
+Döviz Blokesi — Avro
+
+Döviz Blokesi — Sterlin
+
+Vadeli Mevduat /Katıhma Hesabı Blokesi - TL
+
+Vadeli Mevduat Blokesi /Katılma Hesabı Blokesi - ABD Doları
+Vadeli Mevduat Blokesi/Katılma Hesabı Blokesi — Avro
+
+Vadeli Mevduat Blokesi /Katılma Hesabı Blokesi — Sterlin
+
+İntegral Yatırım Menkul
+Değerler A.Ş.
+
+Pay (BİST 30'da yer alan paylar)
+Döviz Blokesi — ABD Doları
+
+Döviz Blokesi — Avro
+Döviz Blokcsi — Sterlin
+
+İş Yatırım Menkul Değerler
+AŞ.
+
+Para Piyasası Fonu
+
+Kısa Vadeli Borçlanma Araçları Fonu
+
+| Özel Sektör Borçlanma Araçları Fonu
+| Kamu Borçlanma Araçları Fonu
+TL DİBS
+
+Özel Sektör Borçlanma Aracı (OSBA - sadece kendi ihraç ettiği ve
+Borsa İstanbul'da işlem gören borçlanma araçları)
+
+Hisse Senedi Fonu _
+Değişken Fon
+
+Pay (BİST 30'da yer alan paylar)
+Döviz (ABD Doları, Avro, Sterlin)
+
+Eurobond (T.C. Hazine ve Maliye Bakanlığı'aın ihraç cttigiy
+Kira Sertifikası
+
+Kira Sertifikaları Katılım Fonları
+
+Türkiye İş Bankası A.Ş,
+
+Para Piyasası Fonu (Sadece İş Portföy Para Piyasası Fonu) ]
+Kısa Vadeli Borçlanma Araçları Fonu (Sadece İş Portföy Kısa Vadeli
+Borçlanma Araçları Fonu)
+TL DİBS  (İşCep'ten
+ kullandırılmamaktadır) >
+Döviz (ABD Doları, Avro, Sterlin; Sadece Sabit Yöntem) ( İşCep'ten
+alınan taleplerde bu teminat kullandırılmamaktadır)
+
+Salınan taleplerde = bu “teminat
+
+Marbaş Menkul Değerler
+AS.
+
+Para Piyasası Fonu
+
+Kısa Vadeli Borçlanma Araçları Fonu
+
+Özel Sektör Borçlanma Araçları Fonu ee
+
+Özel Sektör Borçlanma Aracı (ÖSBA) (her aracı kurum sadece
+
+ihracına kendi aracılık ettiği ve Borsa İstanbul'da işlem görenleri
+kabul edebilir)
+
+Pay (BİST 30'da yer alan paylar)
+Döviz Blokesi — ABD Doları
+Döviz Blokesi — Avro
+Döviz Blokesi — Sterlin
+
+Meksa Yatırım Menkul
+Değerler A.Ş,
+
+Para Piyasası Fonu
+| Kısa Vadeli Borçlanma Araçları Fonu
+Eurobond (T.C. Hazine ve Maliye Bakanlığı'nın ihraç ettiği)
+
+84b-9518-bc350e182514
+uman-dogrulama

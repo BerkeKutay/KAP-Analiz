@@ -1,0 +1,22 @@
+{
+  "stem": "VSNMD_prospectus",
+  "pages_sent": [
+    256,
+    257,
+    258
+  ],
+  "model_reply": "```json\n{\n  \"found\": true,\n  \"items\": [\n    {\n      \"category\": \"Devam Etmekte Olan Yeni Yatırımların Finansmanı Amacıyla Edinilen Kredilerin Kapatılması\",\n      \"category_en\": \"Repayment of loans obtained to finance ongoing new investments\",\n      \"pct_min\": 20,\n      \"pct_max\": 25,\n      \"page\": 257\n    }\n  ],\n  \"notes\": \"The text discusses several investments in detail (Çelemli Fabrikası Hidrolik Kireç Karışım Hattı Kurulması, Narlı Fabrikası Kireç Söndürme, Sarım Tesisi, vb., and Narlı Fabrikası Mikronize Kireç Öğütme Hattı Ve Ekipman Kurulumu) with absolute cost figures in USD or TL, but only the loan repayment has an explicit percentage allocation range (20% to 25%) stated on page 257.\"\n}\n```",
+  "found": true,
+  "items": [
+    {
+      "category": "Devam Etmekte Olan Yeni Yatırımların Finansmanı Amacıyla Edinilen Kredilerin Kapatılması",
+      "category_en": "Repayment of loans obtained to finance ongoing new investments",
+      "pct_min": 20.0,
+      "pct_max": 25.0,
+      "page": 257
+    }
+  ],
+  "notes": "The text discusses several investments in detail (Çelemli Fabrikası Hidrolik Kireç Karışım Hattı Kurulması, Narlı Fabrikası Kireç Söndürme, Sarım Tesisi, vb., and Narlı Fabrikası Mikronize Kireç Öğütme Hattı Ve Ekipman Kurulumu) with absolute cost figures in USD or TL, but only the loan repayment has an explicit percentage allocation range (20% to 25%) stated on page 257.",
+  "problems": [],
+  "sum_check": "mismatch"
+}

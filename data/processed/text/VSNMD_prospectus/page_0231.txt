@@ -1,0 +1,67 @@
+se Döviz(ABD Dolan, Avro, Sterlin)
+© Eurobond (T.C. Hazine ve Maliye Bakanlığı'nın
+ihraç ettiği)
+| e Kira Sertifikası
+e Kira Sertifikası Katılım Fonları
+| ¢ Para Piyasasi Fonu (Sadece İş Portföy Para
+Piyasasi Fonu)
+e Kısa Vadeli Borçlanma Araçları Fonu (Sadece İş
+Portföy Kısa Vadeli Borçlanma Araçları Fonu)
+Türkiye İş Bankası A.Ş. © TLDİBS (isCep’ten alınan taleplerde bu teminat
+| — kullandırılmamaktadır)
+» Döviz(ABD Doları, Avro, Sterlin; Sadece Sabit
+Yöntem) (İşCep'ten alınan taleplerde bu teminat |
+kullandırılmamaktadır)
+| le Para Piyasası Fonu
+» Kısa Vadeli Borçlanma Araçları Fonu
+| » Özel Sektör Borçlanma Araçları Fonu
+» Özel Sektör Borçlanma Aracı (ÖSBA) (her aracı
+kurum sadece ihracına kendi aracılık ettiği ve
+Borsa İstanbul'da işlem görenleri kabul edebilir)
+ie Pay(BİST30'da yer alan paylar)
+Döviz Blokesi - ABD Doları
+Döviz Blokesi - Avro
+Döviz Blokesi - Sterlin
+Para Piyasası Fonu |
+|e Kısa Vadeli Borçlanma Araçları Fonu |
+e Eurobond (T.C. Hazine ve Maliye Bakanlığı'nın
+ihraç ettiği)
+e Özel Sektör Borçlanma Aracı (ÖSBA) (her aracı
+kurum sadece ihracına kendi aracılık ettiği ve
+Borsa İstanbul?da işlem görenleri kabul edebilir)
+Döviz Blokesi - ABD Doları
+| 'e DövizBlokesi—Avro
+
+Marbaş Menkul Değerler A.Ş.
+
+.
+
+| Meksa Yatırım Menkul Değerler A.Ş.
+
+« Döviz Blokesi - Sterlin
+
+e Para Piyasası Fonu
+
+e Kısa Vadeli Borçlanma Araçları Fonu
+» Kamu Borçlanma Araçları Fonu
+
+© Özel Sektör Borçlanma Araçları Fonu
+
+|
+( e TLDİBS
+anlı Yatırım Menkul Değerler A.Ş. e Eurobond (TC. Hazine ve Maliye Bakanlığı?
+i ihraç ettiği) ak.
+
+© Özel Sektör Borçlanma Aracı (OSBA) fSadgee, 2
+ihracına kendi aracıl i ve Borsa İstan Se 4 3
+işlem görenleri kabul edebylir) e 2
+Hisse Senedi Fonu / L », tn ny
+N
+URLA/M yi? hoe
+SANAY)ve Tİ 7" A -
+Sai Bul aS. i Cis AT “ak LUEGERJER
+Hasanfta . 8 dd ) Zp, ANON ETİ
+Ticfrat $ : Grd 4 sab lps830 432c |
+sis A a
+
+M

@@ -1,0 +1,129 @@
+Çitlekçi Mağazacılık  
+Gıda A.Ş. 
+Tunçlar Yatırım  
+Holding A.Ş. 
+Tera Yatırım  
+Menkul Değerler A.Ş.  
+115 
+Maddi Duran Varlıkların Rayiç Değeri Hakkında Bilgi 
+Maddi Duran Varlık Cinsi 
+Edinme 
+Tarihi 
+Ekspertiz 
+Değeri  
+(TL) 
+Ekspertiz 
+Raporu Tarihi 
+ve No.’su 
+Sınıflandırılması (Yatırım 
+amaçlı olup olmadığı) 
+MDV Değerleme 
+Fon Tutarı/Değer 
+Düşüklüğü Tutarı 
+(TL) 
+3066 ada ve 7 parsel- Depolu ve 
+asma katlı dükkan 
+(Melikgazi/Kayseri) 
+2021 
+64.132.000 
+30.01.2026 ve 
+2025R0173-4 
+Depolu Kuruyemiş satış 
+mağazası 
+14.751.000 
+113 ada ve 3 parsel- Kırıkkale 
+Tesisi ve arsası 
+(Yahşihan/Kırıkkale) 
+2012 
+1.090.544.000 
+30.01.2026 ve 
+2025R0173-5 
+15 Dükkan, Fabrika ve 
+Kuruyemiş satış mağazası 
+291.542.000 
+113 ada ve 4 parsel- Kırıkkale 
+Tesisi ve arsası 
+(Yahşihan/Kırıkkale) 
+2025 
+20.490.000 
+30.01.2026 ve 
+2025R0173-5 
+Arsa üzerine kurulu 
+depolama siloları  
+8.490.000 
+375 ada ve 9 parsel- depo, 
+dükkanlar ve arsası 
+(Yahşihan/Kırıkkale) 
+2015 
+132.475.000 
+30.01.2026 ve 
+2025R0173-6 
+4 Dükkan ve Kuruyemiş satış 
+mağazası 
+34.275.000 
+112 ada ve 1 parsel- Benzinlik ve 
+lokanta arsası 
+(Yahşihan/Kırıkkale) 
+2011 
+120.361.000 
+30.01.2026 ve 
+2025R0173-7 
+Arsa / Yatırım amaçlı 
+değildir. 
+31.717.000 
+112 ada ve 2 parsel ile 200 ada 
+ve 49 parsel- arsalar 
+(Yahşihan/Kırıkkale) 
+2011     
+2013 
+2.590.000 
+30.01.2026 ve 
+2025R0173-8 
+Arsa / Yatırım amaçlı 
+değildir. 
+620.000 
+1892 ada ve 4 parsel- arsa 
+(Yahşihan/Kırıkkale) 
+2024 
+115.489.000 
+30.01.2026 ve 
+2025R0173-9 
+Arsa / Yatırım amaçlı 
+değildir. 
+23.777.000 
+Kırıkkale Tesisi ve şubeler 
+makine ve ekipman 
+1995 
+2024 
+309.001.700 
+30.01.2026 ve 
+2025R0173-10 
+Makine ve ekipmanlar / 
+Yatırım amaçlı değildir. 
+144.499.700 
+9.2. Maddi olmayan duran varlıklar hakkında bilgiler: 
+9.2.1. İhraççı bilgi dokümanında yer alması gereken finansal tablo dönemleri itibarıyla 
+ihraççının sahip olduğu maddi olmayan duran varlıkların kompozisyonu hakkında bilgi: 
+Şirket’in maddi olmayan duran varlıkları başlıca bilgisayar donanımlarına ait lisansları 
+kapsamaktadır ve server lisansı, Microsoft Office lisansı, ERP lisansı kalemlerinden oluşmaktadır. 
+Şirket’in 31.12.2023, 31.12.2024, 31.12.2025 ve 31.03.2026 tarihli finansal dönemlerine ilişkin 
+maddi duran varlıklarının net defter değeri aşağıdaki gibidir: 
+TL 
+31.12.2023 
+31.12.2024 
+31.12.2025 
+31.03.2026 
+Maddi Olmayan Duran Varlıklar Net 
+Defter Değeri 
+5.062.940 
+103.206.368 131.764.751 130.012.325 
+Kaynak: Bağımsız Denetim Raporu 
+Şirket 2024 yılında PDKS (Personel Devam Kontrol Sistemi) ve müşteri takip yazılımı satın 
+almıştır. 
+9.2.2. Maddi olmayan duran varlıkların, ihraççının faaliyetleri içerisindeki rolü ve 
+faaliyetlerin maddi olmayan duran varlıklara bağımlılık derecesi hakkında bilgiler: 
+Yoktur. 
+9.2.3. İşletme içi yaratılan maddi olmayan duran varlıkların bulunması halinde, ihraççı bilgi 
+dokümanında yer alması gereken finansal tablo dönemleri itibarıyla bu varlıklar için yapılan 
+geliştirme harcamalarının detayı hakkında bilgi: 
+Yoktur.

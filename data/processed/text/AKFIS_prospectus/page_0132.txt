@@ -1,0 +1,17 @@
+2024 Yılı Bölgelerine Göre Üniversite Sayısı (Adet)
+
+“ Marmara (OsİçAnadolu =Ege «Akdeniz Oo» Güneydoğu Anadolu = Doğu Anadolu O» Karadeniz
+
+2024 Yılı Bölgelerine Göre Mevcut Üniversite Dağılımı
+
+" Marmara «lg Anadolu »Ege »ÂAkdeniz » Güneydoğu Anadolu » Doğu Anadolu “Karadeniz
+
+(Kaynak: Yüksek Öğretim Bilgi Yönetim Sistemi, https://istatistik.yok.gov.tr/)
+
+Türkiye'de üç büyük şehir olan İstanbul, Ankara ve İzmir şehirlerine bakıldığında toplamda 65
+adet vakıf üniversitesi ve 27 adet de devlet üniversitesi yer almaktadır. Devlet üniversitelerinin
+%217i ve vakıf üniversitelerinin %87’si üç büyük şehirde yer almaktadır. Ankara'da 14 adet
+vakıf üniversitesi ve 8 adet de devlet üniversitesi olmak üzere toplamda 22 adet üniversite
+bulunmaktadır.
+
+3 8 d-463c-bdcf-f38105a3672e

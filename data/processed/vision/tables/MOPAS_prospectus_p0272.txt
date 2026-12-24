@@ -1,0 +1,41 @@
+Halka Arz Eden Pay Sahipleri | Halka Arz Eden Pay Sahipleri | Halka Arz Eden Pay Sahipleri
+No | Ortağın Adı Soyadı | Halka Arz Yapılacak Payların Nominal Tutarı (TL) | Ortak Satışı Yapılacak Payların Halka Arz Sonrası Şirket Sermayesindeki Payı Oranı (%)
+1 | Fatma NARMAN ÜLKÜ | 2.903.258 | 1,06
+2 | Abdülmecit DEMİRER | 2.374.481 | 0,87
+3 | Selahattin ŞEN | 1.676.610 | 0,61
+4 | Hacı Ferşat NARMAN | 1.450.196 | 0,53
+5 | Zekeriya NARMAN | 1.421.536 | 0,52
+6 | Hacı Mustafa NARMAN | 1.308.329 | 0,48
+7 | Hacı Dursun NARMAN | 1.308.329 | 0,48
+8 | Nedim KURT | 924.285 | 0,34
+9 | Eyüp NARMAN | 366.848 | 0,13
+10 | Mahmut Celal SEYREK | 217.816 | 0,08
+11 | Solmaz ŞEN | 94.578 | 0,03
+12 | Murat Selçuk ŞEN | 94.578 | 0,03
+13 | Serpil Tuba ŞEN | 94.578 | 0,03
+14 | Mehmet Serkan ŞEN | 94.578 | 0,03
+Toplam | Toplam | 14.330.000 | 5,25
+
+Halka Arz Öncesi ve Sonrası Sermaye Hakkında Bilgi | Halka Arz Öncesi ve Sonrası Sermaye Hakkında Bilgi | Halka Arz Öncesi ve Sonrası Sermaye Hakkında Bilgi | Halka Arz Öncesi ve Sonrası Sermaye Hakkında Bilgi | Halka Arz Öncesi ve Sonrası Sermaye Hakkında Bilgi | Halka Arz Öncesi ve Sonrası Sermaye Hakkında Bilgi
+Ortağın Adı Soyadı | Ortağın Adı Soyadı | Halka Arz Öncesi | Halka Arz Öncesi | Halka Arz Öncesi | Halka Arz Sonrası | Halka Arz Sonrası
+Ortağın Adı Soyadı | Grubu | Nominal Sermaye (TL) | (%) | Nominal Sermaye (TL) | (%)
+Fatma NARMAN ÜLKÜ | A | 5.750.000 | 20,26 | 5.750.000 | 16,01
+Fatma NARMAN ÜLKÜ | B | 40.848.000 | 20,26 | 37.944.742 | 16,01
+Abdülmecit DEMİRER | A | 5.750.000 | 16,57 | 5.750.000 | 13,09
+Abdülmecit DEMİRER | B | 32.361.000 | 16,57 | 29.986.519 | 13,09
+Selahattin ŞEN | A | 5.750.000 | 11,70 | 5.750.000 | 9,24
+Selahattin ŞEN | B | 21.160.000 | 11,70 | 19.483.390 | 9,24
+Hacı Ferşat NARMAN | A | 5.750.000 | 10,12 | 5.750.000 | 7,99
+Hacı Ferşat NARMAN | B | 17.526.000 | 10,12 | 16.075.804 | 7,99
+Hacı Mustafa NARMAN | A | 5.750.000 | 9,13 | 5.750.000 | 7,21
+Hacı Mustafa NARMAN | B | 15.249.000 | 9,13 | 13.940.671 | 7,21
+Hacı Dursun NARMAN | A | 5.750.000 | 9,13 | 5.750.000 | 7,21
+Hacı Dursun NARMAN | B | 15.249.000 | 9,13 | 13.940.671 | 7,21
+Zekeriya NARMAN | B | 22.816.000 | 9,92 | 21.394.464 | 7,84
+Nedim KURT | B | 14.835.000 | 6,45 | 13.910.715 | 5,10
+Eyüp NARMAN | B | 5.888.000 | 2,56 | 5.521.152 | 2,02
+Mahmut Celal SEYREK | B | 3.496.000 | 1,52 | 3.278.184 | 1,20
+Solmaz ŞEN | B | 1.518.000 | 0,66 | 1.423.422 | 0,52
+Murat Selçuk ŞEN | B | 1.518.000 | 0,66 | 1.423.422 | 0,52
+Serpil Tuba ŞEN | B | 1.518.000 | 0,66 | 1.423.422 | 0,52
+Mehmet Serkan ŞEN | B | 1.518.000 | 0,66 | 1.423.422 | 0,52

@@ -1,0 +1,60 @@
+|| E.6 | Halka arzdan | Sulanma etkisine ilişkin hesaplamalar Şirket'in 30 Eylül
+kaynaklanan 2024 tarihli özel bağımsız denetimden geçmiş konsolide
+sulanma etkisinin | finansal tablolarında yer alan veriler esas alınarak
+miktarı ve yüzdesi | yapılmıştır.
+| Sulanma Etkisi TL
+Halka Arz Öncesi Defter Değeri 3.997.227.000
+Yeni pay alma Halka Arz Öncesi Ödenmiş Sermaye 250.000.000
+hakkı kullanımının | | Halka Arz Öncesi Pay Başına Defter Değeri 15,99
+söz konusu olması | | Halka Ar Fiyat 46,98
+| durumunda, Sermaye Artırımı (nominal TL) 83.333.333
+| mevcut - ~_
+hissedarların halka | | Şi7kete Girecek Brüt Halka Arz Getiri 3.914.999.984
+arzdan pay | | Halka Arz Masrafları 103.000.131
+almamaları | | Şirkete Girecek Net Halka Arz Geliri 3.811.999.853
+durumunda | | Halka arz Sonrası Defter Değeri 7.809.226.853
+sulanma etkisinin | 3133333
+miktarı ve y üzdesi | Halka Arz Sonrası Pay Sayısı 333.
+| Halka Arz Sonrası Pay Başına Defter Değeri 23,43
+| | | Mevcut Ortaklar İçin (pozitif) Sulanma Etkisi (TL) 7,44
+Mevcut Ortaklar İçin (pozitif) Sulanma Etkisi (%) 46,529
+Yeni Ortaklar İçin Sulanma Etkisi (TL) 23,55
+Yeni Ortaklar İçin Sulanma Etkisi (94) -50,13%
+Ortaklık paylarının halka arzı mevcut ortağın rüçhan
+haklarının kısıtlanarak sermaye artırımı şeklinde olacaktır. |
+Buna göre sulanma etkisinin miktarı ve yüzdesine ilişkin
+| hesaplama aşağıdaki tabloda sunulmaktadır.
+| Halka arzdan pay alacaklar için -%50,13 oranında sulanma |
+| etkisi olacak olup 1 TL nominal değerli payı için sulanma
+etkisinin miktarı -23,55 TL'dir.
+Mevcut ortaklar için sulanma etkisi 7,44 TL ve 646,52
+olacaktır.
+
+E.7 | Talepte (o bulunan | Talepte bulunan yatırımcılardan, talepte bulunmak için özel
+yatırımcılardan bir ücret alınmayacaktır. Ancak bu amaçla hesap açmak, hak
+talep edilecek | ettikleri payları başka yetkili kuruluşun hesabına
+tahmini maliyetler | virmanlamak veya para iadesine ilişkin EFT yapmak
+
+| hakkında bilgi istemeleri durumunda, konsorsiyum üyesi olan yetkili
+kuruluşlar arasında farklılık gösteren çeşitli maliyetlere
+katlanmak zorunda kalabileceklerdir.
+
+3. BAĞIMSIZ DENETÇİLER
+
+3.1. izahname’de yer alan finansal tablo dönemleri itibarıyla ihraççının bağımsız deneği bizi
+kuruluşlarının ticaret unvanları ile adresleri (üye oldukları profesyonel és
+
+kuruluşları ile birlikte):
+
+Şirket, 2021 yılı içerisinde PwC Bağımsız Denetim ve Serbest Muhasebeği
+en yatırım bankacılığı kurulum danışmanlık hizmeti aldığı için bağı
+
+Müş
+
+ün
+
+Doğrulama YE İKİ man- dogruk ama
+
+j
+
+43-81 nae -dd4e5071e

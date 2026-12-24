@@ -1,0 +1,29 @@
+stem,category,pct_min,pct_max,ocr_verdict,sum_check,verified,ocr_evidence
+AKFIS_prospectus,Finansal borçluluk seviyesinin azaltılması,35.0,45.0,silent,ok,0,
+AKFIS_prospectus,Yatırım Finansmanı,55.0,65.0,silent,ok,0,
+AKFIS_prospectus,İşletme Sermayesi İhtiyacı,0.0,10.0,silent,ok,0,
+BALSU_prospectus,Halen devam etmekte olan yurt içi ve yurt dışı yatırımlarına ek kaynak ve yurt içi yeni yatırımlara kaynak sağlamak,40.0,40.0,agree,ok,1,Halen devam etmekte olan yurt içi ve yurt dışı 40
+BALSU_prospectus,Yapılacak yatırımların etkisiyle ortaya çıkacak işletme sermayesi ihtiyacını karşılamak için işletme sermayesinin güçlendirilmesini sağlamak,30.0,30.0,agree,ok,1,Yapılacak yatırımların etkisiyle ortaya çıkacak işletme 30
+BALSU_prospectus,Banka kredilerinin ödenmesi yoluyla finansman giderlerinin azaltılmasını ve karlılığın artırılmasını sağlamak,30.0,30.0,agree,ok,1,Banka kredilerinin ödenmesi yoluyla finansman 30
+CITAS_part1,İşletme Sermayesinin Güçlendirilmesi,30.0,40.0,silent,ok,0,
+CITAS_part1,Yurt İçi Yeni Şube Yatırımları ile Diğer Alternatif Yatırım Fırsatlarının Değerlendirilmesi,30.0,40.0,conflict,ok,0,-  9.125.000 TL nominal değerdeki %25 oranındaki kısmı Yurt
+CITAS_part1,Yurt İçi Yeni Depo Yatırımları,10.0,20.0,silent,ok,0,
+CITAS_part1,GES Yatırımı,10.0,20.0,silent,ok,0,
+CITAS_part2,İşletme Sermayesinin Güçlendirilmesi,30.0,40.0,agree,ok,1,a) İşletme Sermayesi Güçlendirilmesi: Şirket net halka arz gelirinin %30 – %40 tutarındaki
+CITAS_part2,Yurt İçi Yeni Şube Yatırımları ile Diğer Alternatif Yatırım Fırsatlarının Değerlendirilmesi,30.0,40.0,silent,ok,0,
+CITAS_part2,Yurt İçi Yeni Depo Yatırımları,10.0,20.0,agree,ok,1,c) Yurt İçi Yeni Depo Yatırımları: Şirket net halka arz gelirinin %10 – %20 tutarındaki kısmı
+CITAS_part2,GES Yatırımı,10.0,20.0,agree,ok,1,"d) GES Yatırımı: Şirket net halka arz gelirinin %10 – %20 tutarındaki kısmı ile, yürüttüğü"
+DSTKF_prospectus,faktoring işlemlerinin finansmanı,100.0,100.0,silent,ok,0,
+EGEGY_prospectus,Modernyaka projesinin finansmanı,45.0,45.0,silent,ok,0,
+EGEGY_prospectus,Kekliktepe projesinin finansmanı,40.0,40.0,agree,ok,1,Kekliktepe projesinin finansmanı 40
+EGEGY_prospectus,Diğer projelerin finansmanı,10.0,10.0,agree,ok,1,Diğer projelerin finansmanı 10
+EGEGY_prospectus,Pazarlama ve genel yönetim giderlerini finansmanı,5.0,5.0,silent,ok,0,
+GLRMK_prospectus,Makine ve Ekipman Alımı,45.0,50.0,silent,ok,0,
+GLRMK_prospectus,KÖİ Projesi İşletme Sermayesi,30.0,35.0,silent,ok,0,
+GLRMK_prospectus,Finansman Maliyetinin Azaltılması,20.0,25.0,silent,ok,0,
+MOPAS_prospectus,"%40 ila %45’inin yeni mağaza yatırımlarında,",40.0,45.0,silent,ok,0,
+MOPAS_prospectus,"%15 ila %20’sinin güneş enerjisi santrali yatırımlarında,",15.0,20.0,agree,ok,1,"— %15 ila %20’sinin güneş enerjisi santrali yatırımlarında,"
+MOPAS_prospectus,"%15’inin tarımsal yatırımlarda,",15.0,15.0,conflict,ok,0,"— %5’inin tarımsal yatırımlarda,"
+MOPAS_prospectus,"%15’inin işletme sermayesinin güçlendirilmesinde,",15.0,15.0,silent,ok,0,
+MOPAS_prospectus,"%10’unun e-ticaret ve teknoloji yatırımlarında kullanılmasında,",10.0,10.0,silent,ok,0,
+VSNMD_prospectus,Devam Etmekte Olan Yeni Yatırımların Finansmanı Amacıyla Edinilen Kredilerin Kapatılması,20.0,25.0,silent,mismatch,0,

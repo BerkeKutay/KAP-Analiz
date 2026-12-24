@@ -1,0 +1,16 @@
+C—SERMAYE PİYASASI ARACI | C—SERMAYE PİYASASI ARACI
+C.1 | İhraç edilecek ve/veya borsada işlem görecek sermaye piyasası aracının menkul kıymet tanımlama numarası (ISIN) dahil tür ve gruplarına ilişkin bilgi | Şirket'in çıkarılmış sermayesini temsil eden paylar A Grubu ve B Grubu olmak üzere 2 (iki) gruba ayrılmıştır.
+İhraç edilecek ve Şirket'in Borsa İstanbul'da işlem görecek sermaye piyasası aracı, Şirket'in hamiline yazılı B Grubu paylarıdır.
+Söz konusu payların ISIN numarası İzahname tarihi itibarıyla belirlenmemiş olup bu paylara ilişkin ISIN numarası Kurul onayının ardından Takasbank'tan temin edilecek ve MKK nezdinde kaydileştirilecektir.
+Halka Arz Edilen Paylar'ın hiçbir imtiyazı yoktur.
+C.2 | Sermaye piyasası aracının ihraç edileceği para birimi | Paylar Türk Lirası cinsinden satışa sunulacaktır.
+C.3 | İhraç edilmiş ve bedelleri tamamen ödenmiş pay sayısı ile varsa bedeli tam ödenmemiş pay sayısı | Şirket'in çıkarılmış sermayesi 150.000.000 TL olup bu sermaye her biri 1,00 TL nominal değerde toplam 150.000.000 adet paydan oluşmaktadır. Bu sermayenin tamamı muvazaadan ari bir şekilde tamamen ödenmiştir.
+Her bir payın nominal değeri | Şirket'in payları her biri 1,00 TL nominal değerde olmak üzere 2 (iki) ayrı gruba ayrılmış olup; toplamda 150.000.000 adet payın 30.000.000 adedi nama yazılı A Grubu paydan ve 120.000.000 adedi hamiline yazılı B Grubu paydan oluşmaktadır.
+C.4 | Sermaye piyasası aracının sağladığı haklar hakkında bilgi | Halka Arz Edilen Paylar, ilgili mevzuat uyarınca, pay sahiplerine aşağıdaki çeşitli hakları sağlamaktadır: (i) Kar Payı Hakkı, (ii) Oy Hakkı, (iii) Yeni Pay Alma Hakkı, (iv) Ortaklıktan Ayrılma Hakkı, (v) Ortaklıktan Çıkarma ve Satma Hakkı, (vi) Tasfiye Halinde Tasfiye Bakiyesine Katılım Hakkı, (vii) Bedelsiz Pay Edinme Hakkı, (viii) Genel Kurula Davet ve Katılma Hakkı, (ix) Bilgi Alma ve İnceleme Hakkı, (x) İptal Davası Açma Hakkı, (xi) Azınlık Hakları ve (xii) Özel Denetim İsteme Hakkı
+C.5 | Sermaye piyasası aracının devir ve tedavülünü kısıtlayıcı hususlar hakkında bilgi | Halka Arz Edilen Paylar üzerinde, payların devir ve tedavülünü kısıtlayıcı veya pay sahibinin haklarını kullanmasına engel olacak kayıt bulunmamaktadır.
+C.6 | Halka arz edilen sermaye piyasası araçlarının borsada işlem görmesi için başvuru yapılıp yapılmadığı veya yapılıp yapılmayacağı hususu ile | Halka arz sonrasında payların Borsa İstanbul Yıldız Pazar'da işlem görmesi için 15.11.2024 tarihinde Borsa İstanbul'a başvuruda bulunulmuştur.
+Borsa İstanbul'un görüşü işbu İzahname'nin "Borsa Görüşü" kısmında yer almaktadır.
+Çitlekçi Mağazacılık Gıda A.Ş. | Tunçlar Yatırım Holding A.Ş. | Tera Yatırım Menkul Değerler A.Ş.
+27 | 27
+Doğrulama Kodu: 46269db6-02f9-4fa7-9e61-4e45e77545f4
+https://spk.gov.tr/dokuman-dogrulama

@@ -1,0 +1,18 @@
+Lokasyon Bazlı Çalışan Personel 36.09.2024 İtibarıyla | Çelemli Fabrikası | Çukurova Fabrikası | Narlı Fabrikası | Merkez | İnşaat | Toplam
+Beyaz Yakalı Personel | 14 | 3 | 13 | 16 | - | 46
+Mavi Yakalı Personel | 68 | 45 | 90 | 0 | 1 | 204
+Toplam | 82 | 48 | 103 | 16 | 1 | 250
+
+Pay Sahipleri | Nama/ Hamiline | Grubu | Pay Nominal Değeri | Toplam (TL) | Sermayeye Oranı (%) | Oy Hakkı Oranı (%)
+Urla Makina Sanayi ve Ticaret A.Ş. | Nama | B | 1 TL | 50.000.000 | 50,00 | 27.78
+Nejla ÖZTÜRE | Nama | B | 1 TL | 12.250.100 | 12,25 | 6.81
+Ecmel ÖZTÜRE | Nama | A | 1 TL | 6.176.670 | 6,18 | 17.16
+Ecmel ÖZTÜRE | Nama | B | 1 TL | 5.172.930 | 5,17 | 2.87
+Cem ÖZTÜRE | Nama | A | 1 TL | 6.176.670 | 6,18 | 17.16
+Cem ÖZTÜRE | Nama | B | 1 TL | 5.172.930 | 5,17 | 2.87
+Can ÖZTÜRE | Nama | A | 1 TL | 6.176.670 | 6,18 | 17.16
+Can ÖZTÜRE | Nama | B | 1 TL | 5.172.930 | 5,17 | 2.88
+Nezih ÖZTÜRE | Nama | A | 1 TL | 1.469.990 | 1,47 | 4.08
+Nezih ÖZTÜRE | Nama | B | 1 TL | 1.231.110 | 1,23 | 0.68
+Murat SAN | Nama | B | 1 TL | 1.000.000 | 1,00 | 0.55
+TOPLAM | ? | ? | ? | 100.000.000 | 100,00 | ?

@@ -1,0 +1,66 @@
+faaliyetlerin maddi olmayan duran varlıklara bağımlılık derecesi hakkında
+bilgiler:
+
+Şirket'in sahip olduğu maddi olmayan duran varlıklar yazılımlardan oluşmaktadır.
+Kullanılmakta olan yazılımlar Şirket'in faaliyetlerini sürdürebilmesi için önemli bir destek
+unsurudur. Şirket düzenli olarak ihtiyacı olan yazılım lisanslarını yenilemektedir. Bu
+lisansların yenilenememesi durumunda faydalanılabilecek farklı alternatifler de mevcuttur.
+
+9.2.3. İşletme içi yaratılan maddi olmayan duran varlıkların bulunması halinde,
+izahnamede yer alması gereken finansal tablo dönemleri itibarıyla bu varlıklar
+için yapılan geliştirme harcamalarının detayı hakkında bilgi:
+
+Yoktur.
+
+9.2.4. Maddi olmayan duran varlıkların rayiç/gerçeğe uygun değerinin bilinmesi
+halinde rayiç değer ve dayandığı değer tespit raporu hakkında bilgi:
+
+Yoktur.
+
+9.2.5. Maddi olmayan duran varlıkların kullanımını veya satışını kısıtlayan sözleşmeler
+veya diğer kısıtlayıcı hükümler hakkında bilgi:
+Yoktur.
+
+9.2.6. Maddi olmayan duran varlıklar içerisinde şerefiye kaleminin bulunması halinde,
+izahnamede yer alması gereken finansal tablo dönemleri itibarıyla şerefiye
+edinimine yol açan işlemler hakkında bilgi:
+
+Yoktur.
+
+10. & FAALİYETLERE VE FİNANSAL DURUMA İLİŞKİN
+DEĞERLENDİRMELER
+
+10.1. Finansal durum:
+
+10.1.1. İhraççının izahname’de yer alması gereken finansal tablo dönemleri itibarıyla
+finansal durumu, finansal durumunda yıldan yıla meydana gelen değişiklikler ve bu
+değişikliklerin nedenleri:
+
+Şirket'in 31 Aralık 2021, 31 Aralık 2022, 31 Aralık 2023 yıl sonları ve 30 Eylül 2024 ara
+dönemine ait özel bağımsız denetimden geçmiş konsolide finansal durum tabloları aşağıda yer
+almaktadır.
+
+v Özel Bağımsız Denetimden Geçmiş
+VARLIREAR(BiNEL) 31.12.2021 31.12.2022 31.12.2023 30.09.2024
+Nakit, Nakit Benzerleri ve Merkez Bankası 311.585 220.418 744.797 3.960.994
+Türev Finansal Varlıklar 3.523 864 21.023 9.578
+Gelire Yansıtılan Finansal Varlıklar (Net) 348.687 805.347 1.032.441
+İtfa Edilmiş Maliyeti ile Ölçülen Finansal Varlıklar (Net) | 1.806.381 4.461.827 6.754.447 34
+Faktoring Alacakları 1.802.933 4.284.743 6.618.296
+İtfa Edilmiş Maliyeti ile Ölçülen Finansal Varlıklar 176.871 136.151
+Takipteki Alacaklar 21.240 8.916 8.527
+Beklenen Zarar Karşılıkları / Özel Karşılıklar (9) (17.792) (8.703) (8.527)
+
+Maddi Duran Varlıklar (Net) 8.374 12.208 55.175
+Maddi Olmayan Duran Varlıklar (Net) 1.186 22.391 57.358
+
+|
+
+Yeri MEW
+NONI
+
+86
+LER
+
+ai
+Dogrulama Kes 88 Ge Pid aR Uman loon ians e,dd4e507 1ec95

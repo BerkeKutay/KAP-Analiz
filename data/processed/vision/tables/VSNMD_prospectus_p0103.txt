@@ -1,0 +1,15 @@
+Hacim Bakımından En Büyük 10 Müşteriye İlişkin Bilgiler (Tutar Bazında)
+No. | 31.12.2021 | 31.12.2021 | 31.12.2021 | 31.12.2022 | 31.12.2022 | 31.12.2022 | 31.12.2023 | 31.12.2023 | 31.12.2023 | 30.09.2024 | 30.09.2024 | 30.09.2024
+No. | Müşteri | Satış (Milyon TL) | % | Müşteri | Satış (Milyon TL) | % | Müşteri | Satış (Milyon TL) | % | Müşteri | Satış (Milyon TL) | %
+1 | Müşteri 1 | 260,81 | 28 | Müşteri 1 | 307,73 | 22 | Müşteri 1 | 244,48 | 18 | Müşteri 4 | 97,19 | 12
+2 | Müşteri 3 | 86,86 | 9 | Müşteri 2 | 201,00 | 14 | Müşteri 4 | 152,70 | 11 | Müşteri 2 | 48,40 | 6
+3 | Müşteri 5 | 63,57 | 7 | Müşteri 3 | 101,91 | 7 | Müşteri 3 | 93,50 | 7 | Müşteri 3 | 42,99 | 5
+4 | Müşteri 2 | 60,11 | 6 | Müşteri 5 | 59,58 | 4 | Müşteri 2 | 92,03 | 7 | Müşteri 13 | 39,72 | 5
+5 | Müşteri 7 | 46,82 | 5 | Müşteri 11 | 45,99 | 3 | Müşteri 9 | 53,65 | 4 | Müşteri 5 | 36,41 | 4
+6 | Müşteri 10 | 26,97 | 3 | Müşteri 6 | 33,62 | 2 | Müşteri 6 | 50,70 | 4 | Müşteri 6 | 30,40 | 4
+7 | Müşteri 8 | 18,46 | 2 | Müşteri 14 | 33,57 | 2 | Müşteri 5 | 48,24 | 4 | Müşteri 12 | 29,20 | 4
+8 | Müşteri 16 | 16,66 | 2 | Müşteri 10 | 30,35 | 2 | Müşteri 8 | 39,76 | 3 | Müşteri 1 | 28,85 | 3
+9 | Müşteri 12 | 14,88 | 2 | Müşteri 9 | 28,90 | 2 | Müşteri 13 | 37,20 | 3 | Müşteri 7 | 25,32 | 3
+10 | Müşteri 17 | 10,40 | 1 | Müşteri 8 | 26,90 | 2 | Müşteri 7 | 36,66 | 3 | Müşteri 15 | 25,15 | 3
+11 | diğer | 319,75 | 35 | diğer | 527.91 | 38 | diğer | 490.77 | 37 | diğer | 426.57 | 51
+ | Toplam Satışlar | 925,31 | 100 | Toplam Satışlar | 1397,45 | 100 | Toplam Satışlar | 1339.69 | 100 | Toplam Satışlar | 830,20 | 100

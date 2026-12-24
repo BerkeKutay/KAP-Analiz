@@ -1,0 +1,54 @@
+* Yurt içi ve yurt dışı talep yetersizliğidir.
+10.3. İhraççının borçluluk durumu
+
+Özel Bağımsız Denetimden Geçmiş
+Borçluluk Durumu (Bin TL) 30.09.2024
+Kısa vadeli yükümlülükler 5.700.731
+Garantili 0
+Teminatlı 5.700.731
+Garantisiz/Teminatsız 0
+Uzun vadeli yükümlülükler (uzun vadeli borçların kısa vadeli kısımları hariç) 15.307.761
+Garantili 0
+Teminatlı 15.307.761
+Garantisiz/Teminatsız 0
+Kısa ve Uzun Vadeli Yükümlülükler Toplamı 21.008.492
+Özkaynaklar 19.376.382
+Ana Ortaklığa Ait Özkaynaklar 19.368.521
+Çıkarılmış sermaye 569.743
+Sermaye düzetme farkları 5.873.942
+Paylara ilişkin primler 1.514.615
+Kardan Ayrılan Kısıtlanmış Yedekler 306.523
+Diğer Yedekler 11.103.698
+Kontrol Gücü Olmayan Paylar 7.861
+TOPLAM KAYNAKLAR 40.384.874
+Net Borçluluk Durumu
+A. Nakit 1.224
+B. Nakit Benzerleri 581.010
+C. Alım Satım Amaçlı Finansal Varlıklar (*) 422.869
+D. Likidite (A+B+C) 1.005.103
+E. Kısa Vadeli Finansal Alacaklar 0
+F. Kısa Vadeli Banka Kredileri 1.633.306
+G. Uzun Vadeli Banka Kredilerinin Kısa Vadeli Kısmı 4.067.425
+H. Diğer Uzun Vadeli Finansal Borçların Kısa Vadeli Kısmı 0
+I. Kısa Vadeli Finansal Borçlar (F+G+H) 5.700.731
+J. Kısa Vadeli Net Finansal Borçluluk (I-E-D) 4.695.628
+K. Uzun Vadeli Banka Kredileri 15.307.761
+L. Tahviller 0
+M. Diğer Uzun Vadeli Finansal Borçlar 0
+N. Uzun Vadeli Finansal Borçluluk (K+L+M) 15.307.761
+O. Net Finansal Borçluluk (J+N) 20.003.389
+
+©) 29 Mart 2024 tarihinde alınan yönetim kurulu neticesinde, Şirket'e ait bazı gayrimenkullerin Akfen
+Gayrimenkul Portföy Yönetimi A.Ş. Birinci Gayrimenkul Yatırım Fonu'na devredilmesi karşılığında
+alınan katılım fonu tutarlarından oluşmaktadır.
+
+Diğer taraftan, SPK'nın 15.11.2023 tarih ve 70/1535 sayılı kararı ile onaylanan 1.000.000.000 TL ihraç
+tavan tutarına ilişkin onaylı ihraç belgesi kapsamında olmak üzere, Şirket tarafından 24.10.2024
+tarihinde, yurt içinde halka arz edilmeksizin nitelikli yatırımcıya satış suretiyle, 300.000.000_TL.
+nominal değerli, 364 gün vadeli (24.10.2025 vade tarihli) finansman bonosu ihracı gerçekleşti# imi
+
+P. 0670 ANKARA
+
+) l
+
+a  ses0r2e

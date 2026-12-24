@@ -1,0 +1,59 @@
+Bin TL 31.12.2021 | 31.12.2022 | 31.12.2023 | 30.09.2024
+Değişken faizli finansal araçlar -35.578.976 | -26.640.635 | -23.909.068 | -18.983.464
+Finansal yükümlülükler -35.578.976 | -26.640.635 | -23.909.068 | -18.983.464
+
+Faiz oranı riski, piyasa faiz oranlarındaki değişimler nedeniyle bir finansal enstrümanın gerçeğe
+uygun değerinin veya gelecekteki nakit akışlarının dalgalanabileceği riski ifade eder. İlişkili
+taraflara borçlar ile finansal varlıklara ait faiz oranları sabitlenmiştir. Şirket'in piyasa faiz
+oranlarındaki değişimlerden kaynaklı riski esas olarak değişken faizli kredilerinden
+kaynaklanmaktadır. Kredi sözleşmesine göre banka kredilerinin Isparta Şehir Hastanesi için
+%50’ lik (ABD Doları kredi diliminin %100’ luk kısmı), Tekirdağ Şehir Hastanesi için 2670'lik,
+Eskişehir Şehir Hastanesi için ise %60’hk kısmı kredinin vadesi boyunca faiz oranlarındaki
+dalgalanmalarına karşı korunmaktadır.
+
+30.09.2024, 31.12.2023, 31.12.2022 ve 31.12.2021 tarihleri itibarıyla faiz oranlarının 1 puan
+artması durumunda vergi öncesi konsolide kar veya zarar ve diğer kapsamlı gelir tablosu
+aşağıdaki şekilde etkilenecektir. Analiz yapılırken, başta döviz kurları olmak üzere diğer bütün
+değişkenlerin sabit kaldığı varsayılmıştır.
+
+Bin TL 31.12.2021 | 31.12.2022 | 31.12.2023 | 30.09.2024
+Sabit Faizli Finansal Araçlar -6.784 329 2.775 -14.612
+Finansal Varlıklar 11.002 7.249 5.781 5.638
+Finansal Yükümlülükler -17.786 -6.920 -3.006 -20.250
+Değişken Faizli Finansal Araçlar -355.790 -266.406 -239.091 -189.835
+Finansal Yükümlülükler -355.790 -266.406 -239.091 -189.835
+
+Akfen İnşaat Grubu'nun faiz takas sözleşmelerinden kaynaklı türev araçları ilk olarak sözleşme
+tarihindeki gerçeğe uygun değerini yansıtan elde etme maliyeti üzerinden kayda alınmakta ve
+kayda alınmalarını izleyen dönemlerde gerçeğe uygun değer ile değerlenmektedir. 30.09.2024,
+31.12.2023, 31.12.2022 ve 31.12.2021 tarihleri itibarıyla türev araçlardan kaynaklanan
+
+yükümlülükler aşağıdaki gibidir:
+
+Bin TL 31.12.2021 | 31.12.2022 | 31.12.2023| 30.09.2024
+Türev araçlardan doğan varlıklar 0 344.979 382.350 204.787
+- Kısa vadeli
+
+Türev araçlardan doğan varlıklar 0 824.839 233.358 87.681
+- Uzun vadeli
+
+Türev araçlardan kaynaklanan
+
+yükümlülükler - Kısa vadeli S2. g 0 ç
+Türev araçlardan kaynaklanan
+
+yükümlülükler - Uzun vadeli #26584 d 0 4
+Toplam -1.031.715 | 1.169.818 615.708 292.468
+
+Sncesi LIBOR kullanılmaktaydı); Eskişehir Şehir Hastanesi için kullanılan kredilerin %60" na;
+
+Tekirdağ Şehir Hastanesi için ise alınan kredilerin %70’ine—faiz oranı takas işlemi
+
+yapılmıştır.
+
+11.4. İşletme sermayesi beyanı:
+
+işim
+
+vc
+0-0)

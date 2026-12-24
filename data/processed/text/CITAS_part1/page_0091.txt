@@ -1,0 +1,113 @@
+Çitlekçi Mağazacılık  
+Gıda A.Ş. 
+Tunçlar Yatırım  
+Holding A.Ş. 
+Tera Yatırım  
+Menkul Değerler A.Ş.  
+90 
+İl 
+İlçe 
+Şube İsimleri 
+Mağaza Sayısı 
+Yenimahalle 
+Konya Yolu Şubesi 
+Etimesgut 
+Şaşmaz Şubesi 
+Yenimahalle 
+Çiftlik Şubesi 
+Yenimahalle 
+Podium Şubesi 
+Yenimahalle 
+Bulvar Şubesi 
+Gölbaşı 
+İncek Şubesi 
+Çankaya 
+Kule Şubesi 
+Çankaya 
+Çankaya Şubesi 
+Mamak 
+Nato Yolu Şubesi 
+Mamak 
+Lalahan Şubesi 
+Gölbaşı 
+Gölbaşı Şubesi 
+Etimesgut 
+Eryaman Şubesi 
+Kocaeli 
+Başiskele 
+Sembol Şubesi 
+4 Mağaza 
+İzmit 
+Paus Park Şubesi 
+Başiskele 
+Başiskele Şubesi 
+Gölcük 
+Gökcük Şubesi 
+Konya 
+Selçuklu 
+Konya Selçuklu Şubesi 
+2 Mağaza 
+Karatay 
+Konya Karatay Şubesi 
+Kırıkkale 
+Yahşihan 
+Kırıkkale Merkez Şubesi 
+2 Mağaza 
+Yahşihan 
+Otoban Şubesi 
+Bursa 
+Nilüfer 
+Bursa Nilüfer Şubesi 
+5 Mağaza 
+Osmangazi 
+Bursa Panayır Şubesi 
+Nilüfer 
+Bursa Beşevler Şubesi 
+Nilüfer 
+Bursa Emirler Şubesi 
+İnegöl 
+Bursa İnegöl Şubesi 
+Kayseri 
+Melikgazi 
+Kayseri Şeker Şubesi 
+3 Mağaza 
+Melikgazi 
+Kayseri Kartal Şubesi 
+Melikgazi 
+Talas Şubesi 
+Afyon 
+Merkez 
+Afyon Şubesi 
+1 Mağaza 
+Çorum 
+Merkez 
+Çorum Şubesi 
+1 Mağaza 
+Yozgat 
+Merkez 
+Yozgat Şubesi 
+1 Mağaza 
+İstanbul 
+Ataşehir 
+İstanbul Ataşehir Şubesi 
+1 Mağaza 
+Samsun 
+Atakum 
+Samsun Atakum Şubesi 
+1 Mağaza 
+Balıkesir 
+Susurluk 
+Balıkesir Susurluk Şubesi 
+1 Mağaza 
+İzmir 
+Gaziemir 
+İzmir Gaziemir Şubesi 
+2 Mağaza 
+Gaziemir 
+İzmir Akçay Şubesi 
+TOPLAM 
+41 Mağaza* 
+(*) Şirket’in Batı Yolu Şube Yatırımı kapsamında açılması planlanan şube de harita görselinde il bazındaki şube 
+dağılımında dikkate alınmıştır. Bu çerçevede, haritada Ankara’da 18 adet şube görünmekte ise de Batı Yolu Şubesi işbu 
+İzahname tarihi itibarıyla henüz ticaret sicilinde tescil edilerek kurulmadığından, Ankara’daki fiilen tescilli şube sayısı 
+17’dir.

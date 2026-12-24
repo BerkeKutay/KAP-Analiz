@@ -1,0 +1,252 @@
+Çitlekçi Mağazacılık  
+Gıda A.Ş. 
+Tunçlar Yatırım  
+Holding A.Ş. 
+Tera Yatırım  
+Menkul Değerler A.Ş.  
+81 
+Yatırımlar 
+Yatırımın 
+Başladığı 
+Yıl 
+Yatırım 
+Bedeli  
+(TL) 
+Harcama 
+Tutarı  
+(TL) 
+Finansman 
+Şekli 
+Niteliği 
+Tamamlanma 
+Durumu 
+(%) ve Yılı 
+Konumu 
+Selçuklu Şube 
+2024 
+ 
+20.508.317 
+ 
+20.508.317 
+Özkaynak 
+Kuruyemiş 
+Satış 
+Mağazası 
+100/2024 
+Selçuklu/Konya 
+Karatay Şubesi 
+2024 
+ 
+26.014.237 
+ 
+26.014.237 
+Özkaynak 
+Kuruyemiş 
+Satış 
+Mağazası 
+100/2024 
+Karatay/Konya 
+Nato Yolu Şubesi 
+2024 
+ 
+18.666.906 
+ 
+18.666.906 
+Özkaynak 
+Kuruyemiş 
+Satış 
+Mağazası 
+100/2024 
+Mamak/Ankara 
+Gökcük Şube 
+2024 
+ 
+30.204.083 
+ 
+30.204.083 
+Özkaynak 
+Kuruyemiş 
+Satış 
+Mağazası 
+100/2024 
+Gölcük/Kocaeli 
+Afyon Şubesi 
+2024 
+ 
+20.594.763 
+ 
+20.594.763 
+Özkaynak 
+Kuruyemiş 
+Satış 
+Mağazası 
+100/2024 
+Merkez/Afyon 
+Bursa Beşevler   
+Şubesi 
+2024 
+ 
+10.466.081 
+ 
+10.466.081 
+Özkaynak 
+Kuruyemiş 
+Satış 
+Mağazası 
+100/2024 
+Nilüfer/Bursa 
+Lalahan Şubesi 
+2024 
+ 
+9.048.485 
+ 
+9.048.485 
+Özkaynak 
+Kuruyemiş 
+Satış 
+Mağazası 
+100/2025 
+Mamak/Ankara 
+Gölbaşı Şubesi 
+2024 
+ 
+88.952.147 
+ 
+88.952.147 
+Özkaynak 
+Kuruyemiş 
+Satış 
+Mağazası 
+100/2025 
+Gölbaşı/Ankara 
+Ankara Merkez 
+Depo 
+2025 
+ 
+67.881.024 
+ 
+67.881.024 
+Özkaynak 
+Kuruyemiş 
+Dağıtım 
+Deposu 
+100/2025 
+Yenimahalle/ 
+Ankara 
+Talas Şubesi 
+2025 
+ 
+28.117.330 
+ 
+28.117.330 
+Özkaynak 
+Kuruyemiş 
+Satış 
+Mağazası 
+100/2025 
+Talas/Kayseri 
+Eryaman Şubesi 
+2025 
+ 
+28.383.364 
+ 
+28.383.364 
+Özkaynak 
+Kuruyemiş 
+Satış 
+Mağazası 
+100/2025 
+Eryaman/Ankara 
+Yozgat Şubesi 
+2025 
+ 
+25.924.629 
+ 
+25.924.629 
+Özkaynak 
+Kuruyemiş 
+Satış 
+Mağazası 
+100/2025 
+Merkaz/Yozgat 
+Bursa Emirler 
+Şubesi 
+2025 
+ 
+24.977.776 
+ 
+24.977.776 
+Özkaynak 
+Kuruyemiş 
+Satış 
+Mağazası 
+100/2025 
+Nilüfer/Bursa 
+İstanbul Ataşehir 
+Şubesi 
+2025 
+ 
+35.532.192 
+ 
+35.532.192 
+Özkaynak 
+Kuruyemiş 
+Satış 
+Mağazası 
+100/2025 
+Ataşehir/İstanbul 
+Samsun Atakum 
+Şubesi 
+2025 
+ 
+27.400.251 
+ 
+27.400.251 
+Özkaynak 
+Kuruyemiş 
+Satış 
+Mağazası 
+100/2025 
+Atakum/Samsun 
+İzmir Gaziemir 
+Şubesi 
+2025 
+ 
+29.644.279 
+ 
+29.644.279 
+Özkaynak 
+Kuruyemiş 
+Satış 
+Mağazası 
+100/2025 
+Gaziemir/İzmir 
+İzmir Akçay 
+Şubesi 
+2025 
+ 
+43.137.640 
+ 
+43.137.640 
+Özkaynak 
+Kuruyemiş 
+Satış 
+Mağazası 
+100/2026 
+Gaziemir/İzmir 
+Balıkesir Susurluk 
+Şubesi 
+2025 
+ 
+27.089.719 
+ 
+27.089.719 
+Özkaynak 
+Kuruyemiş 
+Satış 
+Mağazası 
+100/2026 
+Balıkesir/Susurluk 
+Yukarıdaki tabloda detaylarına yer verilen Şirket’in önemli maddi duran varlık yatırımları ağırlıklı 
+olarak yeni şube açılışlarına ilişkindir. Anılan bu şubeler, Şirket’in satış faaliyetleri için kullanılan 
+perakende satış noktaları olarak faaliyet göstermekte olup bu doğrultuda Şirket anılan bu yatırımları

@@ -1,0 +1,21 @@
+Ana Ürün Grupları / TL | 31.12.2021 | Satış Payı (%) | 31.12.2022 | Satış Payı (%) | 31.12.2023 | Satış Payı (%)
+Sönmemiş Kireç (Kalsiyum Oksit) | 26.784.050 | 100 | 49.204.294 | 100 | 39.011.783 | 93
+Sönmüş Kireç (Kalsiyum Hidroksit) | - | - | - | - | 2.894.896 | 7
+Agrega | - | - | - | - | - | -
+Nem ve Gaz Giderici Vikalo | - | - | - | - | - | -
+TOPLAM | 26.784.050 | 100 | 49.204.294 | 100 | 41.906.679 | 100
+
+Ana Ürün Grupları / TL | 01.01.2023-30.09.2023 | Satış Payı (%) | 01.01.2024-30.09.2024 | Satış Payı (%)
+Sönmemiş Kireç (Kalsiyum Oksit) | 25.063.455 | 100 | 34.193.885 | 75
+Sönmüş Kireç (Kalsiyum Hidroksit) | 0 | 0 | 8.371.628 | 18
+Agrega | 0 | 0 | 2.873.502 | 7
+Nem ve Gaz Giderici Vikalo | 0 | 0 | 0 | 0
+TOPLAM | 25.063.455 | 100 | 45.439.015 | 100
+
+Kireç Grubu
+Ton/Yıl | 31.12.2021 | 31.12.2022 | 31.12.2023
+Ana Ürün Grubu | Üretim Miktarı | Satış Miktarı | Toplam Satış Miktarları İçindeki Payı (%) | Üretim Miktarı | Satış Miktarı | Toplam Satış Miktarları İçindeki Payı (%) | Üretim Miktarı | Satış Miktarı | Toplam Satış Miktarları İçindeki Payı (%)
+Sönmemiş Kireç (Kalsiyum Oksit) | 399.773 | 399.683 | 92 | 385.486 | 384.673 | 90 | 331.844 | 334.935 | 88
+Sönmüş Kireç (Kalsiyum Hidroksit) | 27.138 | 27.619 | 6 | 32.464 | 31.199 | 7 | 32.907 | 33.413 | 9
+Nem ve Gaz Giderici Vikalo | 7.574 | 7.666 | 2 | 9.935 | 9.914 | 2 | 11.086 | 11.134 | 3
+TOPLAM | 434.485 | 434.968 | 100 | 427.885 | 425.786 | 100 | 375.837 | 379.482 | 100

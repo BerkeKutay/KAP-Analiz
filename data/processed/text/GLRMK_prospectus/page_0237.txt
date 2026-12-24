@@ -1,0 +1,65 @@
+Teminat tutarlarının hesaplanmasında, kullanılan varlığın asgari adet, adet katları ve birim
+tutarları dikkate alınarak, teminat gösterilen varlık adedi asgari adedin altında kalmayacak ve
+kesirli ve/veya ilgili varlık için belirtilen katların dışında bir adet oluşmayacak şekilde yukarı
+yuvarlama yapılabilecektir.
+
+Hesaplarında bulunan varlıkları teminata vermek suretiyle talepte bulunan Yurt İçi Bireysel
+Yatırımcı ve Yüksek Talepte Bulunan Yatırımcı olarak başvuranlar;
+
+— Dağıtım listelerinin açıklandığı günü takip eden ikinci iş günü saat 12:00’a kadar
+dağıtım listesine göre almayı hak ettikleri payın bedelini nakden ödeyebilirler. Bu
+durumda, teminata alınan varlıklar üzerindeki bloke aynı gün kaldırılır.
+
+— Dağıtım listelerinin açıklandığı günü takip eden ikinci iş günü saat 12:00'a kadar
+dağıtım listesine göre almayı hak ettikleri payın bedelini blokaj yöntemiyle talepte
+bulunarak ödeyebilirler. Bu durumda, bedelin tahsil edilebilmesi için teminata alınan
+varlıklar bozdurulacaktır. Birden fazla varlığın teminata konu olması durumunda, talep
+formunda seçilmiş olan varlıklar en likit olandan en az likit olana doğru sıralanarak
+bozdurulacaktır.
+
+Ancak ilgili talep formunda belirtilmek suretiyle, konsorsiyum üyesi aracı kurumlar ve
+acentelerin teminata alınan varlıkları kendi belirleyecekleri sıra ile re'sen paraya çevirme ve
+bedelleri tahsil yetkisi saklıdır.
+
+Yurt İçi Bireysel Yatırımcılar ve Yüksek Talepte Bulunan Yatırımcılar olarak başvuranların
+teminatlarının nakde dönüşümü ile ilgili riskler talebi giren aracı kuruma aittir. Konsorsiyum
+üyeleri ile acenteleri birbirlerinden farklı varlıkları teminata kabul edebilirler ve teminatları
+farklı şekilde nakde dönüştürebilirler. Konsorsiyum lideri ile acentesi birbirlerinden farklı
+varlıkları teminata kabul edebilirler ve teminatları farklı şekilde nakde dönüştürebilirler.
+
+Yurt İçi Bireysel Yatırımcılar ve Yüksek Talepte Bulunan Yatırımcılar olarak başvuru
+yapanlar, mevcut varlıkları teminat göstererek talep formunu imzaladıkları anda, taleplerini
+gerçekleştirebilmeleri için dağıtım listesinin onaylanması sonucunda almaya hak kazanılan
+payların bedelinin teminatını teşkil etmek üzere teminata alınan varlıklar üzerinde, hesabın
+bulunduğu Konsorsiyum Üyesi aracı kurum lehine rehin tesis edilir. Hak kazanılan pay
+bedellerinin zamanında nakden ve defaten ödenmemesi halinde, teminat niteliğindeki varlıklar,
+hiçbir yazılı ya da sözlü ihbar veya ihtara gerek olmaksızın ve başka bir işleme gerek
+kalmaksızın, aracı kutum tarafından, yukarıdaki tabloda belirtilen “Teminat Bozumunda
+Uygulanacak Fiyat” üzerinden re'sen paraya çevirerek, almaya hak kazanılan pay bedelleri
+re'sen tahsil edilir. Bu kapsamda talepte bulunan yatırımcılar, talepte bulunulan aracı kurumu
+yetkilendirdiklerini ve bu yetkinin ifasından doğabilecek her türlü zararlardan ilgili araci
+kurumun hiçbir şekilde sorumlu olmayacağını gayrikabili rücu kabul, beyan ve taahhüt etmiş
+olacaklardır.
+
+Her bir konsorsiyum üyesi, Kurul'un kredili menkul kıymet alımına ilişkin düzenlemeleri ve
+
+Kurul Katar Organı'nın i-SPK45.4 (24/03/2022 tarihli ve 14/461 s.k) ve i-SPK.45.5
+(16/06/2022 tarihli ve 32/917 s.k.) çerçevesinde, İlke Kararları ile uyumlu olacak şekilde
+kendilerine kredi komitesi ile limit tahsis edilmesi uygun bulunan yatırımcıların, kredi limitleri
+dâhilinde kalmak kaydıyla kredili başvurularını kabul edebilirler ve tahsis edilen krediye ili kimim
+
+faiz hesaplaması hususunda hangi tarih aralığının esas alınacağı taraflar arasında akdi > * N
+çerçeve sözleşme hükümleri uyarınca serbestçe tayin edilebilir. f
+
+BIST 30 endeksi kapsamındaki paylardan Borsa İstanbul A.Ş. Piyasalarında Uygulam:
+Yav Tedbirleri öner, sindeki ilgili hükümler çerçevesinde, TedbirYönetir
+
+M2 ea {
+
+in ;
+
+Dogrulama gana 6d-4 1a böt -28589620ğ3c6
+r/do ogr
+
+7
+Need? gov.t uman- ulama

@@ -1,0 +1,14 @@
+Gelir Tablosu (Milyon TL) | Bağımsız Denetimden Geçmiş 31.12.2021 | Bağımsız Denetimden Geçmiş 31.12.2022 | Bağımsız Denetimden Geçmiş 31.12.2023 | Bağımsız Denetimden Geçmiş 30.09.2023 | Bağımsız Denetimden Geçmiş 30.09.2024
+KÂR VEYA ZARAR KISMI | ? | ? | ? | ? | ?
+Hasılat | 13.002 | 11.002 | 12.190 | 5.063 | 9.672
+Satışların maliyeti | (10.835) | (10.063) | (10.627) | (4.605) | (8.401)
+Brüt Kar/Zarar | 2.167 | 939 | 1.563 | 458 | 1.271
+Pazarlama, Satış ve Dağıtım Giderleri (-) | (253) | (312) | (286) | (170) | (146)
+Genel Yönetim Giderleri (-) | (272) | (309) | (349) | (263) | (328)
+Esas Faaliyetlerden Diğer Gelirler | 973 | 493 | 409 | 332 | 522
+Esas Faaliyetlerden Diğer Giderler (-) | (433) | (244) | (129) | (112) | (441)
+ESAS FAALİYET KARI/ZARARI | 2.182 | 567 | 1.210 | 246 | 878
+Yatırım faaliyetlerinden gelirler | 2 | 0 | 3 | 4 | 5
+Yatırım faaliyetlerinden giderler (-) | (131) | (7) | - | - | (0)
+FİNANSMAN GİDERİ ÖNCESİ FAALİYET KÂRI/ZARARI | 2.053 | 560 | 1.212 | 250 | 883
+Finansman gelirleri | 334 | 258 | 110 | 83 | 158

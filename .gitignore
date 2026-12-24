@@ -12,9 +12,14 @@ __pycache__/
 .cache/
 mlruns/
 
-# Data (only data/sample is committed)
-data/raw/
-data/processed/
+# Data: public source documents and derived text are committed (see data/README.md).
+# Local-only: vector index (rebuild with scripts/build_index.py), experiments,
+# MLflow store, quota counters, eval run outputs and scratch lists.
+data/processed/*
+!data/processed/kap.db
+!data/processed/text/
+!data/processed/vision/
+!data/processed/review/
 
 # Personal learning notes
 docs/learning-notes.md

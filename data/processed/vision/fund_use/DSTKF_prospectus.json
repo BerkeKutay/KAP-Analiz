@@ -1,0 +1,22 @@
+{
+  "stem": "DSTKF_prospectus",
+  "pages_sent": [
+    201,
+    202,
+    215
+  ],
+  "model_reply": "```json\n{\n  \"found\": true,\n  \"items\": [\n    {\n      \"category\": \"faktoring işlemlerinin finansmanı\",\n      \"category_en\": \"financing of factoring operations\",\n      \"pct_min\": 100,\n      \"pct_max\": 100,\n      \"page\": 201\n    }\n  ],\n  \"notes\": \"Text states: 'Şirket halka arzdan elde edeceği gelirin tamamını faktoring işlemlerinin finansmanında kullanacaktır.'\"\n}\n```",
+  "found": true,
+  "items": [
+    {
+      "category": "faktoring işlemlerinin finansmanı",
+      "category_en": "financing of factoring operations",
+      "pct_min": 100.0,
+      "pct_max": 100.0,
+      "page": 201
+    }
+  ],
+  "notes": "Text states: 'Şirket halka arzdan elde edeceği gelirin tamamını faktoring işlemlerinin finansmanında kullanacaktır.'",
+  "problems": [],
+  "sum_check": "ok"
+}

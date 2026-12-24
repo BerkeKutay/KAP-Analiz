@@ -1,0 +1,67 @@
+Teminata Alınacak Teminat Teminata Alımda Teminat Bozumunda
+
+Varlık Katsayısı , Uygulanacak Fiyat , Uygulanacak Fiyat
+Pay (BİST 30'da yer 0,90 BİST Pay Piyasası nda BIST Pay Piyasası'nda oluşan
+l lar) oluşan son iş günü ağırlıklı | cari piyasa fiyatı
+atan pay ortalama fiyatı
+0,90 TCMB tarafından açıklanan | Her bir Konsorsiyum üyesinin
+
+bir gün öncesinden alış kuru | çalıştığı bankanın cari kuru
+(Küsuratlı döviz tutarları bir
+ve katları şeklinde yukarı
+yuvarlanacaktır.)
+
+Vadeli 1 - -
+Mevduat/Katılma
+Hesabı Blokesi — TL
+
+Döviz (ABD Doları,
+Avro, Sterlin)
+
+0,90 TCMB tarafından açıklanan | Döviz (o cinsinden (| vadeli
+
+bir gün öncesinin alış kuru | mevduatların TL'ye
+
+(Küsuratlı döviz tutarları bir | dönüştürülmesinde, tahsilatın
+
+Vadeli ve katları şeklinde yukarı | yapıldığı andaki her bir
+Mevduat/Katılma yuvarlanacaktır.) Konsorsiyum üyesinin
+Hesabı Blokesi — (ABD çalıştığı bankanın söz konusu
+Doları, Avro, Sterlin) yabancı para için anlık döviz
+
+alış kurtu (Küsuratlı döviz
+tutarları bir ve katları şeklinde
+yukarı yuvarlanacaktır.)
+
+Teminat tutarlarının hesaplanmasında, kullanılan menkul kıymetin asgari adet, adet katları ve
+birim tutarları dikkate alınarak, teminat gösterilen menkul kıymet adedi asgari adedin altında
+kalmayacak ve kesirli ve/veya ilgili menkul kıymet için belirtilen katların dışında bir adet
+oluşturmayacak şekilde yukarı yuvarlama yapılabilecektir.
+
+Hesaplarında bulunan kıymetleri teminata vermek suretiyle talepte bulunan Yurt İçi Bireysel
+Yatırımcılar ve Akfen Grubu Çalışanları;
+
+¢ Dagitim listelerinin açıklandığı gün saat 12.00’ye kadar dağıtım listesine göre almayı hak
+ettikleri payın bedelini nakden ödeyebilirler. Bu durumda, teminata alınan kıymetler
+ve/veya dövizler üzerindeki blokaj aynı gün kaldırılır.
+
+e  Dağıtumllistelerinin açıklandığı gün saat 12.00’ye kadar dağıtım listesine göre almayı hak
+ettikleri payın bedelini kısmen nakden ödeyebilirler. Bu durumda, bedeli ödenmeyen
+kısmın tahsil edilebilmesi için teminata alınan kıymetler yatırımcının belirteceği sıra ile
+bozdurulacaktır. Ancak, ilgili talep formunda belirtilmek suretiyle Konsorsiyum Üyesi
+aracı kurumlar ve emir iletimine aracılık eden yetkili kuruluşların teminata alınan
+kıymetleri kendi belirleyecekleri sıra ile re'sen paraya çevirme ve bedelleri tahsil yetkisi
+saklıdır.
+
+Bu durumda, bedeli ödenmeyen kısmın tahsil edilebilmesi için öncelikle talebi giren
+yatırımcının vadesiz hesabı kontrol edilerek varsa kalan bakiye tahsil edilecek, tahsilatın
+
+talep formunda belirtilmek suretiyle, konsorsiyum üyesi aracı kurumlar v¢
+teminata alınan kıymetlerrKendi belirleyecekleri sıra ile resen paraya çevirme ve BEd
+tahsil yetkisi saklıdır. Yart İçi Bireysel Yatırımcılar'ın ve Akfen Grubu Çlışarila
+işümü ile ilgili riskler, talebi giren aracı kuruma ai Di 7
+
+303
+
+e2171 arge
+//spk.gov: kuman-dogrulama

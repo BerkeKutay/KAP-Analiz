@@ -1,0 +1,57 @@
+Çitlekçi Mağazacılık  
+Gıda A.Ş. 
+Tunçlar Yatırım  
+Holding A.Ş. 
+Tera Yatırım  
+Menkul Değerler A.Ş.  
+166 
+Kira Konusu 
+Kira Konusunun Açık 
+Adresi 
+Bitiş Tarihi 
+Yenileme Hükümleri 
+İş Yeri 
+Keykubay Mahallesi 
+Osman Kavuncu 
+Bulvarı Açelya Apt. 
+No:1/B Melikgazi, 
+Kayseri 
+07.05.2027 
+Kira süresi 07.07.2026 tarihinden itibaren 1 yıldır. 
+Yazılım Sözleşmeleri 
+Müşteri Takip Yazılımı Sözleşmesi 
+Şirket, müşteri takip yazılımı sözleşmesi kapsamında tedarikçi sıfatını haiz üçüncü kişi ile Şirket 
+ihtiyaçları dahilinde müşteri takip yazılımı, depo ve stok yönetim sistemleri gibi Kurumsal Kaynak 
+Planlama (ERP) modüllerinden oluşacak yazılımın kurulumu açısından yazılım sözleşmesi 
+akdetmektedir. 
+Sözleşme kapsamında Şirket, müşteri takip yazılımının kurulması, güncellenmesi, yazılımın 
+kullanımı hakkında gerekli eğitimlerin verilmesi gibi konularda Şirket’in halihazırda mevcut 
+sistemleri ile gerekli entegrasyonların sağlanmasından sorumlu olup anılan bu yükümlülüğün yerine 
+getirilmesi üzerine sözleşmenin imza tarihinden itibaren 60 gün içerisinde ilgili yazılımın Şirket 
+tarafından belirtilen lokasyondaki sunucuya kurulacağı düzenlenmektedir.  
+İlgili yazılım kurulması ile Şirket, operasyonları açısından birtakım ilgili kurumlara verilmesi 
+planlanan ürünlerin teslim durumu, stok durumu, sipariş durumu, muayene kabul bilgileri, ödeme 
+durumu gibi bilgileri sistemine kaydedebilecek ve ürün bazında aylık alış ve satış miktarlarını 
+raporlayabilecektir. Anılan bu yazılım, aynı zamanda geçmiş ayların analizini yaparak gelecek ay 
+içerisinde hangi üründen ne kadar miktar alınacağını tahmini yaparak depo stok durumunun 
+kontrolünün sağlanmasına imkan tanıyacaktır. 
+Personel Devam Takip Yazılımı Sözleşmesi 
+Şirket, personel devam takip yazılımı sözleşmesi kapsamında Şirket bünyesinde çalışan personelin 
+giriş-çıkış işlemlerinin kontrolünü sağlayarak vardiya hesaplaması işlemlerini dijital hale 
+getirebilecektir. 
+Sözleşme kapsamında Şirket, personel devam takip yazılımının kurulması, güncellenmesi, 
+yazılımın kullanımı hakkında gerekli eğitimlerin verilmesi gibi konularda Şirket’in halihazırda 
+mevcut sistemleri ile gerekli entegrasyonların sağlanmasından sorumlu olup anılan bu 
+yükümlülüğün yerine getirilmesi üzerine sözleşmenin imza tarihinden itibaren 60 gün içerisinde 
+ilgili yazılımın Şirket tarafından belirtilen lokasyondaki sunucuya kurulacağı düzenlenmektedir. 
+Çevre Mevzuatına İlişkin Sözleşmeler 
+Çevre Danışmanlık Sözleşmeleri 
+Şirket, Çevre İzin ve Lisans Yönetmeliği, 01.11.2022 tarihli ve 32000 sayılı Resmî Gazete’de 
+yayımlanan Çevre Yönetimi Hizmetleri Hakkında Yönetmelik ve Çevre Kanunu kapsamında 
+alınması gereken izin ve lisanslara ilişkin tüm iş ve işlemlerin yürütülmesi adına Çevre ve Şehircilik 
+Bakanlığı tarafından yetkilendirilmiş olan çevre danışmanlık firmasından Şirket’in sahip olduğu 
+atıksu arıtma tesisi özelinde çevre danışmanlık hizmeti almaktadır.  
+İşbu çevre danışmanlık sözleşmesi kapsamında danışman şirket, Şirket tesisinin belli zaman 
+aralıkları ile tetkik ederek tespit edilen uygunsuzlukların giderilmesi adına gerekli bildirimlerde ve 
+yönlendirmelerde bulunmakla beraber gerekli çevre izin ve lisanlarının alınması ve atık yönetimi 
+planlarının oluşturulması adına çalışmalar yürütecektir.

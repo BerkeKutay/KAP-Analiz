@@ -1,0 +1,50 @@
+alanın operasyonel giderlerinin yapılması için bir hesap açılmakta ve kredi alanın gelirleri bu
+hesaba aktarılarak gerekli ödemelerin yapılmasını müteakiben, bu hesaptaki tutarların bir
+bölümü borç servisi rezerv hesabı ismi verilen bir başka hesaba aktarılabilmektedir. Borç servisi
+rezerv hesabının amacı kreditörün bir sonraki kredi anapara geri ödemesini garanti altına almak
+istemesidir. Şöyle ki, bu hesaba bit sonraki kredi anapara geri ödemesi için gerekli olan tutarlar
+peyderpey yahut söz konusu ödemeden belirli bir süre önce aktarılmakta ve muhafaza
+edilmektedir. Böylece, kredi alanın ilgili anapara taksiti ödemesini yapamaması halinde, bu
+hesaptaki tutarlar bu taksit ödemesinin yapılabilmesi amacıyla kullanılmaktadır. Kredi
+sözleşmelerinde belli şekil ve şartlara bağlı olarak; net nakit fazlasının belli bir tutarının, kredi
+erken ödemesi yapılmak üzere kullanılması düzenlenmektedir ve bu işleme nakit süpürme (cash
+sweep) adı verilmektedir.
+
+Buradan hareketle, (bu kapsamda düzenlemelerin yer aldığı ilgili proje finansman
+sözleşmelerine ilişkin olarak) kredi alan olan Proje Şirketlerinin borç servisi rezerv hesabını
+fonlayamaması ve/veya nakit süpürme yapamaması durumunda, temettü dağıtımı da dahil,
+dağıtım yapamaması söz konusu olabilir. Dağıtım yapılabilmesi için genel olarak aranan
+şartlardan birisi de anapara geri ödemesiz dönemin sona ermiş olmasıdır. Anapara geri
+ödemesiz dönemi ile ifade edilmek istenen husus, kredi alan şirket tarafından kredinin
+kullanılmasından itibaren belirli bir süre ile anapara geri ödemesi yapılmayan ve fakat yalnızca
+faiz ödemesi yapılan dönemdir. Bunun yanında, ilk bir veya birkaç anapara geri ödemesinin
+faaliyet gelirleri ile yapılmış olması, belirli bir sürenin (hesaplama döneminin) geçmiş olması,
+projelerin tamamlanmasına ilişkin öngörülen tüm koşulların gerçekleşmiş olması, belirli borç
+servisi karşılama oranlarının sağlanmış olması, devam eden bir temerrüt hali gerçekleşmemiş
+ve söz konusu nakit ve/veya kâr payı dağıtımı neticesinde de gerçekleşmeyecek olması,
+yapılacak dağıtımın mevzuata uygun olması, dağıtıma ilişkin vergilerin ödenmiş olması aranan
+diğer şartlar olarak sayılabilir. Bu şartların sağlanamaması durumunda, ilgili Proje Şirketleri
+tarafından temettü de dahil, dağıtım yapılamaması söz konusu olabilir.
+
+Anılan kredi sözleşmeleri uyarınca borçların vadesinde tam olarak ödenmemesi ya da bu
+sözleşmeler kapsamında sağlanan taahhütlerden herhangi birinin ihlali veya belirli olayların
+meydana gelmesi, ilgili telafi sürelerine ve diğer sınırlamalara tabi olarak, bu kredi sözleşmeleri
+kapsamında temerrüt haline yol açacaktır.
+
+Borcun ödenmemesinden dolayı herhangi bir temerrüt durumunun oluşması üzerine ve söz
+konusu temerrüdün telafi süreleri dahilinde giderilmediği ve borçtan feragat edilmediği
+durumda, Proje Sirketleri’nin kredi verenleri mevcut kredileri geri çağırabilir veya pay
+rehinleri, ipotekler ve taşınır rehinleri dahil olmak üzere teminatları nakde çevirebilir; paylar
+üzerinde tesis edilmiş olan rehin hakkına istinaden paylara bağlı haklar anılan bankalar
+tarafından kullanılabilir. Özellikle de pay rehinleri ve intifa hakları bakımından, herhangi bir
+temerrüt hali meydana gelmediği sürece, rehinli veya intifa hakkına konu paylara ilişkin tüm
+haklar, pay sahibi olarak Şirket (Hacettepe SPV tarafından diğer pay sahipleri dahil) tarafından
+kullanılabilmekle birlikte, pay rehin ve/veya intifa hakkı sözleşmeleri uyarınca, herhangi bir
+temerrüt halinin meydana gelmesi durumunda, rehne ve/veya intifa hakkına konu paylara
+ilişkin gerek mali gerekse yönetimsel hakların kredi verenlerce kullanılması söz konusu
+olabilecektir.
+
+hastanelerinin elden çıkmasına, dolayısıyla da Proje Sirketleri’nin elde ettiği gelirin
+olarak Şirket'in elde ettiği gelirin etkilenmesine yol açabilir. Pay rehinlerinin nakd
+olmasyHalinde, ilgili Proje Şirketleri” nirşermayelerinde Şirket tarafından sahip olu
+#çünlü kişilere devredilmesi söz kenusujolabilir.

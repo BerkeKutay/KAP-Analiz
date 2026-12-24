@@ -1,0 +1,22 @@
+```text
+B | 17.526.000 | | 17.526.000 | 
+Hacı Mustafa NARMAN | A | 28.750.000 | 11,96 | 28.750.000 | 11,96
+B | 15.249.000 | | 15.249.000 | 
+Hacı Dursun NARMAN | A | 28.750.000 | 11,96 | 28.750.000 | 11,96
+B | 15.249.000 | | 15.249.000 | 
+Zekeriya NARMAN | B | 22.816.000 | 6,20 | 22.816.000 | 6,20
+Nedim KURT | B | 14.835.000 | 4,03 | 14.835.000 | 4,03
+Eyüp NARMAN | B | 5.888.000 | 1,60 | 5.888.000 | 1,60
+Mahmut Celal SEYREK | B | 3.496.000 | 0,95 | 3.496.000 | 0,95
+Solmaz ŞEN | B | 1.518.000 | 0,41 | 1.518.000 | 0,41
+Murat Selçuk ŞEN | B | 1.518.000 | 0,41 | 1.518.000 | 0,41
+Serpil Tuba ŞEN | B | 1.518.000 | 0,41 | 1.518.000 | 0,41
+Mehmet Serkan ŞEN | B | 1.518.000 | 0,41 | 1.518.000 | 0,41
+Toplam | A+B | 368.000.000 | 100,00 | 368.000.000 | 100,00
+
+Grubu | Nama/ | İmtiyaz türü | Bir Payın Nominal | Toplam (TL) | Sermayeye Oranı (%)
+Hamiline | Değeri (TL) | | 
+A | Nama | Vardır. ³ | 1,00 | 34.500.000 | 15,00
+B | Hamiline | B grubu pay sahiplerine tanınmış herhangi bir imtiyaz yoktur. | 1,00 | 195.500.000 | 85,00
+Toplam | | | | 230.000.000 | 100,00
+```

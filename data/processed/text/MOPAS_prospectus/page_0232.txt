@@ -1,0 +1,47 @@
+listelerinden çıkarıldıktan ve talepler her bir tahsis grubu bazında ayrıldıktan sonra öncelikle
+aşağıdaki şekilde nihai halka arz fiyatına göre nihai talep adedi belirlenecektir.
+
+Her bir tahsisat grubuna dağıtım, aşağıda belirtilen şekilde kendi içinde ayrı ayrı yapılacaktır.
+
+Yurt İçi Bireysel Yatırımcılara Dağıtım:
+
+Eşit dağıtım yöntemine göre yapılacaktır. T.C. Kimlik numarası veya vergi kimlik numarası
+kullanılarak yatırımcı bazında tekleştirme esasına göre aynı ve/veya farklı aracı kurumlardan
+iletilen ancak aynı T.C. kimlik numarası veya vergi kimlik numarasına sahip olan yatırımcı
+emirlerinden en yüksek tutarlı emir dikkate alınacaktır. Aynı T.C. kimlik numarası veya vergi
+kimlik numarasına sahip mükerrer girilen diğer emirler dağıtıma konu edilmeyecektir,
+
+Bu grup için tahsis edilen toplam lot miktarı talepte bulunan yatırımcı sayısına bölünecek ve bu
+suretle bulunan tutar ve altındaki ahm talepleri karşılanacaktır. Kalan tutarlar, talebi tamamen
+karşılanamayan yatırımcı sayısına bölünerek aynı şekilde dağıtılacaktır. Bu şekilde dağıtım
+işlemine bu grup için tahsis edilerek satışa sunulan sermaye piyasası araçlarının tamamı
+dağıtılıncaya kadar devam edilecektir.
+
+Mopaş Grubu Çalışanlarına Dağıtım:
+
+Eşit dağıtım yöntemine göre yapılacaktır, T.C. kimlik numarası veya vergi kimlik numarası
+kullanılarak yatırımcı bazında tekleştirme esasına göre aynı ve/veya farklı aracı kurumlardan
+iletilen ancak ayn: T.C. kimlik numarası veya vergi kimlik numarasına sahip olan yatırımcı
+emirlerinden en yüksek tutarlı emir dikkate alınacaktır. Aynı T.C. kimlik numarası veya vergi
+kimlik numarasına sahip mükerrer girilen diğer emirler dağıtıma konu edilmeyecektir.
+
+Bu grup için tahsis edilen toplam lot miktarı talepte bulunan yatırımcı sayısına bölünecek ve bu
+suretle bulunan tutar ve altındaki alım talepleri karşılanacaktır. Kalan tutarlar, talebi tamamen
+karşılanamayan yatırımcı sayısına bölünerek aynı şekilde dağıtılacaktır. Bu şekilde dağıtım
+işlemine bu grup için tahsis edilerek satışa sunulan sermaye piyasası araçlarının tamamı
+dağıtılıncaya kadar devam edilecektir.
+
+Yurt İçi Kurumsal Yatırımcılara Dağıtım:
+Her bir Yurt İçi Kurumsal Yatırımcıya verilecek pay miktarına İnfo Yatırım'ın önerileri de
+dikkate alınarak, Şirket ve Paylarını Halka Arz Eden Pay Sahipleri tarafından karar verilecektir.
+SPK'nın 19.09.2024 tarihli ve 1508 sayıh İlke Kararı uyarınca, yurt içi kurumsal yatırımcı
+grubunda yapılacak dağıtımda; yeterli talep olması halinde, tahsis edilen pay tutarının en az
+“50'sinin yatırım fonlarma, emeklilik yatırım fonlarına ve/veya otomatik katılım sistemi
+emeklilik yatırım fonlarına dağıtılması ve her bir kurumsal yatırımcı bazında dağıtılacak pay
+tutarının, halka arz edilen payların toplam tutarının 96 ini aşmayacak şekilde belirlenmesi
+esastır. Bir portföy yönetim şirketinin kurucusu ve/veya yöneticisi olduğu fonlar açısından, y
+, konusu sınırlama %3 olarak uygulanır. Portföy yönetim şirketleri ve portföy yi
+, Şirketlerinin yönetim, denetim veya sermaye bakımından doğrudan veya dolaylı olarak
+
+20 2et4-bc350e182514
+lokuman-dogrulama

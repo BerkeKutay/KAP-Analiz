@@ -1,0 +1,40 @@
+KAYNAKLAR | Bağımsız denetimden geçmiş Cari dönem 30 Eylül 2024 | Bağımsız denetimden geçmiş Önceki dönem 31 Aralık 2023 | Bağımsız denetimden geçmiş Önceki dönem 31 Aralık 2022 | Bağımsız denetimden geçmiş Önceki dönem 31 Aralık 2021
+Kısa vadeli yükümlülükler | 1.001.812.821 | 800.829.347 | 234.144.565 | 1.064.699.019
+Kısa vadeli borçlanmalar | - | - | 1.470.343 | 14.403.406
+Uzun vadeli borçlanmaların kısa vadeli kısımları | 287.794.185 | 238.223.650 | 48.206.257 | 97.702.779
+Ticari borçlar: | | | | 
+İlişkili taraflara ticari borçlar | 61.787 | 46.684 | - | 300.560
+İlişkili olmayan taraflara ticari borçlar | 27.174.742 | 15.687.117 | 78.022.675 | 52.903.042
+Çalışanlara sağlanan faydalar kapsamında borçlar | 2.794.222 | 7.411.249 | 1.561.190 | 476.504
+Diğer borçlar: | | | | 
+İlişkili taraflara diğer borçlar | 9.146.896 | 23.502.476 | 15.022.438 | 81.533.398
+İlişkili olmayan taraflara diğer borçlar | 114.000.458 | 55.758.831 | 25.984.376 | 18.033.730
+Müşteri sözleşmelerinden doğan yükümlülükler | - | - | - | 233.787.065
+Dönem karı vergi yükümlülüğü | - | 12.977.532 | 6.242.808 | -
+Ertelenmiş gelirler | 551.863.748 | 401.800.975 | 52.275.980 | 561.910.591
+Kısa vadeli karşılıklar: | | | | 
+Çalışanlara sağlanan faydalara ilişkin kısa vadeli karşılıklar | 2.971.405 | 4.114.668 | 520.111 | 656.856
+Diğer kısa vadeli karşılıklar | - | 54.344 | 151.106 | 152.610
+Diğer kısa vadeli yükümlülükler | 6.005.378 | 41.251.821 | 4.687.281 | 2.838.478
+Uzun vadeli yükümlülükler | 3.515.246.991 | 2.795.370.444 | 1.630.662.229 | 378.045.771
+Uzun vadeli borçlanmalar | 55.163.236 | 19.825.199 | 69.031.672 | 153.231.776
+Ticari borçlar: | | | | 
+İlişkili olmayan taraflara ticari borçlar | 178.470.896 | 196.997.397 | - | -
+Diğer borçlar: | | | | 
+İlişkili taraflara diğer borçlar | - | - | 847.313 | 849.467
+İlişkili olmayan taraflara diğer borçlar | 143.041.840 | 167.818.158 | 170.257.952 | 184.169.054
+Müşteri sözleşmelerinden doğan yükümlülükler | 130.587.987 | 11.703.646 | - | 38.613.942
+Ertelenmiş gelirler | 3.006.021.417 | 2.394.540.095 | 1.389.561.422 | -
+Uzun vadeli karşılıklar: | | | | 
+Çalışanlara sağlanan faydalara ilişkin uzun vadeli karşılıklar | 1.961.615 | 3.091.106 | 963.870 | 1.181.532
+Ertelenmiş vergi yükümlülüğü | - | 1.394.843 | - | -
+Özkaynaklar | 159.870.470 | 86.261.287 | 202.891.098 | (74.751.524)
+Ödenmiş sermaye | 157.800.000 | 150.000.000 | 75.000.000 | 8.600.000
+Sermaye enflasyon farkları | 237.481.018 | 236.784.069 | 154.356.295 | 49.229.202
+Paylara ilişkin primler | 280.360.080 | - | - | -
+Ortak kontrole tabi işletme birleşmeleri | (95.352.266) | (95.352.266) | (1.119) | -
+Kar veya zararda yeniden sınıflandırılmayacak birikmiş diğer kapsamlı gelirler veya giderler: | | | | 
+Tanımlanmış fayda planları yeniden ölçüm kayıpları | (3.966.916) | (4.236.716) | (933.567) | (238.168)
+Geçmiş yıllar zararları | (200.933.800) | (161.257.665) | (173.784.865) | (162.674.772)
+Net dönem (zararı)/ karı | (215.517.646) | (39.676.135) | 148.254.354 | 30.332.214
+Toplam kaynaklar | 4.676.930.282 | 3.682.461.078 | 2.067.697.892 | 1.367.993.266

@@ -1,0 +1,51 @@
+Çitlekçi Mağazacılık  
+Gıda A.Ş. 
+Tunçlar Yatırım  
+Holding A.Ş. 
+Tera Yatırım  
+Menkul Değerler A.Ş.  
+242 
+GVK’nın madde 86/1 (c) uyarınca tam mükellef gerçek kişilerin tevkif sureti ile vergilendirilmiş 
+menkul sermaye iratları GVK’nın 103. maddesinin ikinci gelir dilimindeki tutarı aşıyor ise (bu tutar 
+2026 yılı için 400.000 TL’dir.) beyan edilmesi gerekir.  
+32.2.2.1.2. Dar mükellef gerçek kişiler 
+GVK madde (86/2) çerçevesinde dar mükellefiyette vergiye tabi gelirin tamamı, Türkiye’de tevkif 
+suretiyle vergilendirilmiş olan; ücretler, serbest meslek kazançları, menkul ve gayrimenkul sermaye 
+iratları ile diğer kazanç ve iratlardan oluşuyorsa yıllık beyanname verilmez. Dar mükellef gerçek 
+kişilerin tevkif sureti ile vergilendirilmemiş gelirleri mevcut ise, GVK madde (101/2) uyarınca, bu 
+kazançların mal ve hakların Türkiye’de elden çıkarıldığı yerin vergi dairesine münferit beyanname 
+ile bildirilmesi zorunludur. Ancak Türkiye ile ilgili kişinin mukimi olduğu yabancı ülke arasında 
+imzalanmış çifte vergilendirmeyi önleme anlaşması hükümlerinin de dikkate alınması 
+gerekmektedir.  
+32.2.2.2. Kurumlar  
+32.2.2.2.1. Kurumlar vergisi mükelleflerinin aktifine kayıtlı payların elden çıkarılmasından 
+sağlanan kazançlar 
+Ticari faaliyete bağlı olarak işletme bünyesinde elde edilen alım satım kazançları ticari kazanç 
+olarak beyan edilip vergilendirilecektir.  
+32.2.2.2.2. Tam mükellefiyet kurumlar  
+Öte yandan KVK’nın 5/1-e maddesi uyarınca kurumların aktiflerinde en az iki tam yıl süreyle yer 
+alan iştirak paylarının satışından doğan kazancın %75’lik kısmı kurumlar vergisinden istisna 
+tutulmaktadır. Ancak bu istisnadan yararlanabilmek için satış kazancının satışın yapıldığı yılı 
+izleyen 5. yılın sonuna kadar bilançonun pasifinde özel bir fon hesabında tutulması; satış bedelinin 
+satışın yapıldığı yılı izleyen ikinci takvim yılı sonuna kadar tahsil edilmesi ve satışı yapan ve 
+dolayısı ile istisnadan yararlanacak kurumun menkul kıymet ticareti ile uğraşmaması 
+gerekmektedir.  
+Burada, söz konusu istisnanın amacı, kurumların bağlı değerlerinin ekonomik faaliyetlerde daha 
+etkin bir şekilde kullanılmasına olanak sağlanması ve kurumların mali bünyelerinin 
+güçlendirilmesidir.  
+İstisna edilen kazançtan beş yıl içinde sermayeye ilave dışında herhangi bir şekilde başka bir hesaba 
+nakledilen veya işletmeden çekilen ya da dar mükellef kurumlarca ana merkeze aktarılan kısım için 
+uygulanan istisna dolayısıyla zamanında tahakkuk ettirilmeyen vergiler zıyaa uğramış sayılır. Aynı 
+süre içinde işletmenin tasfiyesi (KVK’ya göre yapılan devir ve bölünmeler hariç) halinde de bu 
+hüküm uygulanır. 
+32.2.2.2.3. Dar Mükellef Kurumlar 
+Dar Mükellef kurum, Türkiye’de bir işyeri açmak suretiyle veya daimi temsilci vasıtasıyla devamlı 
+menkul kıymet alım satım işi yapan kurum statüsünde ise alım satım kazançları ticari kazanç olarak 
+vergiye tabi olacak ve vergileme Tam Mükellef kurumlarda olduğu şekilde gerçekleşecektir. 
+Yukarıda belirtildiği üzere, devamlı olarak menkul kıymet ticareti ile uğraşanların %75’lik kurumlar 
+vergisi istisnasından faydalanmaları mümkün değildir.  
+Türkiye’de bir işyeri açmadan veya daimi temsilci vasıtasıyla menkul kıymet alım satım kazancı 
+elde eden Dar Mükellefler açısından da ilgili kazancın Türkiye’de vergilendirilmesi söz konusu 
+olabilir. Dar mükellef kurumların vergilendirilmesi açısından Türkiye’nin imzalamış olduğu 
+yürürlükte bulunan çifte vergilendirmeyi önleme anlaşmalarının hükümleri önem arz etmektedir. 
+Söz konusu anlaşma hükümleri, Türk vergi kanunlarından önce uygulanacaktır.

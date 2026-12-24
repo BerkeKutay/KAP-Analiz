@@ -1,0 +1,39 @@
+Bu riskler Grup'un işlevsel para birimi dışındaki para birimi cinsinden mal alımı ve satımı
+yapması ve Grup'un yabancı para cinsinden banka kredisi kullanmasından kaynaklanmaktadir.
+
+Faiz Oranı Riski
+
+Faiz riski, finansal araçların gerçeğe uygun değerinin veya finansal araçlardan kaynaklanacak
+faiz oranlarındaki değişimlerden etkilenme riskidir.
+
+Makul bedel, bir finansal enstrümanın zorunlu bir satış veya tasfiye işlemi dışında istekli
+taraflar arasındaki bir cari işlemde, el değiştirebileceği tutar olup, eğer varsa oluşan bir piyasa
+fiyatı ile en iyi şekilde belirlenir. Grup'un, finansal araçların tahmini makul değerlerini hali
+hazırda mevcut piyasa bilgileri ve uygun değerleme yöntemlerini kullanarak belirlemiştir.
+Ancak, makul bedeli belirlemek için piyasa verilerinin yorumlanmasında tahminler gereklidir.
+Buna göre, burada sunulan tahminler, Grup'un cari bir piyasa işleminde elde edebileceği
+miktarların göstergesi olmayabilir. Makul değerleri tahmin edilebilir finansal enstrümanların,
+değerlerinin tahmini için aşağıdaki yöntem ve varsayımlar kullanılmıştır:
+
+i) Finansal Varlıklar: Bazı finansal varlıkların makul değerleri maliyet bedelleri ile
+konsolide finansal tablolarda yer alıp nakit ve nakit benzerleri, bunların üzerindeki faiz
+tahakkukları ve diğer kısa vadeli finansal varlıkları içermektedir ve kısa vadeli
+olmalarından dolayı, makul değerlerinin taşınan değerlerine yakın olduğu
+düşünülmektedir. Ticari alacakların şüpheli alacaklar karşılığı düşüldükten sonraki taşınan
+değerlerinin makul değerlerine yakın olduğu düşünülmektedir. Yabancı para bazlı finansal
+alacaklar konsolide finansal tabloların hazırlandığı günün yabancı para kur oranları
+üzerinden değerlendirilmektedir.
+
+ii) OoFinansal Yükümlülükler: Ticari borçların ve diğer parasal yükümlülüklerin kısa
+vadeli Oolmaları nedeniyle makul değerlerinin taşıdıkları değere yaklaştığı
+düşünülmektedir. Banka kredileri ıskonto edilmiş maliyet ile ifade edilir ve işlem
+maliyetleri kredilerin ilk kayıt değerlerine eklenir. Üzerindeki faiz oranları değişen piyasa
+koşulları dikkate alınarak güncellendiği için kredilerin makul değerlerinin taşıdıkları
+değeri ifade ettiği düşünülmektedir. Ticari borçların makul değerlerinin taşıdıkları değere
+5 örülmektedir. Yabancı para bazlı finansal borçlar konsolide finansal
+
+161
+
+Doğrulama SE mel -b6f8-28589c20d3c6
+
+Need? gov.t ogrulama

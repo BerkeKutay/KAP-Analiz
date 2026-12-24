@@ -1,0 +1,13 @@
+Yabancı Para Çevrim Farklarının Nakit ve Nakit Benzerlerindeki Üzerindeki Etkisi | - | - | - | - | -
+Nakit ve Nakit Benzerlerindeki Net Artış / Azalış | 52.062.874 | - 42.078.053 | 71.233.244 | - 8.478.736 | - 58.576.907
+Dönem Başı Nakit ve Nakit Benzerleri | 11.797.484 | 63.860.358 | 21.782.305 | 21.782.305 | 93.015.549
+Dönem Sonu Nakit ve Nakit Benzerleri | 63.860.358 | 21.782.305 | 93.015.549 | 13.303.569 | 34.438.642
+Kaynak: Finansal Tablolar
+
+TL | 31.12.2021 | 31.12.2022 | 31.12.2023 | 30.09.2024
+Toplam finansal borçlanmalar | 434.203.199 | 348.443.471 | 146.824.523 | 146.023.684
+Eksi: Nakit ve nakit benzerleri | 63.860.358 | 21.782.305 | 105.502.641 | 34.438.642
+Net finansal borç / (net nakit) | 370.342.841 | 326.661.166 | 41.321.882 | 111.585.042
+Özkaynaklar | 1.195.288.462 | 1.574.464.725 | 2.099.299.999 | 2.127.081.996
+Net finansal borç / özkaynak oranı | 0,31 | 0,21 | 0,02 | 0,05
+Kaynak: Finansal Tablolar

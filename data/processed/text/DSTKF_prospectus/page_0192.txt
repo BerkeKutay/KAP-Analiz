@@ -1,0 +1,70 @@
+25.3.1. 1 TL nominal değerli bir payın satış fiyatı ile talepte bulunan yatırımcının
+katlanacağı maliyetler hakkında bilgi
+
+1 TL nominal değerli bir adet payın satış fiyatı 46,98 TL olarak belirlenmiştir.
+
+Halka arza talepte bulunan yatırımcılardan talepte bulunmak için özel bir ücret alınmayacaktır.
+Ancak yatırımcılar, bu amaçla hesap açmak, hakettikleri payları başka yetkili kuruluşun
+hesabına virmanlamak veya para iadesine ilişkin EFT yapmak istemeleri durumunda aracı
+kuruluşlar arasında farklılık gösteren çeşitli maliyetlere katlanmak zorunda kalabileceklerdir.
+
+Konsorsiyum Üyeler'inin, halka arzda talepte bulunan yatırımcılardan talep edecekleri
+komisyon ve benzeri giderler aşağıdaki tabloda gösterilmiştir.
+
+Somat Yatırımcının Baska
+Kurum Bese Seli Aracının AA Kurulustaki EFT Ücreti Dawgs Diger
+ereti * Hesabina Virman Vergisi
+MERA Ücreti
+Virman Ücreti
+MKK kurumu
+tarafından alınan
+lee Noi MKK Tarifesi | MKK Tarifesi | MKK Tarifesi Yoktur Yoktur ücretler müşteri
+hesaplarına
+yansıtılmaktadır.
+| Al Capital Yatırım Menkul ©
+| Değerler A.Ş. . ” | Ni 7 ” | -
+Acar Menkul Değerler A.Ş. - - | - ” - -
+MKK'nın
+> MKK’nm
+Ablate: Yatırım Menkul aldığı erer Pl Takasbank la EFT . tarafımızdan aldığı
+Değerler A.Ş. | üzerinden alınmaz Mei ücretler aynen
+aynen ücret ücreti
+| yansıtılır. |
+yansıtılır. | |
+Ak Yatırım Menkul 13,81 TL* BSMV | %0,5 (min. 14
+Değerler A.Ş. - - Glen sayısı TL+BSMV, max. - -
+üzerinden) 78 TL+BSMV
+ALB Yatırım Menkul 10,00 TL (İşlem
+| Değerler A.Ş. 7 ° başına) ° . °
+1-10000 TL —
+| 9.50+BSMV
+10.000-50.000
+TL-
+18.50TL+BSMV
+| 50.000-200.000
+| TL-
+Değerler AŞ Menkul - - 50TL 36.50TLARSMV | - -
+200.000 -
+1.000.000 TL —
+76.50TL +
+BSMV
+1.000.000 TL ve
+üzeri —
+145TL+BSMV
+Altematif Yatinm Menkul | MKK tarifesi | MKK tarifesi +
+Değerler A.Ş. ” İ #BSMV BSMV 4TL Ni .
+Anadolu Yatırım Menkul space seo Kurum skalası
+Kıymetler AŞ. MKK Tarifesi - MKK Tarifesi uygulanacaktır. -
+, 0-180.000 TL
+MKK'nn NER aidan MKK'nın arası sabit 18,00
+Ata Yatırım Menkul tarafımızdan aldığı ücretler tarafımızdan aldığı | TL, 180.000- .
+, AS. aldığı ücretler ücretler aynen 1.800.000 TL
+aynen yansıtılır yansıtır yansıtılır arası oransal
+0.0001,
+
+hos
+
+AERA
+
+ğ : 1 4e5071ec9
+Doğrular BB ME vali

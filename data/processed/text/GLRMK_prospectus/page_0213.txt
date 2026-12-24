@@ -1,0 +1,61 @@
+Ödenmemiş Tutara ilişkin olarak; (i) yıllık 2%; (ii) marj; ve (iii) WIBOR’un toplamına eşit bir
+oranda faiz işleyecektir. Marj ve WIBOR, temerrüt faizi bakımından da aynı şekilde
+hesaplanacaktır.
+
+VA Özkaynak Köprü Kredi Sözleşmesi (Equity Bridge Facility Agreement)
+
+Diğer tarafların ve sıfatların yanı sıra, kredi alan sıfatıyla SPV ile kredi veren, ticari
+düzenleyici, kredi temsilcisi ve özkaynak köprü kredi vereni sıfatlarıyla Bank Polska arasında
+22 Aralık 2022 tarihli bir özkaynak köprü kredi sözleşmesi (“Özkaynak Köprü Kredi
+Sözleşmesi”) akdedilmiştir.
+
+Özkaynak Köprü Kredi Sözleşmesi, Ortak Hükümler Sözleşmesi tahtında bir Finans Belgesi
+olarak akdedilmiştir. Özkaynak Köprü Kredi Sözleşmesinde aksi belirtilmedikçe, tarafların hak
+ve yükümlülükleri Ortak Hükümler Sözleşmesine tabi olacaktır. Özkaynak Köprü Kredileri
+bakımından geri ödeme, erken ödeme halleri, temerrüt gibi özel durumlara ilişkin olarak Ortak
+Hükümler Sözleşmesi hükümlerine atıfta bulunulmaktadır.
+
+Kredi ve Vade
+
+Özkaynak Köprü Kredi Sözleşmesi ve Ortak Hükümler Sözleşmesi hükümlerine tabi olmak
+kaydıyla, Özkaynak Köprü Kredi Vereni, Kredi Alana, Özkaynak Köprü Taahhütlerine (Equity
+Bridge Commitment) eşit toplam tutarda PLN cinsinden bir vadeli kredi kullandırımı
+yapacaktır. Orijinal özkaynak köprü kredi vereni sıfatıyla Bank Polska bakımından Özkaynak
+Köprü Taahhüdü PLN 148.820.922,45 tutarında düzenlenmiştir. Bu miktar, Kredi Alanın Kredi
+Temsilcisine Kullandırım Talebi iletmesi üzerine en az PLN 2.000.000,00'lik miktarlarda
+kullandırılacaktır. Özkaynak Köprü Kredisi bakımından Nihai Vade Tarihi, İlk Kullandırım
+Tarihi ile 21 Aralık 2025 tarihinden daha önce gerçekleşecek tarih olarak düzenlenmiştir.
+
+Faiz
+(i) Kredilere uygulanacak faiz oranı
+
+Özkaynak Köprü Kredi Sözleşmesi tahtında her bir Faiz Dönemi için Özkaynak Köprü
+Kredisine uygulanacak faiz oranı, geçerli Marj ve WIBOR’un toplamı olan yıllık yüzde oranı
+olarak düzenlenmiştir.
+
+e Sözleşme uyarınca Marj yıllık %1,45 olarak belirlenmiştir.
+
+» WIBOR; (i) Belirtilen Vakitte (Specified Time) saat sabah 11.00 itibarıyla Ekran Oranı
+(Screen Rate) uyarınca, veya (ii) Ekran Oranının Mevcut Olmaması Halinde
+(Unavailability of Screen Rate) Sözleşmede belirlenen usulle tespit edilecektir. Her
+halde, ilgili oranın sıfırdan küçük olması halinde WIBOR sıfır olarak kabul edilecektir.
+
+(ii) Temerriit faizi
+
+Özkaynak Köprü Kredi Sözleşmesi uyarınca ayrıca bir temerrüt faizi düzenlenmektedir. Kredi
+Alanın bir Özkaynak Köprüsü Destek Belgesi kapsamında Özkaynak Köprüsü Kredi Verenine
+ödemesi gereken herhangi bir miktarı vade tarihinde ödememesi halinde, vade tarihinden fiili
+ödeme tarihine kadar geciken tutar üzerinden, geciken tutarın ödenmediği süre hig Fin her
+
+için geciken tutarın'para birimi cinsinden bir Özkaynak Köprüsü Kredisi teşkil etmi
+
+halinde ödenecek olan an yıll 42 daha yüksek bir oranda faiz tahakbük ede
+
+Ye
+i
+
+D |
+ogrulama 891431-196d-4143- -b6f8-28589c20d3c6
+
+4
+Lİ gov.ti ogrulama

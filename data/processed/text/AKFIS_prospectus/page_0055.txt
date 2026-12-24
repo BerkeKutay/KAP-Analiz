@@ -1,0 +1,57 @@
+Raporlama tarihi itibarıyla, TÜFE rakamına göre son üç yılın genel satın alma gücündeki
+kümülatif değişim “0100'ün üzerinde olduğu için, Türkiye'de faaliyet gösteren işletmelerin
+31.12.2023 tarihinde veya bu tarihten sonra sona eren raporlama dönemlerinde TMS 29
+“Yüksek Enflasyonlu Ekonomilerde Finansal Raporlama” standardını uygulamaları
+gerekmektedir.
+
+Aşağıdaki tabloda TÜİK tarafından yayınlanan TÜFE dikkate alınarak hesaplanan ilgili yıllara
+ait düzeltme kat sayıları yer almaktadır:
+
+Tarih Endeks Düzeltme kat sayısı
+30.09.2024 2.526,16 1,00000
+30.09.2023 1.691,04 1,49385
+31.12.2023 1.859,38 1,35860
+31.12.2022 1.128,45 2,23867
+31.12.2021 686,95 3,67736
+
+TMS 29 uyarınca finansal tablolarda gerekli düzeltmeleri yapmak üzere, varlık ve
+yükümlülükler ilk olarak parasal ve parasal olmayan olarak ayrıştırılmış, parasal olmayan varlık
+ve yükümlülükler ayrıca cari değeriyle ölçülenler ve maliyet değeriyle ölçülenler olarak ilave
+bir ayrıştırmaya tabi tutulmuştur. Parasal kalemler (bir endekse bağlı olanlar hariç) ile
+raporlama dönemi sonundaki cari değerleriyle ölçülen parasal olmayan kalemler halihazırda
+30.09.2024 tarihindeki cari ölçüm biriminden ifade edildiklerinden enflasyon düzeltmesine tabi
+tutulmamıştır. 30.09.2024 tarihindeki ölçüm biriminden ifade edilmeyen parasal olmayan
+kalemler ise ilgili katsayı kullanılarak enflasyon düzeltmesine tabi tutulmuştur. Parasal
+olmayan kalemlerin enflasyona göre düzeltilmiş değerinin geri kazanılabilir tutarı ya da net
+gerçekleşebilir değeri aştığı durumda, ilgili TFRS uygulanarak defter değerinde azaltıma
+gidilmiştir. Bunur yanı sıra, özkaynak unsurları ile kar veya zarar ve diğer kapsamlı gelir
+tablosundaki tüm kalemlerde enflasyon düzeltmesi yapılmıştır.
+
+Türk Lirasının yüksek enflasyonlu bir ekonominin para birimi olarak tanımlanmasına son
+verildiği 01.01.2005 tarihinden önce edinilmiş ya da üstlenilmiş parasal olmayan kalemler ile
+bu tarihten önce işletmeye konmuş ya da oluşmuş özkaynaklar TÜFE'de 01.01.2005 tarihinden
+30.09.2024 tarihine kadar meydana gelen değişime göre düzeltmeye tabi tutulmuştur.
+
+TMS 29'un uygulanması, Türk Lirasının satın alma gücündeki azalıştan kaynaklı ve kar veya
+zarar ve diğer kapsamlı gelir tablosunun kar veya zarar bölümündeki Net Parasal Pozisyon
+Kazançları (Kayıpları) kaleminde sunulan düzeltmeleri gerekli kılmıştır. Parasal varlık veya
+yükümlülüklerin değeri endeksteki değişimlere bağlı olmadığı sürece, enflasyon döneminde,
+parasal yükümlülüklerden daha yüksek tutarda parasal varlık taşıyan işletmelerin satın alma
+gücü zayıflarken, parasal varlıklardan daha yüksek tutarda parasal yükümlülük taşıyan
+işletmelerin satın alma gücü artış gösterir. Net parasal pozisyon kazanç ya da kaybı, parasal
+olmayan kalemlerin, özkaynakların, kar veya zarar ve diğer kapsamlı gelir tablosundaki
+kalemlerin ve endekse bağlı parasal varlık ve yükümlülüklerin düzeltme farklarından elde
+edilmiştir.
+
+Ayrıca, TMS 29’un ilk kez uygulandığı raporlama döneminde, standart hükümleri ilgili
+ekonomide her zaman yüksek enflasyonun olduğu varsayılarak uygulanmaktadır. Bu nee Stas
+
+başlangıcına ait 01.01.2021 tarihli
+01.04 021 tarihli finansal durup tab osundaki geçmiş yıllar karları/zararları
+
+VAKIE yar
+
+Ba farici çi Kurum
+
+é 67 2ersic non
+rat all O80

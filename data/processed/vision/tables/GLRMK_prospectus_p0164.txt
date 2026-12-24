@@ -1,0 +1,22 @@
+Çalışanlara Sağlanan Faydalara İlişkin Karşılıklar | 51.363.077 | 64.948.257
+Diğer Uzun Vadeli Karşılıklar | - | -
+Ertelenen Vergi Yükümlülükleri | 1.590.162.876 | 1.553.600.857
+Ertelenmiş Gelirler | 1.198.609.574 | 3.820.140.834
+Toplam Uzun Vadeli Yükümlülükler | 6.210.038.572 | 7.586.612.613
+Ana ortaklığa ait özkaynaklar | ? | ?
+Ödenmiş Sermaye | 300.000.000 | 80.000.000
+Sermaye Düzeltme Farkları | 589.379.186 | 809.379.186
+Kar veya Zararda Yeniden Sınıflandırılmayacak Birikmiş Diğer Kapsamlı Gelirler veya Giderler | - | -
+Tanımlanmış Fayda Planları Yeniden Ölçüm Kazançıları / (Kayıpları) | (1.678.968) | (1.767.755)
+Kar veya Zararda Yeniden Sınıflandırılacak Birikmiş Diğer Kapsamlı Gelirler veya Giderler | - | -
+Yabancı Para Çevirim Farkları | (2.361.494.823) | (1.650.347.233)
+Kardan Ayrılmış Kısıtlanmış Yedekler | 145.119.084 | 145.119.084
+Geçmiş Yıllar Karları | 5.680.881.885 | 4.137.535.635
+Net Dönem Karı | 2.666.468.956 | 1.543.346.250
+Toplam Özkaynaklar | 7.018.675.320 | 5.063.265.167
+Toplam Kaynaklar | 36.061.282.652 | 28.409.025.531
+
+Likidite oranları | 30.09.2024 | 31.12.2023 | 31.12.2022 | 31.12.2021
+Cari Oran (Dönen Varlıklar / Kısa Vadeli Yükümlülükler) | 1,42 | 1,53 | 1,36 | 1,42
+Asit Test Oranı ((Dönen Varlıklar-Stoklar) / Kısa Vadeli Yükümlülükler) | 1,40 | 1,51 | 1,33 | 1,40
+Nakit Oran (Nakit ve Nakit Benzerleri/Kısa Vadeli Yükümlülükler) | 0,35 | 0,38 | 0,21 | 0,38

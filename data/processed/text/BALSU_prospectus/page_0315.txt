@@ -1,0 +1,78 @@
+. | Pay (BİST 30'da yer alan paylar) (Değişken)
+* | Döviz Blokesi - ABD Doları, Avro, Sterlin (Değişken)
+
+Para Piyasası Fonu (Değişken) (Sadece ONB Portföy Para Piyasası
+ONB Bank A.Ş. » İFonu- FI5) (ONB Mobil’den alınan taleplerde bu teminat
+kullandırılmamaktadır.)
+
+» | Para Piyasası Fonu
+
+» | Kısa Vadeli Borçlanma Araçları Fonu
+
+Şeker Yatırım Menkul Değerler A.Ş.
+Şekerbank T.A.Ş. * |TLDİBS
+* | Pay (BİST 30'da yer alan paylar)
+
+» | Döviz Blokesi (ABD Doları, Avro, Sterlin)
+
+¢ | Para Piyasası Fonu
+
+. | Kısa Vadeli Borçlanma Araçları Fonu
+* | Özel Sektör Borçlanma Araçları Fonu
+
+* | Kamu Borçlanma Araçları Fonu
+
+Tacirler Yatırım Menkul Değerler A.Ş. * |TLDİBS
+Odea Bank A.Ş. Özel Sektör Borçlanma Aracı (ÖSBA) (Sadece ihracına kendi
+aracılık ettiği ve Borsa İstanbul'da işlem görenleri kabul edebilir)
+
+¢ | Hisse Senedi Fonu
+
+* | Değişken Fon
+
+* | Pay (BIST 30'da yer alan paylar)
+
+* | Déviz Blokesi (ABD Doları, Avro, Sterlin, İsviçre Frangı)
+* | Para Piyasası Fonu (TKM)
+
+© | Kısa Vadeli Borçlanma Araçları Fonu (TNK)
+
+* | Para Piyasası Fonu (TKM)
+
+e | Kısa Vadeli Borçlanma Araçları Fonu (TNK)
+
+| , Döviz Blokesi (ABD Doları, Avro) (Yalnızca vadesiz ABD Doları
+Türk Ekonomi Bankası A.Ş. | ve Avro DTH”ları kullanılabilecektir.) ;
+
+Vadeli Mevduat Blokesi (TL) (Özellikli mevduat ürünleri hariç
+* | olmak üzere vadesi tahsilat günü ile aynı valör gününe sahip TL
+mevduatlar kullanılabilecektir.)
+
+Teb Yatırım Menkul Değerler A.Ş.
+
+—
+
+¢ | Para Piyasası Fonu
+* | Kısa Vadeli Borçlanma Araçları Fonu |
+
+» | Özel Sektör Borçlanma Araçları Fonu
+Tera Yatırım Menkul Değerler A.Ş. |* a Borçlanma Araçları Fonu = =
+° | TL DIBS
+
+* | Burobond (T.C. Hazine ve Maliye Bakanlığı'nın ihraç ettiği)
+
+Özel Sektör Borçlanma Aracı (ÖSBA) (Sadece ihracına kendi
+aracılık ettiği ve Borsa İstanbul'da işlem görenleri kabul edebilir)
+
+Balsu Gıda Sanayi ve CZ Holding A.Ş. Ziraat Yatırım Menkul
+Ticaret A.Ş. gerler A.Ş.
+(AT YATIRIM
+DEGEIRNER A.Ş.
+
+yari, FINANE ROAD B BLOK
+UMRANIYEZARTANBUL
+eng the960104594
+
+WU, y
+
+g Hee Pa Ca Seantes Bebe tcaaes 19e120

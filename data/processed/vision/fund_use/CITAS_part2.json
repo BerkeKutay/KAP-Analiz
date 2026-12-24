@@ -1,0 +1,43 @@
+{
+  "stem": "CITAS_part2",
+  "pages_sent": [
+    114,
+    115,
+    128
+  ],
+  "model_reply": "```json\n{\n  \"found\": true,\n  \"items\": [\n    {\n      \"category\": \"İşletme Sermayesinin Güçlendirilmesi\",\n      \"category_en\": \"Strengthening Working Capital\",\n      \"pct_min\": 30,\n      \"pct_max\": 40,\n      \"page\": 114\n    },\n    {\n      \"category\": \"Yurt İçi Yeni Şube Yatırımları ile Diğer Alternatif Yatırım Fırsatlarının Değerlendirilmesi\",\n      \"category_en\": \"Domestic New Branch Investments and Evaluation of Other Alternative Investment Opportunities\",\n      \"pct_min\": 30,\n      \"pct_max\": 40,\n      \"page\": 114\n    },\n    {\n      \"category\": \"Yurt İçi Yeni Depo Yatırımları\",\n      \"category_en\": \"Domestic New Warehouse Investments\",\n      \"pct_min\": 10,\n      \"pct_max\": 20,\n      \"page\": 114\n    },\n    {\n      \"category\": \"GES Yatırımı\",\n      \"category_en\": \"GES (Solar Power Plant) Investment\",\n      \"pct_min\": 10,\n      \"pct_max\": 20,\n      \"page\": 114\n    }\n  ],\n  \"notes\": \"\"\n}\n```",
+  "found": true,
+  "items": [
+    {
+      "category": "İşletme Sermayesinin Güçlendirilmesi",
+      "category_en": "Strengthening Working Capital",
+      "pct_min": 30.0,
+      "pct_max": 40.0,
+      "page": 114
+    },
+    {
+      "category": "Yurt İçi Yeni Şube Yatırımları ile Diğer Alternatif Yatırım Fırsatlarının Değerlendirilmesi",
+      "category_en": "Domestic New Branch Investments and Evaluation of Other Alternative Investment Opportunities",
+      "pct_min": 30.0,
+      "pct_max": 40.0,
+      "page": 114
+    },
+    {
+      "category": "Yurt İçi Yeni Depo Yatırımları",
+      "category_en": "Domestic New Warehouse Investments",
+      "pct_min": 10.0,
+      "pct_max": 20.0,
+      "page": 114
+    },
+    {
+      "category": "GES Yatırımı",
+      "category_en": "GES (Solar Power Plant) Investment",
+      "pct_min": 10.0,
+      "pct_max": 20.0,
+      "page": 114
+    }
+  ],
+  "notes": "",
+  "problems": [],
+  "sum_check": "ok"
+}

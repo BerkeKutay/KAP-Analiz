@@ -1,0 +1,48 @@
+Özel Bağımsız Denetimden Geçmiş Finansal Durum Tablosu | 30 Eylül | 31 Aralık
+30 Eylül 2024 | 2023 | 2022 | 2021
+YÜKÜMLÜLÜKLER (TL) | ? | ? | ? | ?
+Kısa Vadeli Yükümlülükler | ? | ? | ? | ?
+Kısa Vadeli Borçlanmalar | 1.921.056.761 | 767.225.895 | 928.446.457 | 1.426.753
+Kiralama İşlemlerinden Kaynaklanan Yükümlülükler | 33.334.352 | 40.084.435 | 36.382.391 | 103.507.321
+Ticari Borçlar | 5.861.551.384 | 6.982.052.310 | 4.572.403.767 | 6.559.982.746
+İlişkili Taraflara Ticari Borçlar | 3.882.408 | - | - | 61.082.613
+İlişkili Taraflara Olmayan Ticari Borçlar | 5.857.668.976 | 6.982.052.310 | 4.572.403.767 | 6.498.900.133
+Çalışanlara Sağlanan Faydalar Kapsamında Borçlar | 266.423.234 | 156.029.997 | 199.851.996 | 128.172.451
+Diğer Borçlar | 684.610.088 | 926.410.550 | 706.448.279 | 918.060.106
+İlişkili Taraflara Diğer Borçlar | - | - | - | 10.842.587
+İlişkili Olmayan Taraflara Diğer Borçlar | 684.610.088 | 926.410.550 | 706.448.279 | 907.217.519
+Devam Eden İnşaat ve Taahhüt İşlerinden Doğan Sözleşme Yükümlülükleri | 1.488.661.321 | 2.596.305.727 | 2.005.364.977 | 1.982.411.487
+Dönem Karı Vergi Yükümlülüğü | 98.370.618 | 214.341.170 | 158.979.540 | 205.239
+Kısa Vadeli Karşılıklar | 642.112.325 | 492.603.460 | 449.373.215 | 584.922.101
+Çalışanlara Sağlanan Faydalara İlişkin Karşılıklar | 94.564.572 | 118.853.612 | 114.727.242 | 138.413.608
+Diğer Kısa Vadeli Karşılıklar | 547.547.753 | 373.749.848 | 334.645.973 | 446.508.493
+Ertelenmiş Gelirler | 11.679.803.430 | 2.904.215.368 | 1.842.834.653 | 2.744.230.965
+Diğer Kısa Vadeli Yükümlülükler | 156.645.247 | 679.878.839 | 97.205.066 | 285.485.326
+Satış Amaçlı Elde Tutulan Yükümlülükler | - | - | 60.122.346 | 40.051.355
+Toplam Kısa Vadeli Yükümlülükler | 22.832.568.760 | 15.759.147.751 | 11.057.412.687 | 13.348.455.850
+Uzun Vadeli Yükümlülükler | ? | ? | ? | ?
+Uzun Vadeli Borçlanmalar | 3.252.904.051 | 1.976.842.921 | 133.885.799 | -
+Kiralama İşlemlerinden Kaynaklanan Yükümlülükler | 12.540.243 | 74.815.890 | 79.153.807 | 261.833.817
+Ticari Borçlar | 13.076.155 | 22.034.962 | 11.437.869 | 48.005.583
+İlişkili Olmayan Taraflara Ticari Borçlar | 13.076.155 | 22.034.962 | 11.437.869 | 48.005.583
+Diğer Borçlar | 91.382.596 | 74.228.892 | 64.877.244 | 649.363.090
+İlişkili Taraflara Diğer Borçlar | - | - | 399.716 | 50.246.939
+İlişkili Olmayan Taraflara Diğer Borçlar | 91.382.596 | 74.228.892 | 64.477.528 | 599.116.151
+Uzun Vadeli Karşılıklar | 51.363.077 | 64.948.257 | 43.551.696 | 47.439.464
+Çalışanlara Sağlanan Faydalara İlişkin Karşılıklar | 51.363.077 | 64.948.257 | 43.551.696 | 47.439.464
+Diğer Uzun Vadeli Karşılıklar | - | - | - | -
+Ertelenen Vergi Yükümlülükleri | 1.590.162.876 | 1.553.600.857 | 941.655.207 | 1.384.874.428
+Ertelenmiş Gelirler | 1.198.609.574 | 3.820.140.834 | 2.144.751.204 | 1.731.598.070
+Toplam Uzun Vadeli Yükümlülükler | 6.210.038.572 | 7.586.612.613 | 3.419.312.826 | 4.123.114.452
+Ana ortaklığa ait özkaynaklar | ? | ? | ? | ?
+Ödenmiş Sermaye | 300.000.000 | 80.000.000 | 80.000.000 | 80.000.000
+Sermaye Düzeltme Farkları | 589.379.186 | 809.379.186 | 809.379.186 | 809.379.186
+Kar veya Zararda Yeniden Sınıflandırılmayacak Birikmiş Diğer Kapsamlı Gelirler veya Giderler | ? | ? | ? | ?
+Tanımlanmış Fayda Planları Yeniden Ölçüm Kazançları / (Kayıpları) | (1.678.968) | (1.767.755) | (883.890) | 4.410.257
+Kar veya Zararda Yeniden Sınıflandırılacak Birikmiş Diğer Kapsamlı Gelirler veya Giderler | ? | ? | ? | ?
+Yabancı Para Çevirim Farkları | (2.361.494.823) | (1.650.347.233) | 35.547.025 | 1.390.059.401
+Kardan Ayrılmış Kısıtlanmış Yedekler | 145.119.084 | 145.119.084 | 141.139.144 | 133.487.698
+Geçmiş Yıllar Karları | 5.680.881.885 | 4.137.535.635 | 3.357.263.705 | 3.001.847.866
+Net Dönem Karı | 2.666.468.956 | 1.543.346.250 | 174.962.786 | 663.332.291
+Toplam Özkaynaklar | 7.018.675.320 | 5.063.265.167 | 4.597.407.956 | 6.082.516.699
+Toplam Kaynaklar | 36.061.282.652 | 28.409.025.531 | 19.074.133.469 | 23.554.087.001

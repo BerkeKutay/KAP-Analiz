@@ -1,0 +1,49 @@
+“Gayrimenkul Değerleme Firmaları” listesi içerisinde yer alan bir gayrimenkul değerleme
+şirketi tarafından hesaplanmakta olup, 2021 yılında 4,4 milyar TL olan yatırım amaçlı
+gayrimenkuller 2022 yılında 2021 yılına göre arsa devirleri (kısmi bölünme ve satış)
+neticesinde %28,2 azalışla 3,1 milyar TL, 2023 yılında 2022 yılına göre 903,4 azalışla 3 milyar
+TL, 2024 ilk dokuz ayı sonunda, ilgili dönemde gerçekleşen satış işlemleri neticesinde 2023
+yılına göre %20,3 azalışla 2,4 milyar TL olmuştur.
+
+Finansal tablo dönemleri itibarıyla yatırım amaçlı gayrimenkullerin gerçeğe uygun değer
+sınıfları aşağıdaki gibidir:
+
+30.09.2024 Gerçeğe uygun değer seviyesi
+Bin TL 1. Seviye 2. Seviye 3. Seviye
+Yatırım Amaçlı Gayrimenkuller — Bina - 1.972.412 445.857
+31.12.2023 Gerçeğe uygun değer seviyesi
+Bin TL 1. Seviye 2. Seviye 3. Seviye
+Yatırım Amaçlı Gayrimenkuller — Bina - 2.345.803 477.698
+Yatırım Amaçlı Gayrimenkuller — Arsa - 210.084 -
+31.12.2022 Gerçeğe uygun değer seviyesi
+Bin TL 1. Seviye 2. Seviye 3. Seviye
+Yatırım Amaçlı Gayrimenkuller — Bina - 2.128.604 583.162
+Yatırım Amaçlı Gayrimenkuller — Arsa - 427.938 -
+31.12.2021 Gerçeğe uygun değer seviyesi
+Bin TL 1. Seviye 2. Seviye 3. Seviye
+Yatırım Amaçlı Gayrimenkuller — Bina - 1.662.500 692.263
+Yatırım Amaçlı Gayrimenkuller — Arsa - 2.020.773 -
+Stoklar
+Stoklar (Bin TL) 31.12.2021 | 31.12.2022 31.12.2023 30.09.2024
+Mamuller 103.132 141.939 195.998 350.243
+Yarı mamuller 0 0 93,492 0
+Toplam 103.132 141.939 289.490 350.243
+
+Akfen Ingaat Grubu’nun stoklart finansal tablo dénemleri itibarryla yukarida yer almakta olup,
+2021 yılında 103,1 milyon TL olan stoklar, 2022 yılında 2021 yılına göre %37,6 artışla 141,9
+milyon TL'ye yükselmiş, 2023 yılında 2022 yıl sonuna göre 90104 artışla 289,5 milyon TL
+olmuş ve 2024 ilk dokuz ayı sonunda 2023 yılına göre “621 artışla 350,2 milyon TL olarak
+gerçekleşmiştir.
+
+Mamuller genel olarak Akfen İnşaat Grubu'nun geliştirdiği İncek Loft projesindeki konutlar ve
+villa projesiyle ilgili tutarlardan oluşmaktadır. Daireler genel olarak kiraya verilerek
+
+olup finansal tablolarda stok olarak muhasebeleştirilmiştir (Boş daire sayıları /2 BI. if, G29
+itibarıyla 31, 31.12.2022 itibaryyfa 3p ve 31.12.2021 itibarıyla 33’ tiir). ;
+
+çi
+hdi f38105a36 28
+
+: Sp EL ir ogrulama
+
+de

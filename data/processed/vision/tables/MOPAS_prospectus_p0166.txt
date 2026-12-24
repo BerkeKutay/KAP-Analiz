@@ -1,0 +1,13 @@
+Varlıklar – Diğer Dönen Varlıklar) / Kısa Vadeli Yükümlülükler | ? | ? | ? | ?
+Özkaynaklar / Kısa ve Uzun Vadeli Yükümlülükler | 0,57 | 0,69 | 0,70 | 0,63
+Kısa ve Uzun Vadeli Yükümlülükler / Toplam Kaynaklar | 0,64 | 0,59 | 0,59 | 0,61
+Özsermaye Karlılığı (Net Kar / Ana Ortaklığa Ait Özkaynaklar) | 0,06 | 0,20 | 0,37 | 0,02
+Alacak Tahsil Süresi (Ortalama Ticari Alacaklar / Net Satışlar * 365) – Gün | 11 | 10 | 8 | 8
+Stok Devir Süresi (Ortalama Stoklar / Satışların Maliyeti * 365) – Gün | 80 | 70 | 58 | 59
+Borç Ödeme Süresi (Ortalama Ticari Borçlar / Satışların Maliyeti * 365) – Gün | 63 | 63 | 60 | 60
+
+Özet Nakit Akım Tablosu (TL) | Özel Bağımsız Denetimden Geçmiş
+Özet Nakit Akım Tablosu (TL) | 31.12.2021 | 31.12.2022 | 31.12.2023 | 30.09.2023 | 30.09.2024
+İşletme Faaliyetlerinden Elde Edilen Nakit Akışları | 457.673.525 | 645.255.935 | 264.216.846 | -220.836.458 | 204.194.901
+Yatırım Faaliyetinden Kaynaklanan Nakit Akımları | -95.226.620 | -98.775.411 | 311.996.555 | 416.691.526 | -148.480.252
+Finansman Faaliyetlerinden Kaynaklanan Nakit Akışları | -363.910.743 | -441.492.139 | -874.895.664 | -403.273.012 | -289.380.792

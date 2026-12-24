@@ -1,0 +1,62 @@
+Grup'un yüksek enflasyonlu ekonomilerde finansal raporlama amacıyla yaptığı düzeltme
+işleminin ana unsurları aşağıdaki gibidir:
+
+e TL cinsinden hazırlanmış cari dönem konsolide finansal tablolar, bilanço tarihindeki satın
+alma gücü ile ifade edilmekte olup önceki raporlama dönemlerine ait tutarlar da yine raporlama
+dönemi sonundaki satın alma gücüne göre düzeltilerek ifade edilmektedir. Parasal varlık ve
+yükümlülükler, finansal durum tablosu tarihindeki cari satın alma gücü cinsinden ifade
+edildiklerinden endekslenmemektedirler. Parasal kalemler nakit ve nakit olarak alınacak veya
+ödenecek kalemlerdir.
+
+e Parasal varlık ve yükümlülükler, finansal durum tablosu tarihindeki cari satın alma gücü
+cinsinden ifade edildiklerinden endekslenmemektedirler. Parasal kalemler nakit ve nakit olarak
+alınacak veya ödenecek kalemlerdir.
+
+e Duran varlıklar, iştirakler ve benzeri varlıklar, geri kazanılabilir tutarı ya da net
+gerçekleşebilir değeri aşmamak kaydıyla, tarihi maliyetleri üzerinden endekslenir.
+Amortismanlar da benzer şekilde düzeltilmiştir. Özkaynaklar içerisinde yer alan tutarlar, bu
+tutarların Şirket'e dahil olduğu veya Şirket içerisinde oluştuğu dönemlerde genel fiyat
+endekslerinin uygulanması sonucu yeniden düzenlenmiştir.
+
+e Finansal durum tablosunda yer alan parasal olmayan kalemlerin endekslenmesinden
+etkilenen kar veya zarar tablosu kalemlerinden kar veya zarar tablosuna etkisi olanlar hariç
+olmak üzere, kar veya zarar tablosunda yer alan tüm kalemler, gelir ve gider hesaplarının ilk
+defa finansal tablolara yansıtıldığı dönemler üzerinden hesaplanan katsayılar ile endekslenir.
+e Net parasal pozisyonda genel enflasyondan kaynaklanan kazanç veya kayıplar, parasal
+olmayan varlıklar, özkaynak kalemleri ve kar veya zarar tablosu hesaplarında yapılan
+düzeltmelerin farkıdır. Grup'un cari dönemdeki net parasal varlık pozisyonu üzerindeki etkisi,
+kar veya zarar tablosunda net parasal kayıp kazanç hesabına kaydedilmiştir.
+
+» Grup'un yurtdışındaki fonksiyonel para birimi Türk Lirası olmayan şube, adi ortaklık, bağlı
+ortaklıkları ve iştirakleri için enflasyon muhasebesi uygulanmamış olup söz konusu
+yurtdışındaki şirketlerin finansal durum tablolarına ilişkin kalemler ilgili yıl sonu kapanış döviz
+kurundan, gelir tablolarına ilişkin kalemler ise ilgili yıllara ilişkin yıllık ortalama döviz
+kurlarıyla Türk Lirasına çevrilerek konsolidasyonuna dahil edilmiştir.
+
+Konsolide finansal tablolar
+Geçerli para birimi yüksek enflasyonlu bir ekonominin para birimi olan bir bağlı ortaklığın
+finansal tabloları, ana ortaklık tarafından hazırlanan konsolide finansal tablolara dahil
+edilmeden önce genel fiyat endeksi uygulanarak yeniden düzenlenir. Böyle bir bağlı ortaklığın
+yabancı bir bağlı ortaklık olması durumunda, yeniden düzenlenmiş finansal tabloları kapanış
+kurundan çevrilir.
+
+Raporlama dönemi sonları farklı olan finansal tabloların konsolide edilmesi durumunda,
+parasal ya da parasal olmayan tüm kalemler, konsolide finansal tabloların tarihinde geçerli olan
+ölçüm birimine göre yeniden düzenlenir.
+
+Karşılaştırmalı tutarlar
+
+Önceki raporlama dönemine ait ilgili tutarlar, karşılaştırmalı finansal tabloların
+raporlama dönemi sonunda geçerli olan ölçüm birimi cinsinden sunulması için genel
+
+fiyat endeksi uygulanarak yeniden düzenlenir. Daha önceki dönemlere ilişkin olarak
+açıklanan bilgiler dAraporlama dönemi sonunda geçerli olan ölçüm birimi cinsinden
+
+ifade edilir. Ke
+
+ia
+
+HA 140
+bs Ne
+
+Dogrul du; 7289 - - - -

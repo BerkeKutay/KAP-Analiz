@@ -1,0 +1,37 @@
+{
+  "stem": "AKFIS_prospectus",
+  "pages_sent": [
+    44,
+    45,
+    356,
+    357
+  ],
+  "model_reply": "```json\n{\n  \"found\": true,\n  \"items\": [\n    {\n      \"category\": \"Finansal borçluluk seviyesinin azaltılması\",\n      \"category_en\": \"Reduction of financial debt level\",\n      \"pct_min\": 35,\n      \"pct_max\": 45,\n      \"page\": 44\n    },\n    {\n      \"category\": \"Yatırım Finansmanı\",\n      \"category_en\": \"Investment financing\",\n      \"pct_min\": 55,\n      \"pct_max\": 65,\n      \"page\": 44\n    },\n    {\n      \"category\": \"İşletme Sermayesi İhtiyacı\",\n      \"category_en\": \"Working capital requirement\",\n      \"pct_min\": 0,\n      \"pct_max\": 10,\n      \"page\": 44\n    }\n  ],\n  \"notes\": \"\"\n}\n```",
+  "found": true,
+  "items": [
+    {
+      "category": "Finansal borçluluk seviyesinin azaltılması",
+      "category_en": "Reduction of financial debt level",
+      "pct_min": 35.0,
+      "pct_max": 45.0,
+      "page": 44
+    },
+    {
+      "category": "Yatırım Finansmanı",
+      "category_en": "Investment financing",
+      "pct_min": 55.0,
+      "pct_max": 65.0,
+      "page": 44
+    },
+    {
+      "category": "İşletme Sermayesi İhtiyacı",
+      "category_en": "Working capital requirement",
+      "pct_min": 0.0,
+      "pct_max": 10.0,
+      "page": 44
+    }
+  ],
+  "notes": "",
+  "problems": [],
+  "sum_check": "ok"
+}

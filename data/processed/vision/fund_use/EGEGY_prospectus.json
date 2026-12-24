@@ -1,0 +1,44 @@
+{
+  "stem": "EGEGY_prospectus",
+  "pages_sent": [
+    36,
+    37,
+    207,
+    208
+  ],
+  "model_reply": "```json\n{\n  \"found\": true,\n  \"items\": [\n    {\n      \"category\": \"Modernyaka projesinin finansmanı\",\n      \"category_en\": \"Financing of the Modernyaka project\",\n      \"pct_min\": 45,\n      \"pct_max\": 45,\n      \"page\": 36\n    },\n    {\n      \"category\": \"Kekliktepe projesinin finansmanı\",\n      \"category_en\": \"Financing of the Kekliktepe project\",\n      \"pct_min\": 40,\n      \"pct_max\": 40,\n      \"page\": 36\n    },\n    {\n      \"category\": \"Diğer projelerin finansmanı\",\n      \"category_en\": \"Financing of other projects\",\n      \"pct_min\": 10,\n      \"pct_max\": 10,\n      \"page\": 36\n    },\n    {\n      \"category\": \"Pazarlama ve genel yönetim giderlerini finansmanı\",\n      \"category_en\": \"Financing of marketing and general administrative expenses\",\n      \"pct_min\": 5,\n      \"pct_max\": 5,\n      \"page\": 36\n    }\n  ],\n  \"notes\": \"The exact same table appears on page 36 and page 207.\"\n}\n```",
+  "found": true,
+  "items": [
+    {
+      "category": "Modernyaka projesinin finansmanı",
+      "category_en": "Financing of the Modernyaka project",
+      "pct_min": 45.0,
+      "pct_max": 45.0,
+      "page": 36
+    },
+    {
+      "category": "Kekliktepe projesinin finansmanı",
+      "category_en": "Financing of the Kekliktepe project",
+      "pct_min": 40.0,
+      "pct_max": 40.0,
+      "page": 36
+    },
+    {
+      "category": "Diğer projelerin finansmanı",
+      "category_en": "Financing of other projects",
+      "pct_min": 10.0,
+      "pct_max": 10.0,
+      "page": 36
+    },
+    {
+      "category": "Pazarlama ve genel yönetim giderlerini finansmanı",
+      "category_en": "Financing of marketing and general administrative expenses",
+      "pct_min": 5.0,
+      "pct_max": 5.0,
+      "page": 36
+    }
+  ],
+  "notes": "The exact same table appears on page 36 and page 207.",
+  "problems": [],
+  "sum_check": "ok"
+}

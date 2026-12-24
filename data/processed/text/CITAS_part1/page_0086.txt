@@ -1,0 +1,194 @@
+Çitlekçi Mağazacılık  
+Gıda A.Ş. 
+Tunçlar Yatırım  
+Holding A.Ş. 
+Tera Yatırım  
+Menkul Değerler A.Ş.  
+85 
+Mağaza Açılış 
+Yılları 
+Mağaza 
+Müşteri Sayısı 
+31.12.2023 
+31.12.2024 
+31.12.2025 
+31.03.2026 
+2022 
+Kayseri Kartal Mağazası 
+278.012 
+283.891 
+260.554 
+56.309 
+2022 
+Pause Park Mağazası 
+177.004 
+267.435 
+392.421 
+107.013 
+2022 
+Başiskele Mağazası 
+306.451 
+351.989 
+326.013 
+74.317 
+2023 
+Bursa Nilüfer Mağazası 
+143.413 
+307.350 
+331.199 
+84.639 
+2023 
+Gersan Mağazası 
+181.934 
+398.411 
+399.141 
+94.318 
+2023 
+İncek Mağazası 
+105.001 
+183.294 
+175.267 
+41.001 
+2023 
+Kule Mağazası 
+134.070 
+290.753 
+307.393 
+76.491 
+2023 
+Çankaya Mağazası 
+33.331 
+274.495 
+278.744 
+72.643 
+2023 
+Sembol Mağazası 
+93.175 
+374.582 
+431.895 
+112.429 
+2023 
+Bursa Panayır Mağazası 
+3.788 
+138.088 
+209.186 
+56.581 
+2024 
+Konya Karatay Mağazası 
+- 
+65.284 
+121.659 
+26.923 
+2024 
+Konya Selçuklu Mağazası 
+- 
+89.639 
+128.362 
+29.420 
+2024 
+Nato Yolu Mağazası 
+- 
+144.778 
+252.533 
+54.166 
+2024 
+Gökcük Mağazası 
+- 
+55.831 
+212.039 
+54.223 
+2024 
+Afyon Mağazası 
+- 
+26.232 
+181.711 
+50.259 
+2024 
+Bursa Beşevler Mağazası 
+- 
+1.919 
+216.438 
+62.326 
+2025 
+Lalahan Mağazası 
+- 
+- 
+154.665 
+38.790 
+2025 
+Gölbaşı Mağazası 
+- 
+- 
+171.040 
+50.321 
+2025 
+Eryaman Mağazası 
+- 
+- 
+121.404 
+53.980 
+2025 
+Kayseri Talas Mağazası 
+- 
+- 
+79.099 
+26.611 
+2025 
+Yozgat Mağazası 
+- 
+- 
+128.053 
+52.701 
+2025 
+Bursa Emirler Mağazası 
+- 
+- 
+84.790 
+56.715 
+2025 
+İstanbul Ataşehir Mağazası 
+- 
+- 
+61.049 
+94.810 
+2025 
+Samsun Atakum Mağazası 
+- 
+- 
+59.516 
+102.126 
+2025 
+İzmir Gaziemir Mağazası 
+- 
+- 
+8.769 
+65.996 
+2026 
+Balıkesir Susurluk Mağazası 
+- 
+- 
+- 
+14.323 
+2026 
+İzmir Akçay Mağazası 
+- 
+- 
+- 
+20.494 
+TOPLAM* 
+5.565.221 
+7.508.747 
+9.417.095 
+2.639.795 
+(*) İşbu tablo, Şirket’in satış faaliyetleri neticesinde düzenlenen faturalar esas alınarak hazırlanmış olup Şirket’in 
+mevcut faaliyetleri, bu faaliyetlerine konu müşteri yapısı, söz konusu faaliyet ve müşterilere yönelik tutulan kayıt ve 
+Şirket’in mağazalarından yürütülen teknik analizler (kamera kayıtları vb.) neticesinde Şirket’in mağazalarına 1 alış-
+veriş için ortalama 3 kişinin  giriş yaptığının kabulü ile, Şirket’in günlük 87.993 adet ziyaretçisini ve yıllık 32.117.445 
+adet ziyaretçisinin olduğu öngörülmektedir. 
+31.03.2026 tarihi itibarıyla mevcut bulunan bütün mağazaları dikkate alındığında Şirket’in 1.095’i 
+mavi yaka ve 124’ü beyaz yaka olmak üzere toplamda 1.219 adet personeli bulunmaktadır 
+(31.12.2025;1.158). İlaveten, Şirket bünyesinde bulunan anılan bu toplam personelin 729 adedi 
+(%59,80) kadın personel ve 490 adedi (%40,20) erkek personelden oluşmaktadır. 
+Ürün Tedarik Süreci ve Depolama 
+Şirket, kuruyemişçilik faaliyetleri kapsamında ürün yetiştiriciliği yapmamakta ve ana faaliyet 
+konusu olan ham kuruyemişleri yurt içinden veya yurt dışından Şirket ihtiyaçları oranında tedarik

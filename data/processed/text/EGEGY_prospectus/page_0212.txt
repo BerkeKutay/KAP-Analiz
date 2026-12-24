@@ -1,0 +1,50 @@
+32.1.2. Kurumların Vergilendirilmesi
+
+KVK uyarınca sermaye şirketleri, kooperatifler, iktisadi kamu kuruluşları dernek veya vakıflara
+ait iktisadi işletmeler ve iş ortaklıkları, kurum kazançları üzerinden kurumlar vergisine tabidirler.
+Kurumların vergilendirilebilir kârları VUK ve diğer Türk vergi kanunlarına göre
+belirlenmektedir.
+
+Halihazırda kurum kârlarına uygulanmakta olan kanuni oran 9625 olup bu oran 7316 sayılı
+Amme Alacakları tahsil Usulü Hakkında Kanun ile Bazı Kanunlarda Değişiklik Yapılmasına
+Dair Kanun ile 2021 yılı vergilendirme dönemine ait kurum kazançları için 9025, 2022 yılı
+vergilendirme dönemine ait kurum kazançları için 9623 olarak değiştirilmiştir. Kurumlar vergisi
+oranı 7456 sayılı “06.02.2023 Tarihinde Meydana Gelen Depremlerin Yol Açtığı Ekonomik
+Kayıpların Telafisi İçin Ek Motorlu Taşıtlar Vergisi İhdası ile Bazı Kanunlarda ve 375 Sayılı
+Kanun Hükmünde Kararnamede Değişiklik Yapılması Hakkında Kanun”, 15.07.2023 tarih ve
+32249 sayılı Resmi Gazete'de yayımlanmıştır. Söz konusu Kanun değişikliği ile, Kurumlar
+Vergisi oranı 2023'ten itibaren geçerli olmak üzere %25 olarak belirlenmiştir. Bankalar, 6361
+sayılı Kanun kapsamındaki şirketler, elektronik ödeme ve para kuruluşları, yetkili döviz
+müesseseleri, varlık yönetim şirketleri, sermaye piyasası kurumları ile sigorta ve reasürans
+şirketleri ve emeklilik şirketlerinin kurum kazançları üzerinden kurumlar vergisi %30 oranında
+alınır. İlgili düzenleme, 01.10.2023 tarihinden itibaren verilmesi gereken beyannamelerden
+başlamak üzere; kurumların 2023 yılı ve izleyen vergilendirme dönemlerinde elde edilen
+kazançlarına, özel hesap dönemine tabi olan kurumların ise 2023 takvim yılında başlayan özel
+hesap dönemi ve izleyen vergilendirme dönemlerinde elde edilen kazançlarına uygulanmak üzere
+15.07.2023 tarihinde yürürlüğe girmiştir.
+
+Ayrıca, 17.11.2020 tarih ve 31307 sayılı Resmi Gazete'de yayımlanan 7256 sayılı Bazı
+Alacakların Yeniden Yapılandırılması ile Bazı Kanunlarda Değişiklik Yapılması Hakkında
+Kanun ile KVK’da yapılan değişiklik uyarınca Borsa İstanbul Pay Piyasasında ilk defa işlem
+görmek üzere ve sermayesinin en az 9620 (yüzde yirmi)’ sini temsil eden payları halka arz edilen
+kurumların (bankalar, finansal kiralama şirketleri, faktoring şirketleri, finansman şirketleri,
+ödeme ve elektronik para kuruluşları, yetkili döviz müesseseleri, varlık yönetim şirketleri,
+sermaye piyasası kurumları ile sigorta ve reasürans şirketleri ve emeklilik şirketleri hariç) kurum
+kazançlarına uygulanacak kurumlar vergisi oranı, payların ilk defa halka arz edildiği hesap
+döneminden başlamak üzere beş hesap dönemi boyunca 2 (iki) puan indirimli olarak
+uygulanacaktır. İndirimden yararlanılan hesap dönemleri süresince şirketlerin bu halka açıklık
+oranını sağlayamaması durumunda zamanında indirim sebebiyle tahakkuk ettirilmeyen vergiler,
+vergi ziyaı cezası uygulanmaksızın gecikme faizi ile birlikte tahsil edilecektir.
+
+KVK’da tam ve dar mükellefiyet olmak üzere iki tür vergi mükellefiyeti tanımlanmıştır. KVK
+uyarınca bir kurumun Tam Mükellef olarak değerlendirilebilmesi için: (i) kanuni merkezinin
+T.C.'de bulunması veya (ii) kanuni merkezinin T.C. dışında bulunmasına rağmen iş bakımından
+işlemlerin fiilen toplandığı ve yönetildiği merkez olan iş merkezinin T.C.'de bulunması
+gerekmektedir. Türk vergi mevzuatı çerçevesinde belirtilen bu iki şartı sağlamayan bir kurum
+Dar Mükellef olarak değerlendirilir.
+
+Tam mükellef kurumlar gerek T.C. içinde gerekse T.C. dışında elde ettikleri kazançlarının
+tamamı üzerinden T.C.’de vergilendirilirler. Dar Mükellef kurumlar ise sadece T.C.’de elde
+ettikleri kazançları üzerinden vergilendirilirler.
+
+Doğrulama e gar ag apre?

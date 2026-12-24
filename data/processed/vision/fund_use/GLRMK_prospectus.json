@@ -1,0 +1,37 @@
+{
+  "stem": "GLRMK_prospectus",
+  "pages_sent": [
+    76,
+    77,
+    282,
+    283
+  ],
+  "model_reply": "```json\n{\n  \"found\": true,\n  \"items\": [\n    {\n      \"category\": \"Makine ve Ekipman Alımı\",\n      \"category_en\": \"Machinery and Equipment Purchase\",\n      \"pct_min\": 45,\n      \"pct_max\": 50,\n      \"page\": 283\n    },\n    {\n      \"category\": \"KÖİ Projesi İşletme Sermayesi\",\n      \"category_en\": \"PPP Project Working Capital\",\n      \"pct_min\": 30,\n      \"pct_max\": 35,\n      \"page\": 283\n    },\n    {\n      \"category\": \"Finansman Maliyetinin Azaltılması\",\n      \"category_en\": \"Reduction of Financing Costs\",\n      \"pct_min\": 20,\n      \"pct_max\": 25,\n      \"page\": 283\n    }\n  ],\n  \"notes\": \"\"\n}\n```",
+  "found": true,
+  "items": [
+    {
+      "category": "Makine ve Ekipman Alımı",
+      "category_en": "Machinery and Equipment Purchase",
+      "pct_min": 45.0,
+      "pct_max": 50.0,
+      "page": 283
+    },
+    {
+      "category": "KÖİ Projesi İşletme Sermayesi",
+      "category_en": "PPP Project Working Capital",
+      "pct_min": 30.0,
+      "pct_max": 35.0,
+      "page": 283
+    },
+    {
+      "category": "Finansman Maliyetinin Azaltılması",
+      "category_en": "Reduction of Financing Costs",
+      "pct_min": 20.0,
+      "pct_max": 25.0,
+      "page": 283
+    }
+  ],
+  "notes": "",
+  "problems": [],
+  "sum_check": "ok"
+}

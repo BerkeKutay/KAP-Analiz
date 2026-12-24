@@ -1,0 +1,49 @@
+{
+  "stem": "MOPAS_prospectus",
+  "pages_sent": [
+    276,
+    277
+  ],
+  "model_reply": "```json\n{\n  \"found\": true,\n  \"items\": [\n    {\n      \"category\": \"%40 ila %45’inin yeni mağaza yatırımlarında,\",\n      \"category_en\": \"New store investments\",\n      \"pct_min\": 40,\n      \"pct_max\": 45,\n      \"page\": 276\n    },\n    {\n      \"category\": \"%15 ila %20’sinin güneş enerjisi santrali yatırımlarında,\",\n      \"category_en\": \"Solar power plant investments\",\n      \"pct_min\": 15,\n      \"pct_max\": 20,\n      \"page\": 276\n    },\n    {\n      \"category\": \"%15’inin tarımsal yatırımlarda,\",\n      \"category_en\": \"Agricultural investments\",\n      \"pct_min\": 15,\n      \"pct_max\": 15,\n      \"page\": 276\n    },\n    {\n      \"category\": \"%15’inin işletme sermayesinin güçlendirilmesinde,\",\n      \"category_en\": \"Strengthening working capital\",\n      \"pct_min\": 15,\n      \"pct_max\": 15,\n      \"page\": 276\n    },\n    {\n      \"category\": \"%10’unun e-ticaret ve teknoloji yatırımlarında kullanılmasında,\",\n      \"category_en\": \"E-commerce and technology investments\",\n      \"pct_min\": 10,\n      \"pct_max\": 10,\n      \"page\": 276\n    }\n  ],\n  \"notes\": \"\"\n}\n```",
+  "found": true,
+  "items": [
+    {
+      "category": "%40 ila %45’inin yeni mağaza yatırımlarında,",
+      "category_en": "New store investments",
+      "pct_min": 40.0,
+      "pct_max": 45.0,
+      "page": 276
+    },
+    {
+      "category": "%15 ila %20’sinin güneş enerjisi santrali yatırımlarında,",
+      "category_en": "Solar power plant investments",
+      "pct_min": 15.0,
+      "pct_max": 20.0,
+      "page": 276
+    },
+    {
+      "category": "%15’inin tarımsal yatırımlarda,",
+      "category_en": "Agricultural investments",
+      "pct_min": 15.0,
+      "pct_max": 15.0,
+      "page": 276
+    },
+    {
+      "category": "%15’inin işletme sermayesinin güçlendirilmesinde,",
+      "category_en": "Strengthening working capital",
+      "pct_min": 15.0,
+      "pct_max": 15.0,
+      "page": 276
+    },
+    {
+      "category": "%10’unun e-ticaret ve teknoloji yatırımlarında kullanılmasında,",
+      "category_en": "E-commerce and technology investments",
+      "pct_min": 10.0,
+      "pct_max": 10.0,
+      "page": 276
+    }
+  ],
+  "notes": "",
+  "problems": [],
+  "sum_check": "ok"
+}

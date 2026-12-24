@@ -1,0 +1,197 @@
+Teminata Alınacak
+
+Kıymet /Döviz
+
+Teminat
+Katsayısı
+
+Teminata Alımda
+Uygulanacak Fiyat
+
+Teminat Bozumunda Uygulanacak
+Fiyat
+
+TL DİBS 95
+
+Tera Yatırım çalıştığı
+bankanın ilgili günde ilk
+açıkladığı gösterge alış
+fiyatı
+
+%
+
+DİBS*lerde Tera Yatırım'ın çalıştığı
+bankanın ilgili gündeki işlem anındaki
+cari alış fiyatı
+
+Eurobond (Hazine
+
+Müsteşarlığı'nın İhraç Ettiği) 95
+
+Bloomberg elektronik
+alım satım ekranında
+her bir konsorsiyum
+üyesi, bankanın
+gördüğü en az üç işlem
+yapılabilir fiyat
+sağlayıcısının ortalama
+fiyatı dikkate
+alınacaktır.
+
+Yo
+
+Bloomberg elektronik alım satım
+ekranında fiyat sağlayıcıların verdiği
+işlem yapılabilir cari piyasa fiyatı
+kullanılacaktır.
+
+Özel Sektör Borçlanma Araçları
+(Her Aracı Kurum sadece
+ihracına aracılık ettiği ve Borsa
+İstanbul'da işlem gören
+ÖSBA'ları teminata konu
+edebilir.)
+
+85
+
+Özel Sektör Borçlanma
+Araçlarında Borsa
+İstanbul Borçlanma
+Araçları Piyasası Kesin
+Alım Satım Pazarı'nda
+oluşan son iş günü
+ağırlıklı ortalama fiyatı
+
+%
+
+Özel Sektör Borçlanma Araçlarında
+Borsa İstanbul Borçlanma Araçları
+Piyasası Kesin Alım Satım Pazarı'nda
+oluşan o günkü ortalama fiyat/işlem
+geçmemişse son iş günü ağırlıklı
+ortalama fiyatı
+
+Kira Sertifikası 85
+
+Kira (o Sertifikalarında,
+Borsa İstanbul
+Borçlanma Araçları
+Piyasası Kesin Alım
+Satım Pazarı'nda oluşan
+son iş günü ağırlıklı
+ortalama fiyatı
+
+Ya
+
+Kira Sertifikalarında, Borsa İstanbul
+Borçlanma Araçları Piyasası Kesin
+Alım Satım Pazarı'nda oluşan o günkü
+ortalama fiyat/ işlem geçmemişse son
+iş günü ağırlıklı ortalama fiyatı
+
+Hisse Senedi Fonu 90
+
+Fonun o gün için fon
+kurucusu tarafından
+açıklanan alış fiyatı
+
+Ye
+
+Fonun o gün için fon kurucusu
+tarafından açıklanan alış fiyatı
+
+Kira Sertifikaları Katılım Fonları 90
+
+Fonun o gün için fon
+kurucusu tarafından
+açıklanan alış fiyatı
+
+Ye
+
+Fonun o gün için fon kurucusu
+tarafından açıklanan alış fiyatı
+
+Değişken fon
+
+90%
+
+Fonun o gün için fon
+kurucusu tarafından
+açıklanan alış fiyatı
+
+Fonun o gün için fon kurucusu
+tarafından açıklanan alış fiyatı
+
+Pay (Bist 30'da yer alan paylar) 90
+
+BİST Pay Piyasası'nda
+oluşan son işgünü
+ağırlıklı ortalama fiyatı
+
+Yo
+
+BİST Pay Piyasası'nda oluşan cari
+piyasa fiyatı
+
+Döviz (ABD Doları, Avro,
+Sterlin)
+
+90%
+
+TCMB tarafindan
+açıklanan bir (ogün
+öncesinin alg kuru
+(Küsuratlı döviz
+tutarları bir ve katları
+şeklinde yukarı
+yuvarlanacaktır.)
+
+Her bir konsorsiyum üyesinin çalıştığı
+bankanın cari kuru
+
+Vadeli Mevduat Blokesi - TL
+
+1004 |-
+
+Vadeli Mevduat Blokesi (ABD
+Doları,
+Avro, Sterlin)
+
+90%
+
+TCMB
+açıklanan
+
+tarafından
+bir (ogün
+öncesinin alis kuru
+(Küsuratlı döviz
+tutarları bir ve katları
+şeklinde yukarı
+yuvarlanacaktır.)
+
+Döviz cinsinden vadeli mevduatların
+TL’ye dönüştürülmesinde, tahsilatın
+yapıldığı andaki Tera Yatırım'ın
+çalıştığı bankanın söz konusu döviz
+
+ve katları
+
+yuvarlanacaktır.)
+bozulması sırasında yatırınfcınıy”
+mevduatı bozulmayacak,
+blokaja alınan tutar kağ
+bozulacaktır. N
+
+Doğrultma Ke 8
+
+159
+
+STROH IREONRS
+
+uman-dogrulama
+
+DESK FİNANS FA KA'ONN
+Anonim Şirketi
+
+5071ec95

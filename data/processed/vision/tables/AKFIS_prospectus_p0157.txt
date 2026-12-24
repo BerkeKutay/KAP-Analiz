@@ -1,0 +1,40 @@
+Özel Bağımsız Denetimden Geçmiş Konsolide Finansal Durum Tablosu | ? | ? | ? | ?
+Bin TL | 31.12.2021 | 31.12.2022 | 31.12.2023 | 30.09.2024
+Cari Dönem Vergisiyle İlgili Varlıklar | 4.068 | 575 | 10.896 | 4.093
+Diğer Dönen Varlıklar | 254.491 | 50.202 | 124.247 | 76.716
+Duran Varlıklar | 48.483.148 | 39.620.046 | 39.637.380 | 35.884.015
+Finansal Yatırımlar | 4 | 22.812 | 0 | 422.869
+Ticari Alacaklar | 33.321 | 36.386 | 0 | 0
+Diğer Alacaklar | 171.143 | 44.876 | 45.751 | 29.687
+İmtiyaz Sözleşmelerine İlişkin Finansal Varlıklar | 40.733.971 | 30.857.848 | 32.871.471 | 31.656.503
+Yatırım Amaçlı Gayrimenkuller | 4.375.536 | 3.139.704 | 3.033.585 | 2.418.269
+Kullanım Hakkı Varlıkları | 39.393 | 38.720 | 0 | 0
+Maddi Duran Varlıklar | 363.891 | 429.383 | 286.017 | 173.706
+Maddi Olmayan Duran Varlıklar | 627.934 | 598.348 | 328.216 | 319.111
+Müşteri Sözleşmelerinden Doğan Varlıklar | 217.446 | 301.177 | 345.069 | 394.874
+Türev Araçlar | 0 | 824.839 | 233.358 | 87.681
+Ertelenmiş Vergi Varlığı | 1.908.467 | 3.184.384 | 2.465.857 | 92.282
+Peşin Ödenmiş Giderler | 4.001 | 0 | 250 | 96.677
+Diğer Duran Varlıklar | 8.041 | 141.569 | 27.806 | 192.356
+Toplam Varlıklar | 55.806.449 | 45.625.240 | 46.190.431 | 43.007.595
+Kısa Vadeli Yükümlülükler | 7.006.483 | 5.389.843 | 6.465.663 | 7.370.021
+Kısa Vadeli Borçlanmalar | 1.294.680 | 341.884 | 220.838 | 1.633.306
+Uzun Vadeli Borçlanmaların Kısa Vadeli Kısımları | 4.796.582 | 4.385.288 | 4.503.004 | 4.067.425
+Ticari Borçlar | 508.524 | 536.548 | 942.664 | 1.261.826
+Çalışanlara Sağlanan Faydalar Kapsamında Borçlar | 1.993 | 1.672 | 3.296 | 17.490
+Diğer Borçlar | 115.758 | 72.259 | 140.863 | 71.228
+Türev Araçlar | 271.131 | 0 | 0 | 0
+Müşteri Sözleşmelerinden Doğan Yükümlülükler | 0 | 0 | 85.737 | 128.147
+Ertelenmiş Gelirler | 3.555 | 40.755 | 534.297 | 175.369
+Dönem Karı Vergi Yükümlülüğü | 459 | 281 | 23.553 | 0
+Kısa Vadeli Karşılıklar | 13.801 | 11.156 | 11.411 | 15.230
+Uzun Vadeli Yükümlülükler | 33.046.692 | 23.621.085 | 20.428.454 | 16.261.192
+Uzun Vadeli Borçlanmalar | 31.266.289 | 22.605.462 | 19.485.795 | 15.307.761
+Diğer Borçlar | 188.064 | 143.515 | 55.877 | 38
+Müşteri Sözleşmelerinden Doğan Yükümlülükler | 530.907 | 634.941 | 673.098 | 720.508
+Türev Araçlar | 760.584 | 0 | 0 | 0
+Uzun Vadeli Karşılıklar | 12.495 | 11.984 | 11.696 | 12.571
+Ertelenmiş Vergi Yükümlülüğü | 288.353 | 225.183 | 201.988 | 220.314
+Toplam Yükümlülükler | 40.053.175 | 29.010.928 | 26.894.117 | 23.631.213
+Toplam Özkaynaklar | 15.753.274 | 16.614.312 | 19.296.314 | 19.376.382
+Toplam Ana Ortaklığa Ait Özkaynaklar | 15.664.447 | 16.548.803 | 19.288.590 | 19.363.521
