@@ -26,7 +26,23 @@ def test_dashboard_renders():
 
 def test_example_button_shows_cached_answer():
     at = AppTest.from_file(str(APP / "Home.py"), default_timeout=60).run()
-    example = at.sidebar.button[0]
+    example = at.button[0]
     example.click().run()
     assert not at.exception
     assert any("Pre-computed" in c.value for c in at.caption)
+
+
+def test_demo_mode_has_no_free_text_input_and_says_so(monkeypatch):
+    monkeypatch.setenv("KAP_DEMO_ONLY", "1")
+    at = AppTest.from_file(str(APP / "Home.py"), default_timeout=60).run()
+    assert not at.exception
+    assert len(at.chat_input) == 0
+    assert any("Demo mode" in i.value or "Demo modu" in i.value for i in at.info)
+
+
+def test_live_mode_keeps_the_input_box(monkeypatch):
+    monkeypatch.setenv("KAP_DEMO_ONLY", "0")
+    monkeypatch.setenv("GEMINI_API_KEY", "test-key-not-real")
+    at = AppTest.from_file(str(APP / "Home.py"), default_timeout=60).run()
+    assert not at.exception
+    assert len(at.chat_input) == 1

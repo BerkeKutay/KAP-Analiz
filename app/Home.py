@@ -13,7 +13,8 @@ import streamlit as st
 from kap_agent.agent.loop import AgentResult
 from kap_agent.config import load_settings
 from kap_agent.ui.examples import EXAMPLES, ExampleStore
-from kap_agent.ui.layout import disclaimer, setup_page
+from kap_agent.ui.layout import demo_banner, disclaimer, footer, setup_page
+from kap_agent.ui.mode import is_demo
 from kap_agent.ui.quota import DailyQuota
 from kap_agent.ui.runtime import ROOT, Runtime, build_runtime
 from kap_agent.ui.sources import SourceCard, collect_sources
@@ -104,24 +105,29 @@ def main() -> None:
     lang = setup_page(t("en", "chat_title"))
     st.session_state.setdefault("messages", [])
     st.session_state.setdefault("asked", 0)
+    demo = is_demo()
 
     st.title(t(lang, "chat_title"))
+    st.markdown(f"#### {t(lang, 'hero_sub')}")
     st.write(t(lang, "chat_intro"))
+    if demo:
+        demo_banner(lang)
     disclaimer(lang)
 
     pending: tuple[str, str | None] | None = None
-    with st.sidebar:
-        st.subheader(t(lang, "examples"))
-        st.caption(t(lang, "examples_note"))
-        for ex in EXAMPLES:
-            if ex.lang == lang and st.button(ex.question, key=ex.id, use_container_width=True):
-                pending = (ex.question, ex.id)
+    st.subheader(t(lang, "pick_example"))
+    st.caption(t(lang, "examples_note"))
+    mine = [ex for ex in EXAMPLES if ex.lang == lang]
+    cols = st.columns(2)
+    for i, ex in enumerate(mine):
+        if cols[i % 2].button(ex.question, key=ex.id, use_container_width=True):
+            pending = (ex.question, ex.id)
+    if not demo:
         left = max(QUOTA.per_session - st.session_state["asked"], 0)
         st.caption(t(lang, "left", n=left))
-
-    typed = st.chat_input(t(lang, "input"))
-    if typed:
-        pending = (typed, None)
+        typed = st.chat_input(t(lang, "input"))
+        if typed:
+            pending = (typed, None)
 
     if pending:
         question, example_id = pending
@@ -146,6 +152,7 @@ def main() -> None:
                 render_answer(msg["result"], lang, cached=msg.get("cached", False))
             else:
                 st.error(msg.get("error") or t(lang, "error", kind="unknown"))
+    footer(lang)
 
 
 main()

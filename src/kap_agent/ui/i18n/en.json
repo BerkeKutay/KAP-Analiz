@@ -22,5 +22,12 @@
   "error": "The model call failed ({kind}). Please try again later.",
   "left": "Questions left this session: {n}",
   "dash_title": "IPO dashboard",
-  "about_title": "About and architecture"
+  "about_title": "About and architecture",
+  "demo_title": "Demo mode: example questions only",
+  "demo_body": "This public demo shows pre-computed answers to seven example questions. Free-form questions are switched off, because they call a paid-quota LLM API that belongs to the project owner. To ask your own questions, run the project on your machine with your own free Gemini key.",
+  "run_yourself": "How to run it yourself (GitHub)",
+  "hero_sub": "An LLM agent over Turkish IPO prospectuses: SQL, document search and calculations, with every answer traced to its sources.",
+  "pick_example": "Pick an example question",
+  "source_code": "Source code",
+  "footer": "Portfolio project. Pre-computed example answers; not investment advice."
 }

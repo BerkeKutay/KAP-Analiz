@@ -22,5 +22,12 @@
   "error": "Model çağrısı başarısız oldu ({kind}). Lütfen daha sonra tekrar deneyin.",
   "left": "Bu oturumda kalan soru: {n}",
   "dash_title": "Halka arz panosu",
-  "about_title": "Hakkında ve mimari"
+  "about_title": "Hakkında ve mimari",
+  "demo_title": "Demo modu: yalnızca örnek sorular",
+  "demo_body": "Bu herkese açık demo, yedi örnek sorunun önceden üretilmiş cevaplarını gösterir. Serbest soru sorma kapalıdır, çünkü proje sahibinin Gemini API kotasını kullanır. Kendi sorularınızı sormak için projeyi kendi bilgisayarınızda, kendi ücretsiz Gemini anahtarınızla çalıştırın.",
+  "run_yourself": "Kendiniz nasıl çalıştırırsınız (GitHub)",
+  "hero_sub": "Türkiye'deki halka arz izahnameleri üzerinde bir LLM ajanı: SQL, belge arama ve hesaplama; her cevap kaynağına kadar izlenebilir.",
+  "pick_example": "Bir örnek soru seçin",
+  "source_code": "Kaynak kod",
+  "footer": "Portföy projesi. Önceden üretilmiş örnek cevaplar; yatırım tavsiyesi değildir."
 }
